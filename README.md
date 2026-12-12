@@ -40,6 +40,20 @@ Run the existing arithmetic benchmark: `python3 math/common_spectral/validate.py
 
 **Evidence discipline:** no physical matrix promotion; no change to Groundstate gates, historical RH/Weil certificates or B13-CDL assumption-taint. A shared spectral statistic alone is not evidence of a shared physical origin. The CSO track runs in parallel with the existing roadmap; promotion still requires a certified bridge and independent predictions.
 
+## Multi-Projection Reconstruction (MPR) — parallel research direction
+
+**Central question:** if arithmetic and physical spectra are representations of a common structure, which additional observations can identify that structure up to a declared equivalence? MPR complements CSO: CSO investigates candidate operators; MPR investigates reconstruction, independent observations and nonidentifiability. A shared statistic or a deterministic transform of an existing spectrum is not independent evidence.
+
+- [Historical genesis, December 12](docs/mpr-genesis-2026-12-12.md) — expanded research discussion, ten proposed shadows and provisional CSO-E compositional irreducibility hypothesis.
+- [MPR roadmap v0.1](docs/mpr-roadmap-v0.1.md) — work orders, verification gates and draft preregistration.
+- [Exact graph pilot](math/multi_projection/validate.mjs) · [executed result](math/multi_projection/pilot-result.json).
+
+MPR-01/02 exploratory E0 pilot: BigInt non-backtracking traces and Möbius inversion agree with independent cycle enumeration on four small fixtures through length 8. The rook and Shrikhande graphs have identical adjacency and non-backtracking spectra but different 4-clique counts (8 vs 0); the additional motif distinguishes the stipulated pair. Coherent trace corruption requires independent enumeration to detect. This is established graph mathematics, not evidence of a common physical object.
+
+Run `node math/multi_projection/validate.mjs`. The benchmark function was executed in a JavaScript isolate; standalone Node replay and full Atlas regression remain pending.
+
+MPR-03/04 will investigate independent prolate concentration and metric quantum graph resonances; MPR-05/06 entanglement, thermodynamics and geometry; MPR-07 physical predictions remain gated on CSO-03/04; MPR-08 formal identifiability. No physical matrix promotion, change to Groundstate gates or B13-CDL taint.
+
 ## B1 — Truncated moment solver (implemented ✅)
 
 Benchmark B1 of the decoding chain: hidden moments of a finite measure are recovered through positivity + Curto–Fialkow flat extension, with **exact rational certificates**.
