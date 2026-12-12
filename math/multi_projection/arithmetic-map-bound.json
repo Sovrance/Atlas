@@ -1,0 +1,36 @@
+{
+  "scope": "absolute L2 error for unnormalized zero-mean combination after scaled arithmetic summation; no Weil graph-norm residual or normalized angle",
+  "rows": [
+    {
+      "x": 3,
+      "norm_upper": "101/100",
+      "trial_integral_abs_upper": "3/2",
+      "mode_L2_error": "<1/500000",
+      "integral_error": "<3/1000000",
+      "zero_mean_combination_L2_error": "<13/1000000",
+      "E_operator_norm_upper": "3",
+      "mapped_combination_L2_error_upper": "39/1000000"
+    },
+    {
+      "x": 9,
+      "norm_upper": "101/100",
+      "trial_integral_abs_upper": "3/2",
+      "mode_L2_error": "<1/500000",
+      "integral_error": "<3/1000000",
+      "zero_mean_combination_L2_error": "<13/1000000",
+      "E_operator_norm_upper": "5",
+      "mapped_combination_L2_error_upper": "65/1000000"
+    },
+    {
+      "x": 13,
+      "norm_upper": "101/100",
+      "trial_integral_abs_upper": "3/2",
+      "mode_L2_error": "<1/500000",
+      "integral_error": "<3/1000000",
+      "zero_mean_combination_L2_error": "<13/1000000",
+      "E_operator_norm_upper": "7",
+      "mapped_combination_L2_error_upper": "91/1000000"
+    }
+  ],
+  "status": "PASS"
+}
