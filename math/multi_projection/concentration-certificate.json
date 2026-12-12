@@ -1,0 +1,389 @@
+{
+  "scope": "rigorous analytic truncation plus exact BigInt finite inertia; fixed c grid and first eight continuum eigenvalues, not physical evidence",
+  "pi_interval": {
+    "lower": "3141592653589793238",
+    "upper": "3141592653589793239",
+    "denominator": "1000000000000000000",
+    "method": "Machin alternating arctan"
+  },
+  "operator_and_hilbert_schmidt_error": "<1e-11",
+  "matrix_rounding": "1e-18 toward zero",
+  "rows": [
+    {
+      "c": 1,
+      "degree": 15,
+      "eigenvalue_units": "1e-11",
+      "eigenvalue_intervals": [
+        {
+          "index": 1,
+          "lower_units": "57258178049",
+          "upper_units": "57258178081",
+          "approximate_inertia_at_lower": 1,
+          "approximate_inertia_at_upper": 0
+        },
+        {
+          "index": 2,
+          "lower_units": "6279127399",
+          "upper_units": "6279127431",
+          "approximate_inertia_at_lower": 2,
+          "approximate_inertia_at_upper": 1
+        },
+        {
+          "index": 3,
+          "lower_units": "123747919",
+          "upper_units": "123747951",
+          "approximate_inertia_at_lower": 3,
+          "approximate_inertia_at_upper": 2
+        },
+        {
+          "index": 4,
+          "lower_units": "920079",
+          "upper_units": "920111",
+          "approximate_inertia_at_lower": 4,
+          "approximate_inertia_at_upper": 3
+        },
+        {
+          "index": 5,
+          "lower_units": "3699",
+          "upper_units": "3731",
+          "approximate_inertia_at_lower": 5,
+          "approximate_inertia_at_upper": 4
+        },
+        {
+          "index": 6,
+          "lower_units": "0",
+          "upper_units": "21",
+          "approximate_inertia_at_lower": null,
+          "approximate_inertia_at_upper": 5
+        },
+        {
+          "index": 7,
+          "lower_units": "0",
+          "upper_units": "21",
+          "approximate_inertia_at_lower": null,
+          "approximate_inertia_at_upper": 5
+        },
+        {
+          "index": 8,
+          "lower_units": "0",
+          "upper_units": "21",
+          "approximate_inertia_at_lower": null,
+          "approximate_inertia_at_upper": 5
+        }
+      ],
+      "rank_threshold_units": "1e-11",
+      "certified_ranks": {
+        "1000000000": 2,
+        "50000000000": 1
+      },
+      "trace_square_interval": {
+        "lower_numerator": "132717668335026384640606574461257986300000000000",
+        "upper_numerator": "132717668519026384640606574461257986300000000000",
+        "denominator": "400000000000000000000000000000000000000000000000"
+      },
+      "trace_square_center_decimal": 0.3317941710675659,
+      "inertia_queries": 16
+    },
+    {
+      "c": 2,
+      "degree": 20,
+      "eigenvalue_units": "1e-11",
+      "eigenvalue_intervals": [
+        {
+          "index": 1,
+          "lower_units": "88055992219",
+          "upper_units": "88055992251",
+          "approximate_inertia_at_lower": 1,
+          "approximate_inertia_at_upper": 0
+        },
+        {
+          "index": 2,
+          "lower_units": "35564062529",
+          "upper_units": "35564062561",
+          "approximate_inertia_at_lower": 2,
+          "approximate_inertia_at_upper": 1
+        },
+        {
+          "index": 3,
+          "lower_units": "3586768749",
+          "upper_units": "3586768781",
+          "approximate_inertia_at_lower": 3,
+          "approximate_inertia_at_upper": 2
+        },
+        {
+          "index": 4,
+          "lower_units": "115223259",
+          "upper_units": "115223291",
+          "approximate_inertia_at_lower": 4,
+          "approximate_inertia_at_upper": 3
+        },
+        {
+          "index": 5,
+          "lower_units": "1888139",
+          "upper_units": "1888171",
+          "approximate_inertia_at_lower": 5,
+          "approximate_inertia_at_upper": 4
+        },
+        {
+          "index": 6,
+          "lower_units": "19339",
+          "upper_units": "19371",
+          "approximate_inertia_at_lower": 6,
+          "approximate_inertia_at_upper": 5
+        },
+        {
+          "index": 7,
+          "lower_units": "119",
+          "upper_units": "151",
+          "approximate_inertia_at_lower": 7,
+          "approximate_inertia_at_upper": 6
+        },
+        {
+          "index": 8,
+          "lower_units": "0",
+          "upper_units": "21",
+          "approximate_inertia_at_lower": null,
+          "approximate_inertia_at_upper": 7
+        }
+      ],
+      "rank_threshold_units": "1e-11",
+      "certified_ranks": {
+        "1000000000": 3,
+        "50000000000": 1
+      },
+      "trace_square_interval": {
+        "lower_numerator": "361261540028643687878659914498682674700000000000",
+        "upper_numerator": "361261540212643687878659914498682674700000000000",
+        "denominator": "400000000000000000000000000000000000000000000000"
+      },
+      "trace_square_center_decimal": 0.9031538503016092,
+      "inertia_queries": 20
+    },
+    {
+      "c": 4,
+      "degree": 28,
+      "eigenvalue_units": "1e-11",
+      "eigenvalue_intervals": [
+        {
+          "index": 1,
+          "lower_units": "99588549029",
+          "upper_units": "99588549061",
+          "approximate_inertia_at_lower": 1,
+          "approximate_inertia_at_upper": 0
+        },
+        {
+          "index": 2,
+          "lower_units": "91210742389",
+          "upper_units": "91210742421",
+          "approximate_inertia_at_lower": 2,
+          "approximate_inertia_at_upper": 1
+        },
+        {
+          "index": 3,
+          "lower_units": "51905483729",
+          "upper_units": "51905483761",
+          "approximate_inertia_at_lower": 3,
+          "approximate_inertia_at_upper": 2
+        },
+        {
+          "index": 4,
+          "lower_units": "11021098689",
+          "upper_units": "11021098721",
+          "approximate_inertia_at_lower": 4,
+          "approximate_inertia_at_upper": 3
+        },
+        {
+          "index": 5,
+          "lower_units": "882787619",
+          "upper_units": "882787651",
+          "approximate_inertia_at_lower": 5,
+          "approximate_inertia_at_upper": 4
+        },
+        {
+          "index": 6,
+          "lower_units": "38129159",
+          "upper_units": "38129191",
+          "approximate_inertia_at_lower": 6,
+          "approximate_inertia_at_upper": 5
+        },
+        {
+          "index": 7,
+          "lower_units": "1095069",
+          "upper_units": "1095101",
+          "approximate_inertia_at_lower": 7,
+          "approximate_inertia_at_upper": 6
+        },
+        {
+          "index": 8,
+          "lower_units": "22769",
+          "upper_units": "22801",
+          "approximate_inertia_at_lower": 8,
+          "approximate_inertia_at_upper": 7
+        }
+      ],
+      "rank_threshold_units": "1e-11",
+      "certified_ranks": {
+        "1000000000": 4,
+        "50000000000": 3
+      },
+      "trace_square_interval": {
+        "lower_numerator": "842148130280566218573187245452173637900000000000",
+        "upper_numerator": "842148130464566218573187245452173637900000000000",
+        "denominator": "400000000000000000000000000000000000000000000000"
+      },
+      "trace_square_center_decimal": 2.1053703259314154,
+      "inertia_queries": 21
+    },
+    {
+      "c": 8,
+      "degree": 41,
+      "eigenvalue_units": "1e-11",
+      "eigenvalue_intervals": [
+        {
+          "index": 1,
+          "lower_units": "99999787479",
+          "upper_units": "99999787511",
+          "approximate_inertia_at_lower": 1,
+          "approximate_inertia_at_upper": 0
+        },
+        {
+          "index": 2,
+          "lower_units": "99987897609",
+          "upper_units": "99987897641",
+          "approximate_inertia_at_lower": 2,
+          "approximate_inertia_at_upper": 1
+        },
+        {
+          "index": 3,
+          "lower_units": "99700461929",
+          "upper_units": "99700461961",
+          "approximate_inertia_at_lower": 3,
+          "approximate_inertia_at_upper": 2
+        },
+        {
+          "index": 4,
+          "lower_units": "96054567589",
+          "upper_units": "96054567621",
+          "approximate_inertia_at_lower": 4,
+          "approximate_inertia_at_upper": 3
+        },
+        {
+          "index": 5,
+          "lower_units": "74790284179",
+          "upper_units": "74790284211",
+          "approximate_inertia_at_lower": 5,
+          "approximate_inertia_at_upper": 4
+        },
+        {
+          "index": 6,
+          "lower_units": "32027663469",
+          "upper_units": "32027663501",
+          "approximate_inertia_at_lower": 6,
+          "approximate_inertia_at_upper": 5
+        },
+        {
+          "index": 7,
+          "lower_units": "6078442669",
+          "upper_units": "6078442701",
+          "approximate_inertia_at_lower": 7,
+          "approximate_inertia_at_upper": 6
+        },
+        {
+          "index": 8,
+          "lower_units": "612628919",
+          "upper_units": "612628951",
+          "approximate_inertia_at_lower": 8,
+          "approximate_inertia_at_upper": 7
+        }
+      ],
+      "rank_threshold_units": "1e-11",
+      "certified_ranks": {
+        "1000000000": 7,
+        "50000000000": 5
+      },
+      "trace_square_interval": {
+        "lower_numerator": "1832835264392659793339148020813026453800000000000",
+        "upper_numerator": "1832835264576659793339148020813026453800000000000",
+        "denominator": "400000000000000000000000000000000000000000000000"
+      },
+      "trace_square_center_decimal": 4.582088161211649,
+      "inertia_queries": 21
+    },
+    {
+      "c": 16,
+      "degree": 65,
+      "eigenvalue_units": "1e-11",
+      "eigenvalue_intervals": [
+        {
+          "index": 1,
+          "lower_units": "99999999979",
+          "upper_units": "100000000000",
+          "approximate_inertia_at_lower": 2,
+          "approximate_inertia_at_upper": 0
+        },
+        {
+          "index": 2,
+          "lower_units": "99999999979",
+          "upper_units": "100000000000",
+          "approximate_inertia_at_lower": 2,
+          "approximate_inertia_at_upper": 0
+        },
+        {
+          "index": 3,
+          "lower_units": "99999999739",
+          "upper_units": "99999999771",
+          "approximate_inertia_at_lower": 3,
+          "approximate_inertia_at_upper": 2
+        },
+        {
+          "index": 4,
+          "lower_units": "99999991139",
+          "upper_units": "99999991171",
+          "approximate_inertia_at_lower": 4,
+          "approximate_inertia_at_upper": 3
+        },
+        {
+          "index": 5,
+          "lower_units": "99999775599",
+          "upper_units": "99999775631",
+          "approximate_inertia_at_lower": 5,
+          "approximate_inertia_at_upper": 4
+        },
+        {
+          "index": 6,
+          "lower_units": "99995782499",
+          "upper_units": "99995782531",
+          "approximate_inertia_at_lower": 6,
+          "approximate_inertia_at_upper": 5
+        },
+        {
+          "index": 7,
+          "lower_units": "99939756449",
+          "upper_units": "99939756481",
+          "approximate_inertia_at_lower": 7,
+          "approximate_inertia_at_upper": 6
+        },
+        {
+          "index": 8,
+          "lower_units": "99346756389",
+          "upper_units": "99346756421",
+          "approximate_inertia_at_lower": 8,
+          "approximate_inertia_at_upper": 7
+        }
+      ],
+      "rank_threshold_units": "1e-11",
+      "certified_ranks": {
+        "1000000000": 13,
+        "50000000000": 10
+      },
+      "trace_square_interval": {
+        "lower_numerator": "3841895643242544084777024260877955433200000000000",
+        "upper_numerator": "3841895643426544084777024260877955433200000000000",
+        "denominator": "400000000000000000000000000000000000000000000000"
+      },
+      "trace_square_center_decimal": 9.60473910833636,
+      "inertia_queries": 19
+    }
+  ],
+  "status": "PASS"
+}
