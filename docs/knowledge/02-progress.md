@@ -1,0 +1,14 @@
+# 02 — Current state and chronology
+[Knowledge base](README.md)
+
+## 2026-12-12 sequence
+1. MPR v0.1–v0.5: finite graph, concentration, prolate, arithmetic-map and quantum reconstruction fixtures, exact or numerically bounded within stated scope. Many reproduce established theory. Full Weil residual and separation not established.
+2. MPR v0.6 and [novelty/RH audit](../mpr-novelty-rh-audit-2026-12-12.md): identify direct overlap with Connes-related work, retain generic computations as regressions; RH proof mechanism differs from spectral realization. External kernel replay not performed.
+3. [Adoption-first protocol](../atlas-adoption-physical-prediction-v0.1.md): pinned 58-operation census reaggregated; external interval package metadata checked but download blocked; exact hydrogen contrast frozen for development.
+4. Mission reset at bae888309070124d29dbec7f9ca15e03d6e50c68: prior README archived; BRIDGE-01 establishes exponent ambiguity and multiplicity mismatch. Six integer exponents, 6,144 exact multiplication checks.
+5. BRIDGE-02a: rank-r CRT arithmetic shells reproduce n^r multiplicities, rank two matches ideal Coulomb dimensions but is not selected by arithmetic. Standard diagonal Spin(4) tensor composition is incompatible with single shell multiplication; 34 coprime cases tested, 1,647 coordinate checks. [Derivations](../arithmetic-physical-bridge-v0.2.md).
+
+## Current state
+BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active, new independently constrained representation/map not established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
+
+Future updates append dated events, identify source commits and evidence; do not erase failed candidates. Keep index and root README concise.
