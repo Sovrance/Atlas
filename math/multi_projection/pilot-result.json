@@ -1,0 +1,206 @@
+{
+  "scope": "E0 finite exact exploratory regression; no physical bridge",
+  "lengths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "orientation": "oriented cycles modulo rotation; reversal distinct",
+  "fixtures": {
+    "triangle": {
+      "traces": [
+        "0",
+        "0",
+        "6",
+        "0",
+        "0",
+        "6",
+        "0",
+        "0"
+      ],
+      "primitive": [
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "independent_enumeration": [
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "path": {
+      "traces": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "primitive": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "independent_enumeration": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "triangle_with_tail": {
+      "traces": [
+        "0",
+        "0",
+        "6",
+        "0",
+        "0",
+        "6",
+        "0",
+        "0"
+      ],
+      "primitive": [
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "independent_enumeration": [
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "k4": {
+      "traces": [
+        "0",
+        "0",
+        "24",
+        "24",
+        "0",
+        "96",
+        "168",
+        "168"
+      ],
+      "primitive": [
+        "0",
+        "0",
+        "8",
+        "6",
+        "0",
+        "12",
+        "24",
+        "18"
+      ],
+      "independent_enumeration": [
+        "0",
+        "0",
+        "8",
+        "6",
+        "0",
+        "12",
+        "24",
+        "18"
+      ]
+    }
+  },
+  "tail_control": {
+    "same_nonbacktracking": true,
+    "adjacency_distinguishes": true
+  },
+  "cospectral_control": {
+    "pair": "4x4 rook and Shrikhande",
+    "srg": [
+      16,
+      6,
+      2,
+      2
+    ],
+    "adjacency_traces_1_to_16": [
+      "0",
+      "96",
+      "192",
+      "1536",
+      "7680",
+      "47616",
+      "279552",
+      "1683456",
+      "10076160",
+      "60481536",
+      "362790912",
+      "2176843776",
+      "13060669440",
+      "78364409856",
+      "470184886272",
+      "2821110890496"
+    ],
+    "nonbacktracking_traces_1_to_8": [
+      "0",
+      "0",
+      "192",
+      "480",
+      "2880",
+      "19200",
+      "77952",
+      "374880"
+    ],
+    "primitive_1_to_8": [
+      "0",
+      "0",
+      "64",
+      "120",
+      "576",
+      "3168",
+      "11136",
+      "46800"
+    ],
+    "four_cliques": {
+      "rook": 8,
+      "shrikhande": 0
+    },
+    "candidate_set_before_clique": 2,
+    "candidate_set_after_clique": 1
+  },
+  "negative_controls": {
+    "nonintegral_trace_rejected": true,
+    "coherent_trace_corruption_detected_by_enumeration": true
+  },
+  "status": "PASS"
+}
