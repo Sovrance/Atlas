@@ -1,0 +1,17 @@
+# Atlas knowledge base
+Start here. This is the durable handoff for the active arithmetic-to-physical mission; chat history is not required. The root README is the public mission overview. The historical archive is a pinned record, not an active competing roadmap.
+
+| Page | Purpose |
+|---|---|
+| [01 — Mission and scope](01-mission.md) | Scientific objective and definitions |
+| [02 — Current state and chronology](02-progress.md) | What changed, what passed, what did not |
+| [03 — Mathematical candidate ledger](03-candidates.md) | Exact models, constraints and rejected classes |
+| [04 — Physical observable](04-physical-test.md) | Hydrogen development benchmark and leakage controls |
+| [05 — External research and adoption](05-prior-art.md) | Sources, licenses and reuse decisions |
+| [06 — Evidence and reproducibility](06-evidence.md) | Claim registry, receipts, verification boundaries |
+| [07 — Open problems and parallel work](07-work-orders.md) | Independently assignable work packages |
+| [08 — Agent collaboration protocol](08-agent-protocol.md) | Coordination, handoffs and safe repository updates |
+
+Canonical mathematical specifications: [v0.1](../arithmetic-physical-bridge-v0.1.md) (initial nonidentifiability), [v0.2](../arithmetic-physical-bridge-v0.2.md) (composition obstruction). [Historical archive](../legacy-research.md). Pages are a synthesized record of the research discussion, not a verbatim transcript.
+
+Current scientific verdict: **NONIDENTIFIABLE_NO_PREDICTION**. BRIDGE-02a excludes a specific direct tensor map; BRIDGE-02b is the active map-construction problem. No physical restraint promotion.
