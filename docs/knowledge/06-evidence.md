@@ -1,0 +1,13 @@
+# 06 — Evidence and reproducibility
+[Knowledge base](README.md)
+
+| Claim ID | Evidence type | Artifact / verification |
+|---|---|---|
+| E-B01 | Analytic family proof + exact finite regression | [code](../../math/physical_bridge/map_identifiability.mjs), [receipt](../../math/physical_bridge/map-identifiability-result.json), prior remote-source replay |
+| E-B02 | Analytic highest-weight proof + exact character/CRT regression | [code](../../math/physical_bridge/composition_gate.mjs), [receipt](../../math/physical_bridge/composition-gate-result.json) |
+| E-P01 | Exact algebraic measurement design | [receipt](../../math/multi_projection/spectroscopy-contrast-result.json) |
+| E-AD03 | Pinned upstream aggregate reaggregation | [receipt](../../math/multi_projection/external-inventory-audit.json), Python adapter on actual checkout not executed |
+
+Run from repository root: node math/physical_bridge/map_identifiability.mjs and node math/physical_bridge/composition_gate.mjs; compare emitted JSON with committed receipts. Exact arithmetic and character checks do not require rounding bounds. Numerical claims in new work require independently justified truncation, rounding, conditioning and model errors. Keep source commit, dependency versions, commands, output hash and actual execution environment. Same-function replay is not independent implementation or formal proof.
+
+Required claim fields: ID, precise statement and quantifiers, assumptions, source/consumer, candidate witness, map and calibration provenance, units, proof or certificate, falsifier, rival model, data split, error budget, scope and verdict. Separate statement fidelity, proof validity, model fidelity, empirical validity. Historical E-ladder/FORMAL, Groundstate and CDL constraints remain binding. Never change NO_PREDICTION based on a fit or a code PASS. No empirical or novel physics claim at present.
