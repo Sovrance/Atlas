@@ -62,7 +62,7 @@ Run `node math/multi_projection/validate.mjs`. The benchmark function was execut
 
 **MPR-04a** [metric graph benchmark](math/multi_projection/metric_graph.mjs) · [exact results](math/multi_projection/metric-graph-result.json): four integer-length Kirchhoff/Neumann star configurations, exact Chebyshev secular polynomials checked against independently subdivided graph pencils, complete interior roots and endpoints on the base interval. No fitted resonances or measured data.
 
-Next: arithmetic eigenvector bridge with certified residual/gap and explicit map, adversarial regular-graph observations, MPR-05 entanglement/thermal identities. Every new numerical claim requires its own error budget before interpretation. Core calculations executed in a JavaScript isolate; standalone Node and full Atlas replay not claimed (container could not resolve GitHub). MPR-07 physical predictions remain gated on CSO-03/04. No physical matrix, Groundstate or B13-CDL taint changes.
+Next: arithmetic eigenvector bridge with certified residual/gap and explicit map, adversarial regular-graph observations, MPR-05 entanglement/thermal identities. Every new numerical claim requires its own error budget before interpretation. All six MPR core functions re-executed from pinned remote source with exact JSON matches ([replay manifest](math/multi_projection/replay-v0.3.json)); standalone Node and full Atlas replay not claimed (container could not resolve GitHub). MPR-07 physical predictions remain gated on CSO-03/04. No physical matrix, Groundstate or B13-CDL taint changes.
 
 ## B1 — Truncated moment solver (implemented ✅)
 
