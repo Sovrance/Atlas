@@ -1,0 +1,133 @@
+{
+  "scope": "exact finite four-qubit ideal thermal models, no empirical claim",
+  "hamiltonian": "H=I-P, P rank-one ground projector",
+  "energy_spectrum": {
+    "0": 1,
+    "1": 15
+  },
+  "partition_function": "1+15 exp(-beta)",
+  "q": "1/16",
+  "matrix_denominator": "124",
+  "purity_denominator": "15376",
+  "GHZ": {
+    "global_thermal_purity_numerator": "4336",
+    "pair_numerator": [
+      [
+        "46",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "16",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "16",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "46"
+      ]
+    ],
+    "partial_transpose_numerator": [
+      [
+        "46",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "16",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "16",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "46"
+      ]
+    ],
+    "pair_purity_numerator": "4744",
+    "partial_transpose_antisymmetric_expectation_numerator": "32",
+    "expectation_denominator": "248",
+    "zz_numerator": "60",
+    "single_qubit_marginals": "I/2"
+  },
+  "two_Bell_pairs": {
+    "global_thermal_purity_numerator": "4336",
+    "pair_numerator": [
+      [
+        "46",
+        "0",
+        "0",
+        "30"
+      ],
+      [
+        "0",
+        "16",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "16",
+        "0"
+      ],
+      [
+        "30",
+        "0",
+        "0",
+        "46"
+      ]
+    ],
+    "partial_transpose_numerator": [
+      [
+        "46",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "16",
+        "30",
+        "0"
+      ],
+      [
+        "0",
+        "30",
+        "16",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "46"
+      ]
+    ],
+    "pair_purity_numerator": "6544",
+    "partial_transpose_antisymmetric_expectation_numerator": "-28",
+    "expectation_denominator": "248",
+    "zz_numerator": "60",
+    "single_qubit_marginals": "I/2"
+  },
+  "status": "PASS"
+}
