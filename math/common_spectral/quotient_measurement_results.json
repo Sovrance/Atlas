@@ -1,0 +1,157 @@
+{
+  "scope": "finite exact regression; no adelic limit, real physical data or L-zero certification",
+  "moduli": 52,
+  "traceChecks": 3202,
+  "projectorChecks": 3202,
+  "annihilationChecks": 9423,
+  "rankChecks": 52,
+  "examples": {
+    "6": {
+      "rank": 2,
+      "traces": [
+        2,
+        1,
+        -1,
+        -2,
+        -1,
+        1
+      ]
+    },
+    "12": {
+      "rank": 4,
+      "traces": [
+        4,
+        0,
+        2,
+        0,
+        -2,
+        0,
+        -4,
+        0,
+        -2,
+        0,
+        2,
+        0
+      ]
+    },
+    "30": {
+      "rank": 8,
+      "traces": [
+        8,
+        -1,
+        1,
+        2,
+        1,
+        4,
+        -2,
+        -1,
+        1,
+        2,
+        -4,
+        -1,
+        -2,
+        -1,
+        1,
+        -8,
+        1,
+        -1,
+        -2,
+        -1,
+        -4,
+        2,
+        1,
+        -1,
+        -2,
+        4,
+        1,
+        2,
+        1,
+        -1
+      ]
+    }
+  },
+  "controls": {
+    "incompleteRemovalRank": 6,
+    "correctRank": 4,
+    "ordinaryTrace": [
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "measurement": {
+    "phaseCases": [
+      {
+        "phase": [
+          1,
+          0
+        ],
+        "pXplus": "6/8",
+        "pYplus": "4/8",
+        "abs_trace_squared": "1/4"
+      },
+      {
+        "phase": [
+          0,
+          1
+        ],
+        "pXplus": "4/8",
+        "pYplus": "6/8",
+        "abs_trace_squared": "1/4"
+      },
+      {
+        "phase": [
+          -1,
+          0
+        ],
+        "pXplus": "2/8",
+        "pYplus": "4/8",
+        "abs_trace_squared": "1/4"
+      },
+      {
+        "phase": [
+          0,
+          -1
+        ],
+        "pXplus": "4/8",
+        "pYplus": "2/8",
+        "abs_trace_squared": "1/4"
+      }
+    ],
+    "reference": "fixed ancilla relative phase; synthetic model"
+  },
+  "momentCollision": {
+    "momentsNumeratorOver8": [
+      [
+        8,
+        0,
+        8,
+        0,
+        8
+      ],
+      [
+        8,
+        0,
+        8,
+        0,
+        32
+      ]
+    ],
+    "supportCountsInMinusHalfToHalf": [
+      0,
+      1
+    ]
+  },
+  "zeroTargetsUsed": 0,
+  "physicalBridge": "MATHEMATICAL_MODEL_ONLY",
+  "rhProofClaim": false
+}
