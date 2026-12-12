@@ -1,0 +1,16 @@
+{
+  "scope": "finite exact arithmetic identities; analytic obstructions documented separately",
+  "characters": 10,
+  "fourier_residue_checks": 78,
+  "gauss_norm_checks": 10,
+  "shift_composition_checks": 18432,
+  "boundary_projection_checks": 1536,
+  "unramified_phase_checks": 2740,
+  "sector_products_checked": 3,
+  "extra_primitive_product_residue_checks": 12,
+  "nonprimitive_fourier_counterexample": 4,
+  "normalized_twisted_projection_beta2": "-1/4",
+  "zero_targets_used": 0,
+  "physical_bridge": "UNTESTED",
+  "rh_proof_claim": false
+}
