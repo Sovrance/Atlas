@@ -8,7 +8,8 @@ All work orders below are proposed/open unless marked executed. No agent has bee
 | BRIDGE-02a | Exact CRT / Spin(4) obstruction | Executed; [proof and results](../arithmetic-physical-bridge-v0.2.md) | none |
 | BRIDGE-02b-R | Representation source audit | Initial checkpoint executed; [v0.3](../arithmetic-physical-bridge-v0.3.md), scoped exclusions; global transfer not completed | 02a |
 | BRIDGE-02b-R2 | Global representation transfer | Audit actual finite-level quaternion/automorphic representation, stabilizer restrictions and physical rotations; do not conflate quotient with full SU(2) | R |
-| BRIDGE-02b-I2 | Physical time generator and coupling | Independently select observable, amplitude and generator or prove remaining ambiguity; conventional zero coupling remains rival | R |
+| BRIDGE-02b-I2 | Physical time generator and coupling | Initial analytic checkpoint executed: [v0.4](../arithmetic-physical-bridge-v0.4.md); direct clock excluded, central ambiguity remains | R |
+| BRIDGE-02b-I3 | Cross-shell arithmetic morphisms | Audit established graded intertwiners and spectrum-generating operators; derive independent linking relation or scoped exclusion. No target frequency or arbitrary amplitude. Distinguish level and weight changes | I2 |
 | BRIDGE-02b-C2 | Alternative composition | Central/two-sided or enlarged composition, address variance obstruction and physical symmetry without importing target | R |
 | BRIDGE-02b-C | Composition alternatives | Formalize CRT, induction, fusion/direct sum, Cartan product as distinct operations. Exhibit consistent independently defined map or scoped exclusion. No posthoc physical projection | 02a |
 | BRIDGE-02b-I | Identifiability | Find independent arithmetic invariant fixing rank/function or prove ambiguity in a specified richer class; test shared witness, not independent fits | 01,02a |
