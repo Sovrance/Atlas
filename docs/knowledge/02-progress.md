@@ -13,6 +13,8 @@
 
 8. BRIDGE-02b-R: [v0.3](../arithmetic-physical-bridge-v0.3.md), source audit and analytic rotation/composition exclusions. Fock's existing representation reused; finite noncentral left convolution excluded as a rotational scalar correction, centralization loses multiplication, scalar centered theta channels lose odd harmonics. No generic computation or target data. Commit 79b703cd0a9be950dcfb4350941da30573606b8c.
 
+9. BRIDGE-02b-I2: [v0.4](../arithmetic-physical-bridge-v0.4.md), adoption-first time-generator audit; direct BC clock excluded for bounded Coulomb spectrum, alternative dilation leaves exponent free, shell-preserving dynamics cannot fix the PHYS-01 contrast. Exact analytic proof and finite-support counterexample; no target data or numerical simulation. Commit 8f0d8f7afda22952ea72f6a8daf647dd1b467c81.
+
 ## Current state
 BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active; Fock common carrier adopted, no independently constrained time generator or coupling established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
 
