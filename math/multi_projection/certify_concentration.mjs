@@ -13,6 +13,7 @@ function certify(pilot){
  // Exact fraction-free symmetric elimination, no pivot needed at these thresholds;
  // zero pivot is a hard refusal, not a guessed sign.
  function pos(A){A=A.map(r=>r.slice());let prev=1n,count=0;for(let k=0;k<A.length;k++){const p=A[k][k];insist(p!==0n,"zero inertia pivot");if((p>0n)===(prev>0n))count++;for(let i=k+1;i<A.length;i++)for(let j=i;j<A.length;j++){const num=A[i][j]*p-A[i][k]*A[j][k];insist(num%prev===0n,"nonexact Bareiss division");A[i][j]=A[j][i]=num/prev;}prev=p;}return count;}
+ insist(JSON.stringify(pilot.rows.map(r=>r.c))===JSON.stringify([1,2,4,8,16]),"fixed certificate grid");
  const rows=[];
  for(const r of pilot.rows){
   const c=r.c, C=BigInt(c);insist(Number.isInteger(c)&&c>=1&&c<=16,"c scope");
