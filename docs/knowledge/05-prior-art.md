@@ -23,3 +23,5 @@ Next source audit: oscillator/metaplectic representation and Howe duality, real 
 
 ## BRIDGE-02b-I2 source audit
 [Checkpoint v0.4](../arithmetic-physical-bridge-v0.4.md) adopts Marcolli–Tabuada (arXiv:1411.3223), Connes–Rovelli (DOI 10.1088/0264-9381/11/12/007), Maclay (DOI 10.3390/sym12081323), Burgarth–Yuasa (DOI 10.1103/PhysRevLett.108.080502), and established Coulomb partition divergence/Planck–Larkin literature (DOIs 10.1002/ctpp.70001, 10.1002/ctpp.70009). Do not reinvent modular time or generic quantum system identification. Scoped applications are not established novel theorems.
+
+I3 source audit: Maclay DOI 10.3390/sym12081323 §§2.2,4.2,6 and D'Hoker–Kaidi DOI 10.1017/9781009457521.013. See [v0.5](../arithmetic-physical-bridge-v0.5.md). Targeted search only.
