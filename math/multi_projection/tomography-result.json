@@ -1,0 +1,259 @@
+{
+  "scope": "E0 exhaustive exploratory universe, not blind confirmation or theorem beyond n<=6",
+  "conventions": "simple connected undirected graphs, n known; integer traces through matrix order; exact permutation orbits; masks lexicographic edge pairs",
+  "rows": [
+    {
+      "n": 1,
+      "labeled_connected": 1,
+      "unlabeled_connected": 1,
+      "stages": {
+        "adjacency": {
+          "classes": 1,
+          "unique_objects": 1,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 1,
+          "k4_forced_within_universe": 1
+        },
+        "plus_nonbacktracking": {
+          "classes": 1,
+          "unique_objects": 1,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 1,
+          "k4_forced_within_universe": 1
+        },
+        "plus_degree": {
+          "classes": 1,
+          "unique_objects": 1,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 1,
+          "k4_forced_within_universe": 1
+        },
+        "plus_rooted": {
+          "classes": 1,
+          "unique_objects": 1,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 1,
+          "k4_forced_within_universe": 1
+        }
+      }
+    },
+    {
+      "n": 2,
+      "labeled_connected": 1,
+      "unlabeled_connected": 1,
+      "stages": {
+        "adjacency": {
+          "classes": 1,
+          "unique_objects": 1,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 1,
+          "k4_forced_within_universe": 1
+        },
+        "plus_nonbacktracking": {
+          "classes": 1,
+          "unique_objects": 1,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 1,
+          "k4_forced_within_universe": 1
+        },
+        "plus_degree": {
+          "classes": 1,
+          "unique_objects": 1,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 1,
+          "k4_forced_within_universe": 1
+        },
+        "plus_rooted": {
+          "classes": 1,
+          "unique_objects": 1,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 1,
+          "k4_forced_within_universe": 1
+        }
+      }
+    },
+    {
+      "n": 3,
+      "labeled_connected": 4,
+      "unlabeled_connected": 2,
+      "stages": {
+        "adjacency": {
+          "classes": 2,
+          "unique_objects": 2,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 2,
+          "k4_forced_within_universe": 2
+        },
+        "plus_nonbacktracking": {
+          "classes": 2,
+          "unique_objects": 2,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 2,
+          "k4_forced_within_universe": 2
+        },
+        "plus_degree": {
+          "classes": 2,
+          "unique_objects": 2,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 2,
+          "k4_forced_within_universe": 2
+        },
+        "plus_rooted": {
+          "classes": 2,
+          "unique_objects": 2,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 2,
+          "k4_forced_within_universe": 2
+        }
+      }
+    },
+    {
+      "n": 4,
+      "labeled_connected": 38,
+      "unlabeled_connected": 6,
+      "stages": {
+        "adjacency": {
+          "classes": 6,
+          "unique_objects": 6,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 6,
+          "k4_forced_within_universe": 6
+        },
+        "plus_nonbacktracking": {
+          "classes": 6,
+          "unique_objects": 6,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 6,
+          "k4_forced_within_universe": 6
+        },
+        "plus_degree": {
+          "classes": 6,
+          "unique_objects": 6,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 6,
+          "k4_forced_within_universe": 6
+        },
+        "plus_rooted": {
+          "classes": 6,
+          "unique_objects": 6,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 6,
+          "k4_forced_within_universe": 6
+        }
+      }
+    },
+    {
+      "n": 5,
+      "labeled_connected": 728,
+      "unlabeled_connected": 21,
+      "stages": {
+        "adjacency": {
+          "classes": 21,
+          "unique_objects": 21,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 21,
+          "k4_forced_within_universe": 21
+        },
+        "plus_nonbacktracking": {
+          "classes": 21,
+          "unique_objects": 21,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 21,
+          "k4_forced_within_universe": 21
+        },
+        "plus_degree": {
+          "classes": 21,
+          "unique_objects": 21,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 21,
+          "k4_forced_within_universe": 21
+        },
+        "plus_rooted": {
+          "classes": 21,
+          "unique_objects": 21,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 21,
+          "k4_forced_within_universe": 21
+        }
+      }
+    },
+    {
+      "n": 6,
+      "labeled_connected": 26704,
+      "unlabeled_connected": 112,
+      "stages": {
+        "adjacency": {
+          "classes": 111,
+          "unique_objects": 110,
+          "ambiguous_objects": 2,
+          "max_candidates": 2,
+          "diameter_forced_within_universe": 110,
+          "k4_forced_within_universe": 112
+        },
+        "plus_nonbacktracking": {
+          "classes": 112,
+          "unique_objects": 112,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 112,
+          "k4_forced_within_universe": 112
+        },
+        "plus_degree": {
+          "classes": 112,
+          "unique_objects": 112,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 112,
+          "k4_forced_within_universe": 112
+        },
+        "plus_rooted": {
+          "classes": 112,
+          "unique_objects": 112,
+          "ambiguous_objects": 0,
+          "max_candidates": 1,
+          "diameter_forced_within_universe": 112,
+          "k4_forced_within_universe": 112
+        }
+      }
+    }
+  ],
+  "collisions": [
+    {
+      "n": 6,
+      "stage": "adjacency",
+      "masks": [
+        671,
+        758
+      ],
+      "diameters": [
+        2,
+        4
+      ],
+      "k4": [
+        0,
+        0
+      ]
+    }
+  ],
+  "status": "PASS"
+}
