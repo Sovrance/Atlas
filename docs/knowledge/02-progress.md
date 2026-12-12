@@ -11,7 +11,9 @@
 6. FRONTIER v0.1: [topological response constraints](../frontier/topological-constraints-v0.1.md), PR #36 (1fb5275), exact finite tests and discrete response ambiguities; no physical prediction.
 7. FRONTIER-09: [modular-energy analysis](../frontier-notes/FRONTIER-09-modular-energy.md), ordinary Gibbs condition fails to control second modular moments; stronger fixed-region continuity derivation pending independent review. See [frontier ledger](09-frontier-gaps.md).
 
+8. BRIDGE-02b-R: [v0.3](../arithmetic-physical-bridge-v0.3.md), source audit and analytic rotation/composition exclusions. Fock's existing representation reused; finite noncentral left convolution excluded as a rotational scalar correction, centralization loses multiplication, scalar centered theta channels lose odd harmonics. No generic computation or target data. Commit 79b703cd0a9be950dcfb4350941da30573606b8c.
+
 ## Current state
-BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active, new independently constrained representation/map not established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
+BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active; Fock common carrier adopted, no independently constrained time generator or coupling established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
 
 Future updates append dated events, identify source commits and evidence; do not erase failed candidates. Keep index and root README concise.
