@@ -1,0 +1,37 @@
+{
+  "source_commit": "5d0b497c259dfa4939b411e8fb2e70a2f13c2a8c",
+  "method": "fetch pinned committed source and data, execute core functions in JavaScript isolate; not standalone Node CLI or independent mathematical implementation",
+  "checks": [
+    {
+      "file": "validate.mjs",
+      "committed_result": "pilot-result.json",
+      "status": "EXACT_JSON_REPLAY_MATCH"
+    },
+    {
+      "file": "tomography.mjs",
+      "committed_result": "tomography-result.json",
+      "status": "EXACT_JSON_REPLAY_MATCH"
+    },
+    {
+      "file": "concentration.mjs",
+      "committed_result": "concentration-result.json",
+      "status": "EXACT_JSON_REPLAY_MATCH"
+    },
+    {
+      "file": "tomography_extended.mjs",
+      "committed_result": "tomography-extended-result.json",
+      "status": "EXACT_JSON_REPLAY_MATCH"
+    },
+    {
+      "file": "metric_graph.mjs",
+      "committed_result": "metric-graph-result.json",
+      "status": "EXACT_JSON_REPLAY_MATCH"
+    },
+    {
+      "file": "certify_concentration.mjs",
+      "committed_result": "concentration-certificate.json",
+      "status": "EXACT_JSON_REPLAY_MATCH",
+      "negative_control": "incomplete c grid rejected"
+    }
+  ]
+}
