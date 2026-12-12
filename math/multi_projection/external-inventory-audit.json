@@ -1,0 +1,22 @@
+{
+  "source": "https://github.com/leoask2002/Riemann-Hypothesis-a-Human-Centric-Proof-Analysis",
+  "revision": "5368c189c53ad0b3e8dde49133a58ae754a31fa1",
+  "input_blob_ids": {
+    "data/operations.csv": "2fd31220677ab98acdf69e5c43843e3b108bcbcd",
+    "reconstruction-v2/rh-methods.csv": "4d9655767310d74f7ba1f32614e786921fc4d4f9"
+  },
+  "operations_total": 78,
+  "selected": 58,
+  "counts": {
+    "1 | derived": 13,
+    "2+ | derived": 32,
+    "0 | derived": 7,
+    "2+ | scope": 1,
+    "2+ | open": 1,
+    "1 | open": 1,
+    "0 | open": 3
+  },
+  "status": "PASS",
+  "execution": "Parsed pinned upstream CSVs directly through GitHub connector with independent JavaScript CSV reader; Python adapter not run against actual upstream checkout because network blocked. No raw external rows vendored.",
+  "license": "arXiv non-exclusive distribution; repository root LICENSE not found and API license null; reference-only pending permission"
+}
