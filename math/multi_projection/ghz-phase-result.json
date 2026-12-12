@@ -1,0 +1,44 @@
+{
+  "scope": "four labeled GHZ phase Gibbs fixtures; exact Pauli expectations and ideal independent-shot design, no physical experiments",
+  "phase_labels": [
+    "+1",
+    "-1",
+    "+i",
+    "-i"
+  ],
+  "thermal_scale": "15/31",
+  "nonidentity_observables": 255,
+  "proper_support_observables": 174,
+  "informative_full_support": 16,
+  "global_spectrum": {
+    "0": 1,
+    "1": 15
+  },
+  "chosen": [
+    {
+      "label": "XXXX",
+      "weight": 4,
+      "values": [
+        1,
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "YXXX",
+      "weight": 4,
+      "values": [
+        0,
+        0,
+        1,
+        -1
+      ]
+    }
+  ],
+  "minimum_worst_case_exact_queries": 2,
+  "shots_per_observable": 206,
+  "total_shots": 412,
+  "union_failure_upper": "<1/100 (ideal iid)",
+  "status": "PASS"
+}
