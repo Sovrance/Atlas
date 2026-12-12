@@ -1,5 +1,5 @@
 // Exact rational residual and Schur inertia checks for regular even prolate modes.
-function prolateCert(){
+function prolateCert(scales=[3,9,13]){
  const assert=(v,m)=>{if(!v)throw Error(m)};
  const abs=x=>x<0n?-x:x;function gcd(a,b){while(b){[a,b]=[b,a%b]}return abs(a);}
  const R=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);assert(b!==0n,"zero denominator");if(b<0n){a=-a;b=-b;}const g=gcd(a,b);return [a/g,b/g];};
@@ -9,7 +9,7 @@ function prolateCert(){
  const a=atan(5,24),b=atan(239,12);assert((16n*a[0]-4n*b[1])*S>P*U&&(16n*a[1]-4n*b[0])*S<(P+1n)*U,"pi proof");
  function coeff(n){const up=R((n+1)*(n+2),(2*n+1)*(2*n+3)),down=n<2?z:R(n*(n-1),(2*n+1)*(2*n-1)),mid=add(R((n+1)**2,(2*n+1)*(2*n+3)),n?R(n*n,(2*n+1)*(2*n-1)):z);return {up,down,mid};}
  const rows=[];
- for(const x of [3,9,13]){
+ for(const x of scales){
   const k=R(4n*BigInt(x*x)*P*P,S*S),kHi=R(4n*BigInt(x*x)*(P+1n)**2n,S*S),delta=R(1,10n**12n);assert(lt(sub(kHi,k),delta),"pi coefficient error");
   const N=80, g=Array.from({length:N+1},(_,i)=>R(2,4*i+1)), co=g.map((_,i)=>coeff(2*i)), diagonal=g.map((_,i)=>add(R(2*i*(2*i+1)),mul(k,co[i].mid))),off=g.slice(0,-1).map((_,i)=>mul(mul(g[i+1],k),co[i].up));
   // Numerical symmetric tridiagonal via dense Jacobi: proposal only.
@@ -32,7 +32,7 @@ function prolateCert(){
    // Full true operator differs by delta. residual <1e-7+delta <1e-6.
    assert(lt(add(R(1,10000000),delta),eps),"residual budget");
    const evLo=sub(mu,eps),evHi=add(mu,eps); // existence from residual, unique target via inertia at +-1 shifted by delta
-   assert(fullCount(add(l,delta))===j&&fullCount(sub(u,delta))===j+1,"perturbation count");
+   assert(fullCount(sub(l,delta))===j&&fullCount(add(l,delta))===j&&fullCount(sub(u,delta))===j+1&&fullCount(add(u,delta))===j+1,"perturbation count");
    modes.push({mode:2*j,mu:str(mu),eigenvalue_interval:[str(evLo),str(evHi)],residual_upper:"1/1000000",other_spectrum_distance_lower:"999999/1000000",sin_angle_upper:"1/999999",norm_squared:str(norm),residual_squared_over_norm_squared:str(div(res,norm)),trial_coefficients:v.map(str)});
   }
   rows.push({x,even_legendre_degree:2*N,modes});
