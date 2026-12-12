@@ -1,0 +1,817 @@
+{
+  "scope": "exact exploratory enumeration of connected simple graphs through seven vertices; no universal uniqueness",
+  "method": "connected vertex extension, permutation orbits, exact characteristic and Bass polynomial evaluations",
+  "rows": [
+    {
+      "n": 1,
+      "labeled": 1,
+      "unlabeled": 1,
+      "stages": {
+        "adjacency": {
+          "classes": 1,
+          "unique": 1,
+          "ambiguous": 0,
+          "diameter_forced": 1,
+          "k4_forced": 1
+        },
+        "plus_bass": {
+          "classes": 1,
+          "unique": 1,
+          "ambiguous": 0,
+          "diameter_forced": 1,
+          "k4_forced": 1
+        },
+        "plus_degree": {
+          "classes": 1,
+          "unique": 1,
+          "ambiguous": 0,
+          "diameter_forced": 1,
+          "k4_forced": 1
+        },
+        "plus_rooted": {
+          "classes": 1,
+          "unique": 1,
+          "ambiguous": 0,
+          "diameter_forced": 1,
+          "k4_forced": 1
+        }
+      }
+    },
+    {
+      "n": 2,
+      "labeled": 1,
+      "unlabeled": 1,
+      "stages": {
+        "adjacency": {
+          "classes": 1,
+          "unique": 1,
+          "ambiguous": 0,
+          "diameter_forced": 1,
+          "k4_forced": 1
+        },
+        "plus_bass": {
+          "classes": 1,
+          "unique": 1,
+          "ambiguous": 0,
+          "diameter_forced": 1,
+          "k4_forced": 1
+        },
+        "plus_degree": {
+          "classes": 1,
+          "unique": 1,
+          "ambiguous": 0,
+          "diameter_forced": 1,
+          "k4_forced": 1
+        },
+        "plus_rooted": {
+          "classes": 1,
+          "unique": 1,
+          "ambiguous": 0,
+          "diameter_forced": 1,
+          "k4_forced": 1
+        }
+      }
+    },
+    {
+      "n": 3,
+      "labeled": 4,
+      "unlabeled": 2,
+      "stages": {
+        "adjacency": {
+          "classes": 2,
+          "unique": 2,
+          "ambiguous": 0,
+          "diameter_forced": 2,
+          "k4_forced": 2
+        },
+        "plus_bass": {
+          "classes": 2,
+          "unique": 2,
+          "ambiguous": 0,
+          "diameter_forced": 2,
+          "k4_forced": 2
+        },
+        "plus_degree": {
+          "classes": 2,
+          "unique": 2,
+          "ambiguous": 0,
+          "diameter_forced": 2,
+          "k4_forced": 2
+        },
+        "plus_rooted": {
+          "classes": 2,
+          "unique": 2,
+          "ambiguous": 0,
+          "diameter_forced": 2,
+          "k4_forced": 2
+        }
+      }
+    },
+    {
+      "n": 4,
+      "labeled": 38,
+      "unlabeled": 6,
+      "stages": {
+        "adjacency": {
+          "classes": 6,
+          "unique": 6,
+          "ambiguous": 0,
+          "diameter_forced": 6,
+          "k4_forced": 6
+        },
+        "plus_bass": {
+          "classes": 6,
+          "unique": 6,
+          "ambiguous": 0,
+          "diameter_forced": 6,
+          "k4_forced": 6
+        },
+        "plus_degree": {
+          "classes": 6,
+          "unique": 6,
+          "ambiguous": 0,
+          "diameter_forced": 6,
+          "k4_forced": 6
+        },
+        "plus_rooted": {
+          "classes": 6,
+          "unique": 6,
+          "ambiguous": 0,
+          "diameter_forced": 6,
+          "k4_forced": 6
+        }
+      }
+    },
+    {
+      "n": 5,
+      "labeled": 728,
+      "unlabeled": 21,
+      "stages": {
+        "adjacency": {
+          "classes": 21,
+          "unique": 21,
+          "ambiguous": 0,
+          "diameter_forced": 21,
+          "k4_forced": 21
+        },
+        "plus_bass": {
+          "classes": 21,
+          "unique": 21,
+          "ambiguous": 0,
+          "diameter_forced": 21,
+          "k4_forced": 21
+        },
+        "plus_degree": {
+          "classes": 21,
+          "unique": 21,
+          "ambiguous": 0,
+          "diameter_forced": 21,
+          "k4_forced": 21
+        },
+        "plus_rooted": {
+          "classes": 21,
+          "unique": 21,
+          "ambiguous": 0,
+          "diameter_forced": 21,
+          "k4_forced": 21
+        }
+      }
+    },
+    {
+      "n": 6,
+      "labeled": 26704,
+      "unlabeled": 112,
+      "stages": {
+        "adjacency": {
+          "classes": 111,
+          "unique": 110,
+          "ambiguous": 2,
+          "diameter_forced": 110,
+          "k4_forced": 112
+        },
+        "plus_bass": {
+          "classes": 112,
+          "unique": 112,
+          "ambiguous": 0,
+          "diameter_forced": 112,
+          "k4_forced": 112
+        },
+        "plus_degree": {
+          "classes": 112,
+          "unique": 112,
+          "ambiguous": 0,
+          "diameter_forced": 112,
+          "k4_forced": 112
+        },
+        "plus_rooted": {
+          "classes": 112,
+          "unique": 112,
+          "ambiguous": 0,
+          "diameter_forced": 112,
+          "k4_forced": 112
+        }
+      }
+    },
+    {
+      "n": 7,
+      "labeled": 1866256,
+      "unlabeled": 853,
+      "stages": {
+        "adjacency": {
+          "classes": 821,
+          "unique": 790,
+          "ambiguous": 63,
+          "diameter_forced": 826,
+          "k4_forced": 838
+        },
+        "plus_bass": {
+          "classes": 850,
+          "unique": 847,
+          "ambiguous": 6,
+          "diameter_forced": 851,
+          "k4_forced": 853
+        },
+        "plus_degree": {
+          "classes": 853,
+          "unique": 853,
+          "ambiguous": 0,
+          "diameter_forced": 853,
+          "k4_forced": 853
+        },
+        "plus_rooted": {
+          "classes": 853,
+          "unique": 853,
+          "ambiguous": 0,
+          "diameter_forced": 853,
+          "k4_forced": 853
+        }
+      }
+    }
+  ],
+  "collisions": [
+    {
+      "n": 6,
+      "stage": "adjacency",
+      "masks": [
+        671,
+        758
+      ],
+      "diameters": [
+        2,
+        4
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        2875,
+        2547
+      ],
+      "diameters": [
+        3,
+        3
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        2943,
+        7087
+      ],
+      "diameters": [
+        2,
+        3
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        3903,
+        58997
+      ],
+      "diameters": [
+        2,
+        4
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        2553,
+        7152
+      ],
+      "diameters": [
+        3,
+        4
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        2863,
+        6830
+      ],
+      "diameters": [
+        3,
+        4
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        7930,
+        42238
+      ],
+      "diameters": [
+        2,
+        2
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        6904,
+        42108
+      ],
+      "diameters": [
+        4,
+        3
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        7865,
+        43878
+      ],
+      "diameters": [
+        3,
+        3
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        39672,
+        44342
+      ],
+      "diameters": [
+        3,
+        3
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        40698,
+        44862
+      ],
+      "diameters": [
+        2,
+        2
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        39527,
+        42103
+      ],
+      "diameters": [
+        3,
+        3
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        42415,
+        39662
+      ],
+      "diameters": [
+        3,
+        4
+      ],
+      "four_cliques": [
+        1,
+        1
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        42493,
+        43887
+      ],
+      "diameters": [
+        2,
+        3
+      ],
+      "four_cliques": [
+        1,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        42495,
+        48117
+      ],
+      "diameters": [
+        2,
+        3
+      ],
+      "four_cliques": [
+        1,
+        1
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        44463,
+        39551
+      ],
+      "diameters": [
+        3,
+        2
+      ],
+      "four_cliques": [
+        1,
+        1
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        44538,
+        59070
+      ],
+      "diameters": [
+        2,
+        2
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        44024,
+        44857
+      ],
+      "diameters": [
+        3,
+        3
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        48694,
+        48049
+      ],
+      "diameters": [
+        3,
+        3
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        48891,
+        111999
+      ],
+      "diameters": [
+        2,
+        2
+      ],
+      "four_cliques": [
+        1,
+        1
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        48892,
+        61245
+      ],
+      "diameters": [
+        2,
+        2
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        59131,
+        111595
+      ],
+      "diameters": [
+        2,
+        3
+      ],
+      "four_cliques": [
+        2,
+        1
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        39487,
+        48112
+      ],
+      "diameters": [
+        2,
+        4
+      ],
+      "four_cliques": [
+        1,
+        1
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        44287,
+        15863
+      ],
+      "diameters": [
+        2,
+        2
+      ],
+      "four_cliques": [
+        1,
+        1
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        58943,
+        111594,
+        111979
+      ],
+      "diameters": [
+        2,
+        3,
+        3
+      ],
+      "four_cliques": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        65535,
+        376830
+      ],
+      "diameters": [
+        2,
+        2
+      ],
+      "four_cliques": [
+        7,
+        9
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        112118,
+        120569
+      ],
+      "diameters": [
+        2,
+        2
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        114556,
+        122686
+      ],
+      "diameters": [
+        2,
+        2
+      ],
+      "four_cliques": [
+        0,
+        1
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        122687,
+        122619
+      ],
+      "diameters": [
+        2,
+        2
+      ],
+      "four_cliques": [
+        1,
+        1
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        120383,
+        376056
+      ],
+      "diameters": [
+        2,
+        2
+      ],
+      "four_cliques": [
+        0,
+        1
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        43884,
+        48690
+      ],
+      "diameters": [
+        4,
+        3
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "adjacency",
+      "masks": [
+        384763,
+        454463
+      ],
+      "diameters": [
+        2,
+        2
+      ],
+      "four_cliques": [
+        1,
+        2
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "plus_bass",
+      "masks": [
+        2875,
+        2547
+      ],
+      "diameters": [
+        3,
+        3
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "plus_bass",
+      "masks": [
+        39527,
+        42103
+      ],
+      "diameters": [
+        3,
+        3
+      ],
+      "four_cliques": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 7,
+      "stage": "plus_bass",
+      "masks": [
+        42415,
+        39662
+      ],
+      "diameters": [
+        3,
+        4
+      ],
+      "four_cliques": [
+        1,
+        1
+      ]
+    }
+  ],
+  "status": "PASS"
+}
