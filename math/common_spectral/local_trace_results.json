@@ -1,0 +1,19 @@
+{
+  "scope": "exact finite identities; unit scalings only; no global adelic trace or spectral operator",
+  "local_fixed_point_checks": 138,
+  "stabilized_trace_checks": 104,
+  "crt_trace_checks": 27,
+  "spherical_fourier_checks": 774,
+  "ramified_fourier_checks": 170,
+  "ramified_unit_orthogonality_checks": 6,
+  "character_projector_trace_checks": 67,
+  "identity_divergence_control": [
+    3,
+    9,
+    27
+  ],
+  "nonunit_image_size_control": 4,
+  "zero_targets_used": 0,
+  "physical_bridge": "UNTESTED",
+  "rh_proof_claim": false
+}
