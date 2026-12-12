@@ -20,3 +20,6 @@ Next source audit: oscillator/metaplectic representation and Howe duality, real 
 
 ## BRIDGE-02b-R source audit
 [Detailed source crosswalk and proof](../arithmetic-physical-bridge-v0.3.md): Fock 1935 DOI 10.1007/BF01336904; modern unitary shell map Theorem 1.14 DOI 10.1007/s00023-025-01596-6; Basile et al. Howe dual pairs DOI 10.1007/JHEP09(2020)020; quaternion Hecke action on SO(3) DOI 10.1007/s00209-020-02635-0 §6; LPS DOI 10.1002/cpa.3160390710; orthogonal modular forms and theta transfer PMC9583295. Reuse established results; no generic reimplementation. Source audit is targeted, not exhaustive novelty determination. The unresolved question is independently chosen physical dynamics, not the existence of common mathematical representations.
+
+## BRIDGE-02b-I2 source audit
+[Checkpoint v0.4](../arithmetic-physical-bridge-v0.4.md) adopts Marcolli–Tabuada (arXiv:1411.3223), Connes–Rovelli (DOI 10.1088/0264-9381/11/12/007), Maclay (DOI 10.3390/sym12081323), Burgarth–Yuasa (DOI 10.1103/PhysRevLett.108.080502), and established Coulomb partition divergence/Planck–Larkin literature (DOIs 10.1002/ctpp.70001, 10.1002/ctpp.70009). Do not reinvent modular time or generic quantum system identification. Scoped applications are not established novel theorems.
