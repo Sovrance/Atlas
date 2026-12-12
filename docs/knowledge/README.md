@@ -11,6 +11,7 @@ Start here. This is the durable handoff for the active arithmetic-to-physical mi
 | [06 — Evidence and reproducibility](06-evidence.md) | Claim registry, receipts, verification boundaries |
 | [07 — Open problems and parallel work](07-work-orders.md) | Independently assignable work packages |
 | [08 — Agent collaboration protocol](08-agent-protocol.md) | Coordination, handoffs and safe repository updates |
+| [09 — Frontier gap ledger](09-frontier-gaps.md) | Source-backed open problems, scoped results and handoffs |
 
 Canonical mathematical specifications: [v0.1](../arithmetic-physical-bridge-v0.1.md) (initial nonidentifiability), [v0.2](../arithmetic-physical-bridge-v0.2.md) (composition obstruction). [Historical archive](../legacy-research.md). Pages are a synthesized record of the research discussion, not a verbatim transcript.
 

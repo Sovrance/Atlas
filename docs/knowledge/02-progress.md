@@ -8,6 +8,9 @@
 4. Mission reset at bae888309070124d29dbec7f9ca15e03d6e50c68: prior README archived; BRIDGE-01 establishes exponent ambiguity and multiplicity mismatch. Six integer exponents, 6,144 exact multiplication checks.
 5. BRIDGE-02a: rank-r CRT arithmetic shells reproduce n^r multiplicities, rank two matches ideal Coulomb dimensions but is not selected by arithmetic. Standard diagonal Spin(4) tensor composition is incompatible with single shell multiplication; 34 coprime cases tested, 1,647 coordinate checks. [Derivations](../arithmetic-physical-bridge-v0.2.md).
 
+6. FRONTIER v0.1: [topological response constraints](../frontier/topological-constraints-v0.1.md), PR #36 (1fb5275), exact finite tests and discrete response ambiguities; no physical prediction.
+7. FRONTIER-09: [modular-energy analysis](../frontier-notes/FRONTIER-09-modular-energy.md), ordinary Gibbs condition fails to control second modular moments; stronger fixed-region continuity derivation pending independent review. See [frontier ledger](09-frontier-gaps.md).
+
 ## Current state
 BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active, new independently constrained representation/map not established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
 
