@@ -1,0 +1,32 @@
+{
+  "scope": "exact spectroscopy observation design only, no target data, no novel physics prediction",
+  "levels": [
+    "8",
+    "9",
+    "10"
+  ],
+  "reference_lower_level": 2,
+  "weights": [
+    "12544",
+    "-29160",
+    "16625"
+  ],
+  "normalization_l1": "58329",
+  "rydberg_coefficients": [
+    "15/64",
+    "77/324",
+    "6/25"
+  ],
+  "contact_coefficients": [
+    "-63/512",
+    "-721/5832",
+    "-31/250"
+  ],
+  "nuisance_dot_products": [
+    "0/1",
+    "0/1"
+  ],
+  "n4_algebraic_control_response": "-203/41996880",
+  "common_witness_negative_control": "PASS",
+  "status": "PASS"
+}
