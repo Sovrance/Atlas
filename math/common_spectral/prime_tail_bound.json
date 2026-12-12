@@ -1,0 +1,31 @@
+{
+  "scope": "analytic omitted prime-power contribution only; exact rational bound checks",
+  "rows": [
+    {
+      "width": "5/2",
+      "basis_cap": 12,
+      "frequency_bound": "8/2",
+      "exponent_lower": "2356/32",
+      "decay_rate_lower": "730/24"
+    },
+    {
+      "width": "7/2",
+      "basis_cap": 16,
+      "frequency_bound": "11/2",
+      "exponent_lower": "2257/32",
+      "decay_rate_lower": "1009/24"
+    }
+  ],
+  "cutoffs": [
+    20000,
+    40000
+  ],
+  "entry_bound": "72900/1180591620717411303424",
+  "operator_norm_bound": "1166400/1180591620717411303424",
+  "entry_less_than": "1e-16",
+  "operator_norm_less_than": "1e-15",
+  "archimedean_quadrature": "UNBOUNDED",
+  "roundoff": "UNBOUNDED",
+  "spectral_enclosure": "NOT_CERTIFIED",
+  "rh_proof_claim": false
+}
