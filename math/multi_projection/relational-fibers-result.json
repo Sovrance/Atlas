@@ -1,0 +1,788 @@
+{
+  "scope": "exact finite labeled four-qubit graph-state Gibbs family; fixed tensor factors and calibrated Pauli axes, no finite-shot claim",
+  "q": "1/16",
+  "expectation_scale": "15/31",
+  "pair_purity_denominator": 3844,
+  "graphs": 41,
+  "stages": [
+    {
+      "name": "thermal_and_singles",
+      "observables": 12,
+      "classes": 1,
+      "unique": 0,
+      "ambiguous": 41,
+      "all_pair_purities_forced": 0
+    },
+    {
+      "name": "plus_ZZ",
+      "observables": 18,
+      "classes": 1,
+      "unique": 0,
+      "ambiguous": 41,
+      "all_pair_purities_forced": 0
+    },
+    {
+      "name": "all_weight_2",
+      "observables": 66,
+      "classes": 41,
+      "unique": 41,
+      "ambiguous": 0,
+      "all_pair_purities_forced": 41
+    },
+    {
+      "name": "all_weight_3",
+      "observables": 174,
+      "classes": 41,
+      "unique": 41,
+      "ambiguous": 0,
+      "all_pair_purities_forced": 41
+    },
+    {
+      "name": "all_weight_4",
+      "observables": 255,
+      "classes": 41,
+      "unique": 41,
+      "ambiguous": 0,
+      "all_pair_purities_forced": 41
+    }
+  ],
+  "collisions": [
+    {
+      "stage": "thermal_and_singles",
+      "masks": [
+        7,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        22,
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    },
+    {
+      "stage": "plus_ZZ",
+      "masks": [
+        7,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        22,
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    }
+  ],
+  "adaptive_policy": {
+    "pauli": "XZZZ",
+    "depth": 9,
+    "branches": [
+      {
+        "value": 1,
+        "child": {
+          "pauli": "ZXII",
+          "depth": 4,
+          "branches": [
+            {
+              "value": 1,
+              "child": {
+                "pauli": "ZIXI",
+                "depth": 1,
+                "branches": [
+                  {
+                    "value": 1,
+                    "child": {
+                      "mask": 7,
+                      "depth": 0
+                    }
+                  },
+                  {
+                    "value": 0,
+                    "child": {
+                      "mask": 39,
+                      "depth": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "value": 0,
+              "child": {
+                "pauli": "ZXZI",
+                "depth": 3,
+                "branches": [
+                  {
+                    "value": 1,
+                    "child": {
+                      "pauli": "ZZXI",
+                      "depth": 1,
+                      "branches": [
+                        {
+                          "value": 1,
+                          "child": {
+                            "mask": 15,
+                            "depth": 0
+                          }
+                        },
+                        {
+                          "value": 0,
+                          "child": {
+                            "mask": 47,
+                            "depth": 0
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "value": 0,
+                    "child": {
+                      "pauli": "ZXIZ",
+                      "depth": 2,
+                      "branches": [
+                        {
+                          "value": 1,
+                          "child": {
+                            "pauli": "ZIXI",
+                            "depth": 1,
+                            "branches": [
+                              {
+                                "value": 1,
+                                "child": {
+                                  "mask": 23,
+                                  "depth": 0
+                                }
+                              },
+                              {
+                                "value": 0,
+                                "child": {
+                                  "mask": 55,
+                                  "depth": 0
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "value": 0,
+                          "child": {
+                            "pauli": "ZZXI",
+                            "depth": 1,
+                            "branches": [
+                              {
+                                "value": 1,
+                                "child": {
+                                  "mask": 31,
+                                  "depth": 0
+                                }
+                              },
+                              {
+                                "value": 0,
+                                "child": {
+                                  "mask": 63,
+                                  "depth": 0
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "value": 0,
+        "child": {
+          "pauli": "XZZI",
+          "depth": 8,
+          "branches": [
+            {
+              "value": 0,
+              "child": {
+                "pauli": "XZIZ",
+                "depth": 7,
+                "branches": [
+                  {
+                    "value": 0,
+                    "child": {
+                      "pauli": "XIZZ",
+                      "depth": 6,
+                      "branches": [
+                        {
+                          "value": 0,
+                          "child": {
+                            "pauli": "XZII",
+                            "depth": 5,
+                            "branches": [
+                              {
+                                "value": 0,
+                                "child": {
+                                  "pauli": "XIZI",
+                                  "depth": 4,
+                                  "branches": [
+                                    {
+                                      "value": 0,
+                                      "child": {
+                                        "pauli": "IXZI",
+                                        "depth": 3,
+                                        "branches": [
+                                          {
+                                            "value": 1,
+                                            "child": {
+                                              "pauli": "IZXI",
+                                              "depth": 1,
+                                              "branches": [
+                                                {
+                                                  "value": 1,
+                                                  "child": {
+                                                    "mask": 12,
+                                                    "depth": 0
+                                                  }
+                                                },
+                                                {
+                                                  "value": 0,
+                                                  "child": {
+                                                    "mask": 44,
+                                                    "depth": 0
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "value": 0,
+                                            "child": {
+                                              "pauli": "IXIZ",
+                                              "depth": 2,
+                                              "branches": [
+                                                {
+                                                  "value": 0,
+                                                  "child": {
+                                                    "pauli": "IZXI",
+                                                    "depth": 1,
+                                                    "branches": [
+                                                      {
+                                                        "value": 1,
+                                                        "child": {
+                                                          "mask": 28,
+                                                          "depth": 0
+                                                        }
+                                                      },
+                                                      {
+                                                        "value": 0,
+                                                        "child": {
+                                                          "mask": 60,
+                                                          "depth": 0
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                },
+                                                {
+                                                  "value": 1,
+                                                  "child": {
+                                                    "mask": 52,
+                                                    "depth": 0
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "value": 1,
+                                      "child": {
+                                        "pauli": "IXIZ",
+                                        "depth": 3,
+                                        "branches": [
+                                          {
+                                            "value": 1,
+                                            "child": {
+                                              "pauli": "ZIXI",
+                                              "depth": 1,
+                                              "branches": [
+                                                {
+                                                  "value": 1,
+                                                  "child": {
+                                                    "mask": 18,
+                                                    "depth": 0
+                                                  }
+                                                },
+                                                {
+                                                  "value": 0,
+                                                  "child": {
+                                                    "mask": 50,
+                                                    "depth": 0
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "value": 0,
+                                            "child": {
+                                              "pauli": "IXZI",
+                                              "depth": 2,
+                                              "branches": [
+                                                {
+                                                  "value": 0,
+                                                  "child": {
+                                                    "pauli": "ZZXI",
+                                                    "depth": 1,
+                                                    "branches": [
+                                                      {
+                                                        "value": 1,
+                                                        "child": {
+                                                          "mask": 26,
+                                                          "depth": 0
+                                                        }
+                                                      },
+                                                      {
+                                                        "value": 0,
+                                                        "child": {
+                                                          "mask": 58,
+                                                          "depth": 0
+                                                        }
+                                                      }
+                                                    ]
+                                                  }
+                                                },
+                                                {
+                                                  "value": 1,
+                                                  "child": {
+                                                    "mask": 42,
+                                                    "depth": 0
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "value": 1,
+                                "child": {
+                                  "pauli": "ZXZZ",
+                                  "depth": 3,
+                                  "branches": [
+                                    {
+                                      "value": 1,
+                                      "child": {
+                                        "pauli": "IZXI",
+                                        "depth": 1,
+                                        "branches": [
+                                          {
+                                            "value": 1,
+                                            "child": {
+                                              "mask": 25,
+                                              "depth": 0
+                                            }
+                                          },
+                                          {
+                                            "value": 0,
+                                            "child": {
+                                              "mask": 57,
+                                              "depth": 0
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "value": 0,
+                                      "child": {
+                                        "pauli": "ZXII",
+                                        "depth": 2,
+                                        "branches": [
+                                          {
+                                            "value": 1,
+                                            "child": {
+                                              "mask": 33,
+                                              "depth": 0
+                                            }
+                                          },
+                                          {
+                                            "value": 0,
+                                            "child": {
+                                              "pauli": "ZXZI",
+                                              "depth": 1,
+                                              "branches": [
+                                                {
+                                                  "value": 1,
+                                                  "child": {
+                                                    "mask": 41,
+                                                    "depth": 0
+                                                  }
+                                                },
+                                                {
+                                                  "value": 0,
+                                                  "child": {
+                                                    "mask": 49,
+                                                    "depth": 0
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "value": 1,
+                          "child": {
+                            "pauli": "IXZI",
+                            "depth": 3,
+                            "branches": [
+                              {
+                                "value": 1,
+                                "child": {
+                                  "pauli": "ZZXI",
+                                  "depth": 1,
+                                  "branches": [
+                                    {
+                                      "value": 1,
+                                      "child": {
+                                        "mask": 14,
+                                        "depth": 0
+                                      }
+                                    },
+                                    {
+                                      "value": 0,
+                                      "child": {
+                                        "mask": 46,
+                                        "depth": 0
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "value": 0,
+                                "child": {
+                                  "pauli": "IXIZ",
+                                  "depth": 2,
+                                  "branches": [
+                                    {
+                                      "value": 1,
+                                      "child": {
+                                        "pauli": "ZIXI",
+                                        "depth": 1,
+                                        "branches": [
+                                          {
+                                            "value": 1,
+                                            "child": {
+                                              "mask": 22,
+                                              "depth": 0
+                                            }
+                                          },
+                                          {
+                                            "value": 0,
+                                            "child": {
+                                              "mask": 54,
+                                              "depth": 0
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "value": 0,
+                                      "child": {
+                                        "pauli": "ZZXI",
+                                        "depth": 1,
+                                        "branches": [
+                                          {
+                                            "value": 1,
+                                            "child": {
+                                              "mask": 30,
+                                              "depth": 0
+                                            }
+                                          },
+                                          {
+                                            "value": 0,
+                                            "child": {
+                                              "mask": 62,
+                                              "depth": 0
+                                            }
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "value": 1,
+                    "child": {
+                      "pauli": "ZXZI",
+                      "depth": 3,
+                      "branches": [
+                        {
+                          "value": 1,
+                          "child": {
+                            "pauli": "IZXI",
+                            "depth": 1,
+                            "branches": [
+                              {
+                                "value": 1,
+                                "child": {
+                                  "mask": 13,
+                                  "depth": 0
+                                }
+                              },
+                              {
+                                "value": 0,
+                                "child": {
+                                  "mask": 45,
+                                  "depth": 0
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "value": 0,
+                          "child": {
+                            "pauli": "ZXZZ",
+                            "depth": 2,
+                            "branches": [
+                              {
+                                "value": 1,
+                                "child": {
+                                  "pauli": "IZXI",
+                                  "depth": 1,
+                                  "branches": [
+                                    {
+                                      "value": 1,
+                                      "child": {
+                                        "mask": 29,
+                                        "depth": 0
+                                      }
+                                    },
+                                    {
+                                      "value": 0,
+                                      "child": {
+                                        "mask": 61,
+                                        "depth": 0
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "value": 0,
+                                "child": {
+                                  "pauli": "ZXII",
+                                  "depth": 1,
+                                  "branches": [
+                                    {
+                                      "value": 1,
+                                      "child": {
+                                        "mask": 37,
+                                        "depth": 0
+                                      }
+                                    },
+                                    {
+                                      "value": 0,
+                                      "child": {
+                                        "mask": 53,
+                                        "depth": 0
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "value": 1,
+              "child": {
+                "pauli": "ZXIZ",
+                "depth": 3,
+                "branches": [
+                  {
+                    "value": 1,
+                    "child": {
+                      "pauli": "ZIXI",
+                      "depth": 1,
+                      "branches": [
+                        {
+                          "value": 1,
+                          "child": {
+                            "mask": 19,
+                            "depth": 0
+                          }
+                        },
+                        {
+                          "value": 0,
+                          "child": {
+                            "mask": 51,
+                            "depth": 0
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "value": 0,
+                    "child": {
+                      "pauli": "ZXZZ",
+                      "depth": 2,
+                      "branches": [
+                        {
+                          "value": 1,
+                          "child": {
+                            "pauli": "ZZXI",
+                            "depth": 1,
+                            "branches": [
+                              {
+                                "value": 1,
+                                "child": {
+                                  "mask": 27,
+                                  "depth": 0
+                                }
+                              },
+                              {
+                                "value": 0,
+                                "child": {
+                                  "mask": 59,
+                                  "depth": 0
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "value": 0,
+                          "child": {
+                            "pauli": "ZXII",
+                            "depth": 1,
+                            "branches": [
+                              {
+                                "value": 1,
+                                "child": {
+                                  "mask": 35,
+                                  "depth": 0
+                                }
+                              },
+                              {
+                                "value": 0,
+                                "child": {
+                                  "mask": 43,
+                                  "depth": 0
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "status": "PASS"
+}
