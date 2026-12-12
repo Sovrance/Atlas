@@ -9,6 +9,31 @@ Core documents:
 Mathematical research programs:
 - [`math/rh_weil/README.md`](math/rh_weil/README.md) — RH / Weil finite-compression verifier — finite-dimensional certificates; no RH proof. It studies polynomial compressions of the localized Weil quadratic form on one cell, and is a research program alongside the benchmarks below, not the mission of this repository.
 
+## Common Spectral Object (CSO) — new parallel research direction
+
+**Central question:** could arithmetic and physical spectra be distinct representations of a shared compositional operator structure 𝕽? Atlas will test this as a falsifiable hypothesis, not assume a common physical origin for primes, integers and atomic energy levels. The existing restraint matrix remains the controlling specification.
+
+**External mathematical development (2026-11-20):** Levent Alpöge and Claude reported formal proofs of RH and GRH for Dirichlet L-functions. Independent checks of the original and compact Lean developments are documented by [Rubinstein](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/); the [Clay Mathematics Institute's December 4 statement](https://www.claymath.org/news/millennium-prize-problems-update/) distinguishes formal verification from the ongoing work of rigorous human understanding. Atlas has not independently replayed these proofs. This does not establish an atomic-spectrum correspondence or a universal spectral object.
+
+- [CSO specification v0.1](docs/common-spectral-object-v0.1.md) — candidate classes, falsifiers, arithmetic overlay and work orders.
+- [CSO-00/02 checkpoint v0.2](docs/common-spectral-object-checkpoint-v0.2.md) — external proof provenance, coarse semantic dependency map, spectral counting obstruction and next candidate interface.
+- [Finite arithmetic benchmark](math/common_spectral/validate.py) · [certificate](math/common_spectral/certificate.json) — E0 checks of 256 integer states, 4096 composition/character pairs, 256 twisted trace coefficients, two negative controls.
+
+| Work order | Research objective | Status |
+|---|---|---|
+| CSO-00 | Audit proof statements, dependencies and arithmetic primitives | PARTIAL — source audit; local replay and exact graph open |
+| CSO-01 | Validate prime composition and twisted traces | Finite benchmark implemented (E0) |
+| CSO-02 | Reconstruct spectral operators; reject rival classes | PARTIAL — analytic obstruction; candidate implementation open |
+| CSO-03 | Test shared grammar and recover addition/distributivity | OPEN |
+| CSO-04 | Independent atomic spectroscopy tests against QED/null models | OPEN |
+| CSO-05 | Certified physical-parameter reduction | OPEN |
+
+Run the existing arithmetic benchmark: `python3 math/common_spectral/validate.py`.
+
+**First spectral finding:** the arithmetic Hamiltonian with eigenvalues log(n) has exponential eigenvalue-counting growth, whereas positive Riemann-zero ordinates have order T log T. No positive affine rescaling plus bounded self-adjoint perturbation of that Hamiltonian can reproduce the full zero spectrum. The checkpoint gives the min-max argument and a heat-trace cross-check. This excludes one candidate class, not CSO. Prioritize scaling spectral triples (Connes–Consani–Moscovici) with explicitly justified domains, trace regularization, independent zero targets and held-out tests.
+
+**Evidence discipline:** no physical matrix promotion; no change to Groundstate gates, historical RH/Weil certificates or B13-CDL assumption-taint. A shared spectral statistic alone is not evidence of a shared physical origin. The CSO track runs in parallel with the existing roadmap; promotion still requires a certified bridge and independent predictions.
+
 ## B1 — Truncated moment solver (implemented ✅)
 
 Benchmark B1 of the decoding chain: hidden moments of a finite measure are recovered through positivity + Curto–Fialkow flat extension, with **exact rational certificates**.
@@ -344,6 +369,8 @@ Design note (WP4, no code): [`docs/notes/constraint-manifest-representation-v0.m
 ## Roadmap (proposed next steps)
 
 Successor document: [`docs/roadmap-v2.md`](docs/roadmap-v2.md). Immediate:
+
+Parallel research: **CSO-00** (local replay / exact proof dependency graph) and **CSO-02** (scaling spectral triple candidate and independent spectral tests); see the [v0.2 checkpoint](docs/common-spectral-object-checkpoint-v0.2.md). Existing work-order priorities and validation gates are unchanged.
 
 1. **S5** — B7 Kelvin-relation real data.
 2. **EXP-B** — FDT audit (next puzzle-chain step after S3-EM).
