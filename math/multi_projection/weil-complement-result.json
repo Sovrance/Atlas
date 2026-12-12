@@ -1,0 +1,180 @@
+{
+  "scope": "analytic lower bound for full Fourier complement, not eigenvalue isolation; log multiplier, compressed shifts and pole norm",
+  "rows": [
+    {
+      "x": 3,
+      "bounded_perturbation_upper": {
+        "numerator": 60,
+        "denominator": 6
+      },
+      "bounds": [
+        {
+          "k": 4,
+          "T": "16",
+          "N": "256",
+          "lower_numerator": -309,
+          "lower_denominator": 24
+        },
+        {
+          "k": 8,
+          "T": "256",
+          "N": "4096",
+          "lower_numerator": -249,
+          "lower_denominator": 24
+        },
+        {
+          "k": 16,
+          "T": "65536",
+          "N": "1048576",
+          "lower_numerator": -129,
+          "lower_denominator": 24
+        },
+        {
+          "k": 24,
+          "T": "16777216",
+          "N": "268435456",
+          "lower_numerator": -9,
+          "lower_denominator": 24
+        },
+        {
+          "k": 32,
+          "T": "4294967296",
+          "N": "68719476736",
+          "lower_numerator": 111,
+          "lower_denominator": 24
+        },
+        {
+          "k": 48,
+          "T": "281474976710656",
+          "N": "4503599627370496",
+          "lower_numerator": 351,
+          "lower_denominator": 24
+        },
+        {
+          "k": 64,
+          "T": "18446744073709551616",
+          "N": "295147905179352825856",
+          "lower_numerator": 591,
+          "lower_denominator": 24
+        }
+      ]
+    },
+    {
+      "x": 9,
+      "bounded_perturbation_upper": {
+        "numerator": 116,
+        "denominator": 6
+      },
+      "bounds": [
+        {
+          "k": 4,
+          "T": "16",
+          "N": "256",
+          "lower_numerator": -533,
+          "lower_denominator": 24
+        },
+        {
+          "k": 8,
+          "T": "256",
+          "N": "4096",
+          "lower_numerator": -473,
+          "lower_denominator": 24
+        },
+        {
+          "k": 16,
+          "T": "65536",
+          "N": "1048576",
+          "lower_numerator": -353,
+          "lower_denominator": 24
+        },
+        {
+          "k": 24,
+          "T": "16777216",
+          "N": "268435456",
+          "lower_numerator": -233,
+          "lower_denominator": 24
+        },
+        {
+          "k": 32,
+          "T": "4294967296",
+          "N": "68719476736",
+          "lower_numerator": -113,
+          "lower_denominator": 24
+        },
+        {
+          "k": 48,
+          "T": "281474976710656",
+          "N": "4503599627370496",
+          "lower_numerator": 127,
+          "lower_denominator": 24
+        },
+        {
+          "k": 64,
+          "T": "18446744073709551616",
+          "N": "295147905179352825856",
+          "lower_numerator": 367,
+          "lower_denominator": 24
+        }
+      ]
+    },
+    {
+      "x": 13,
+      "bounded_perturbation_upper": {
+        "numerator": 152,
+        "denominator": 6
+      },
+      "bounds": [
+        {
+          "k": 4,
+          "T": "16",
+          "N": "256",
+          "lower_numerator": -677,
+          "lower_denominator": 24
+        },
+        {
+          "k": 8,
+          "T": "256",
+          "N": "4096",
+          "lower_numerator": -617,
+          "lower_denominator": 24
+        },
+        {
+          "k": 16,
+          "T": "65536",
+          "N": "1048576",
+          "lower_numerator": -497,
+          "lower_denominator": 24
+        },
+        {
+          "k": 24,
+          "T": "16777216",
+          "N": "268435456",
+          "lower_numerator": -377,
+          "lower_denominator": 24
+        },
+        {
+          "k": 32,
+          "T": "4294967296",
+          "N": "68719476736",
+          "lower_numerator": -257,
+          "lower_denominator": 24
+        },
+        {
+          "k": 48,
+          "T": "281474976710656",
+          "N": "4503599627370496",
+          "lower_numerator": -17,
+          "lower_denominator": 24
+        },
+        {
+          "k": 64,
+          "T": "18446744073709551616",
+          "N": "295147905179352825856",
+          "lower_numerator": 223,
+          "lower_denominator": 24
+        }
+      ]
+    }
+  ],
+  "status": "PASS"
+}
