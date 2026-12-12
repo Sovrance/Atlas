@@ -1,0 +1,117 @@
+{
+  "scope": "exact finite mathematical development fixtures, not physical predictions or empirical tests",
+  "matrices": 158,
+  "sectors": 1216,
+  "shiftChecks": 1216,
+  "nondegChecks": 1216,
+  "characterChecks": 13600,
+  "representativeChecks": 27200,
+  "congruences": 153000,
+  "e8LeadingMinors": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "4",
+    "3",
+    "2",
+    "1"
+  ],
+  "stacking": {
+    "neutralE8": {
+      "deltaC": 8,
+      "deltaSigma": 0
+    },
+    "chargedHyperbolic": {
+      "deltaC": 0,
+      "deltaSigma": 2
+    }
+  },
+  "fixtures": {
+    "toricCode": {
+      "spinNumeratorsOver8": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "sigma": "0"
+    },
+    "doubleSemion": {
+      "spinNumeratorsOver8": [
+        0,
+        0,
+        2,
+        6
+      ],
+      "sigma": "1/2"
+    },
+    "cases": [
+      {
+        "model": "toric code",
+        "D": 2,
+        "p": 1,
+        "q": 3,
+        "s": 0,
+        "r": 1,
+        "b": 0,
+        "kResidues": [],
+        "period": 3
+      },
+      {
+        "model": "double semion",
+        "D": 2,
+        "p": 1,
+        "q": 3,
+        "s": 1,
+        "r": 1,
+        "b": 0,
+        "kResidues": [
+          0
+        ],
+        "period": 3
+      },
+      {
+        "model": "toric code; alternate background",
+        "D": 2,
+        "p": 1,
+        "q": 3,
+        "s": 0,
+        "r": 1,
+        "b": 3,
+        "kResidues": [
+          1
+        ],
+        "period": 3
+      },
+      {
+        "model": "double semion; flux quarter, vacuum background",
+        "D": 2,
+        "p": 1,
+        "q": 4,
+        "s": 1,
+        "r": 1,
+        "b": 0,
+        "kResidues": [
+          0
+        ],
+        "period": 2
+      },
+      {
+        "model": "double semion; flux quarter, charged background",
+        "D": 2,
+        "p": 1,
+        "q": 4,
+        "s": 1,
+        "r": 1,
+        "b": 4,
+        "kResidues": [
+          1
+        ],
+        "period": 2
+      }
+    ]
+  },
+  "scientificVerdict": "NONIDENTIFIABLE_NO_NEW_PREDICTION",
+  "targetMeasurementsUsed": 0
+}
