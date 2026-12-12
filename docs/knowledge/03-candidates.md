@@ -20,3 +20,5 @@
 A-04 has trace zeta(beta−r), convergent beta>r+1. Compactness or Hilbert–Schmidt/trace thresholds give inequalities, not a unique exponent. A-05 requires off-diagonal irreps under fusion; Cartan product gives shifted addition n+m−1, not nm. Equal dimensions alone always permit arbitrary shellwise unitary maps and therefore cannot establish structural identification. All results restricted to declared models. Do not conflate Weil representation with Weil explicit-formula operator.
 
 Next: independently constrain physical dynamics and coupling, audit actual global transfer and correct composition. No numerical Hecke tables as a discovery objective.
+
+- A-14: BRIDGE-02b-I3 [v0.5](../arithmetic-physical-bridge-v0.5.md): fixed graded ladder algebra does not select H=f(N); additive/multiplicative label compatibility leaves exponent free. Independent b(2) would conditionally fix the multiplicative family, but no source-derived value exists. NO_PREDICTION.
