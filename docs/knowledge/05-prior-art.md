@@ -1,0 +1,19 @@
+# 05 — Prior art and adoption
+[Knowledge base](README.md)
+
+Full comparison: [MPR novelty/RH audit](../mpr-novelty-rh-audit-2026-12-12.md) and [adoption protocol](../atlas-adoption-physical-prediction-v0.1.md). Existing work is adopted for named blockers, not recreated for novelty.
+
+| Source | Use / status |
+|---|---|
+| Bost–Connes (1995), https://doi.org/10.1007/BF01589495 | Arithmetic Hamiltonian and shifts; baseline |
+| Connes–Consani–Moscovici, https://arxiv.org/abs/2511.22755 | Scaling spectra and prolate connection; historical comparator |
+| Kastoris, https://zenodo.org/records/21906620 | Interval deposit CC BY 4.0 metadata audited; archive download blocked, internal licenses and replay pending |
+| Connes–Kastoris, https://arxiv.org/abs/2612.11934 | Corrected trial form-energy theorem, statement audit; no finite gap certificate imported |
+| Askianakis, https://arxiv.org/abs/2612.00887 | 58 selected proof operations, reference-only; independent aggregate reaggregation |
+| Hydrogen symmetry review, https://doi.org/10.3390/sym12081323 | Ideal SO(4) shell representation, conventional baseline |
+| SU(2) representation theory, https://doi.org/10.1093/acprof:oso/9780199662920.003.0004 | Highest weights and Clebsch–Gordan |
+| Bullis et al., https://doi.org/10.1103/lgl2-6cb8 | Public development spectroscopy source, not holdout |
+
+Inventory pinned upstream revision 5368c189c53ad0b3e8dde49133a58ae754a31fa1; [receipt](../../math/multi_projection/external-inventory-audit.json). 58 selected operations, 48 historical whole-operation precedents, 10 constituent-only, 52 author-classified derived, 5 open, 1 scope corrected. Not an independent re-adjudication or Lean replay. No redistribution license established; do not vendor raw data. Reuse source IDs and pins, not copied prose.
+
+Next source audit: oscillator/metaplectic representation and Howe duality, real vs p-adic/global factors, theta correspondence. Locate exact theorems and licenses before incorporating code. Search for direct prior art on CRT/Spin(4) comparison before claiming novelty; current obstruction is an elementary application of established facts.
