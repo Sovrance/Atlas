@@ -1,0 +1,18 @@
+# 07 — Parallel agent work orders
+[Knowledge base](README.md)
+
+All work orders below are proposed/open unless marked executed. No agent has been assigned or launched by this document. Claim work in an issue/PR or coordination record before editing; do not assume independent agents share a chat.
+
+| ID | Stream | Deliverable / exit condition | Dependencies |
+|---|---|---|---|
+| BRIDGE-02a | Exact CRT / Spin(4) obstruction | Executed; [proof and results](../arithmetic-physical-bridge-v0.2.md) | none |
+| BRIDGE-02b-R | Representation source audit | Compare oscillator/Howe dual pairs and theta lifting; exact domains, normalization, group actions, source pins, prior art; identify or reject candidate intertwiner | 02a |
+| BRIDGE-02b-C | Composition alternatives | Formalize CRT, induction, fusion/direct sum, Cartan product as distinct operations. Exhibit consistent independently defined map or scoped exclusion. No posthoc physical projection | 02a |
+| BRIDGE-02b-I | Identifiability | Find independent arithmetic invariant fixing rank/function or prove ambiguity in a specified richer class; test shared witness, not independent fits | 01,02a |
+| PHYS-03-Q | Conventional physical baseline | Source primary transition frequency/covariance and QED computation conventions; data curator role, do not expose targets to candidate construction agents. No prediction evaluation yet | PHYS-01 |
+| ADOPT-01 | External interval package | Obtain permitted archive; inspect license/dependencies, verify digest and independently replay published scales. Only if needed for named active map | available artifact |
+| ADOPT-03 | Operation inventory | Reference-only adapter replay and provenance fields; no copyrighted rows vendored, no new 58-entry reconstruction | existing pinned sources |
+| BRIDGE-03 | Quantitative map prediction | Independent constrained map, rigorous errors, fixed calibration, discrimination beyond baseline | 02b + baseline protocol |
+| BRIDGE-04 | Empirical prediction verification | Precommitted genuinely unmeasured target and independent validation | 03 |
+
+Prioritize R/C/I in parallel, Q separately as data curator. ADOPT is dependency work only, not a revived generic Weil project. Use unique file names per stream (e.g. docs/bridge-notes/<work-id>-<revision>.md); one integrator updates central ledger and README after review. No stream can promote physical claims unilaterally.
