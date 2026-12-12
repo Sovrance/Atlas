@@ -1,0 +1,16 @@
+{
+  "source_commit": "56406a8dd62d835e63a4e6ed5192763e221c1e0e",
+  "method": "Pinned remote core functions executed in JavaScript isolate; not independent implementation or standalone Node",
+  "checks": [
+    {
+      "file": "weil_structured.mjs",
+      "result": "weil-structured-result.json",
+      "status": "EXACT_JSON_REPLAY_MATCH"
+    },
+    {
+      "file": "ghz_phase_fibers.mjs",
+      "result": "ghz-phase-result.json",
+      "status": "EXACT_JSON_REPLAY_MATCH"
+    }
+  ]
+}
