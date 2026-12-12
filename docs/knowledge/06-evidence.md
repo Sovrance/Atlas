@@ -6,6 +6,7 @@
 | E-B01 | Analytic family proof + exact finite regression | [code](../../math/physical_bridge/map_identifiability.mjs), [receipt](../../math/physical_bridge/map-identifiability-result.json), prior remote-source replay |
 | E-B02 | Analytic highest-weight proof + exact character/CRT regression | [code](../../math/physical_bridge/composition_gate.mjs), [receipt](../../math/physical_bridge/composition-gate-result.json) |
 | E-B03 | Analytic rotation, centralization and theta-kernel arguments; exact symbolic spin-2 example | [proof and scope](../arithmetic-physical-bridge-v0.3.md); no new code run or empirical evidence |
+| E-B04 | Analytic fixed-clock exclusion, minimax residual, and exact incidence identifiability proof | [v0.4](../arithmetic-physical-bridge-v0.4.md); no simulation, external proof replay or empirical evidence |
 | E-P01 | Exact algebraic measurement design | [receipt](../../math/multi_projection/spectroscopy-contrast-result.json) |
 | E-AD03 | Pinned upstream aggregate reaggregation | [receipt](../../math/multi_projection/external-inventory-audit.json), Python adapter on actual checkout not executed |
 
