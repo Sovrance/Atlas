@@ -58,6 +58,10 @@ Next: global automorphic transfer and symmetry compatibility, independently sele
 
 [BRIDGE-02b-I2 checkpoint v0.4](docs/arithmetic-physical-bridge-v0.4.md) adopts published Bost–Connes dynamics, modular time and quantum system identification. Direct fixed-clock covariance of multiplicative shifts forces logarithmic energy increments, incompatible with bounded Coulomb energies. A time-rescaling alternative admits every positive exponent. Shell-preserving arithmetic observables and their dynamics cannot identify inter-shell energy offsets. For the frozen PHYS-01 contrast, exact incidence analysis requires the four participating shells to be linked by independent energy relations in the stated observation model. Next: independently specified arithmetic degree-changing operators and their physical transformation laws, not additional shell-preserving Hecke computations. NO_PREDICTION; no target frequencies used.
 
+### Fifth result: cross-shell ladders alone do not select energy
+
+[BRIDGE-02b-I3 v0.5](docs/arithmetic-physical-bridge-v0.5.md): fixed graded operators leave H=f(N) free. A source-derived binding ratio b(2) would select the multiplicative family, but none has been established. Stop generic ladder calculations; seek independent dynamical identities.
+
 ### Physical test: hydrogen spectroscopy
 
 The development observable uses the 2S–8S, 2S–9S and 2S–10S transition frequencies, with the 1S–2S frequency as the reference. The exact contrast cancels the leading inverse-square and inverse-cube model contributions; it does not cancel full QED. See [protocol](docs/atlas-adoption-physical-prediction-v0.1.md) and [exact contrast](math/multi_projection/spectroscopy-contrast-result.json). Published measurements are development data, not prospective blind confirmation. A genuinely new prediction requires a sealed or future independent test with calibrated uncertainty.
