@@ -1,0 +1,31 @@
+# MPR v0.6 — structured Weil bounds and adversarial observations
+2026-12-12. Main, additive. No CSO, physical matrix, Groundstate or B13-CDL changes. Read the accompanying [novelty and RH audit](mpr-novelty-rh-audit-2026-12-12.md) before extending Weil certification; recent work already substantially addresses that program.
+
+## Structured Fourier complement (exact integer evaluation)
+Use the conventions of v0.5 and CCM arXiv:2511.22755v1 (3.19)–(3.20), L=log x, I=[-L/2,L/2]. The prime contribution is a weighted sum of shifts compressed to I, with symmetric nonnegative kernel in the measure sense (negative sign in A). In multiplicative coordinates u in [1,x] its row sum is
+R(u)=sum_(n=p^j<x) log(p)/sqrt(n) [1_(u>=n)+1_(u<=x/n)].
+A shift of length L has zero operator almost everywhere; omit n=x. Schur's test gives ||prime contribution||<=ess sup R. Evaluate at rational breakpoints n,x/n plus endpoints; taking inclusive inequalities overestimates both one-sided limits, so cannot underestimate. For log p use 100 terms of 2 sum_(j>=0) a^(2j+1)/(2j+1) with a=(p-1)/(p+1), ceiling each term to grid 1e-6; tail bounded by 2 a^(201)/(201(1-a^2)). Use integer square root floor on same grid, then round quotient up. No float dependence.
+
+For each pole exponential exp(+-s/2), |<e_n,exp(+-s/2)>|<=2 sqrt(L)/(pi |n|) for n!=0, because numerator exp(L/4)+exp(-L/4)<4 at x<=13. Hence ||Q_N exp(+-s/2)||^2 <=8 L/(pi^2 N) <8/(3N). The pole cross term on the complement has norm <=16/(3N). Unlike v0.5 this term decays with N.
+
+The digamma summands of v0.5 give for |t|>=16 the j=0 term >=3.99 and the integral over j>=1 >=log|t|-log(5/2). Using m(0)>-6 and log(5/2)<1 yields m(t)>log|t|-3.1. Globally m>=-6. With T=N/2^j, j>=2, low-frequency mass <=8LT/(pi^3 N)<8/(9*2^j). Fourier denominator condition T<=pi(N+1)/L holds. For N=2^k and k-j>=4, use log2>0.693 (first three positive atanh(1/3) terms). Thus the complement bound is
+-6+(1-rho)[0.693(k-j)+2.9]-sup R-16/(3N), rho=8/(9*2^j).
+Optimize over the explicitly tested dyadic ratios. All upper penalties rounded up to 1e-6 and positive product rounded down. Exact integer results:
+|x|prime shift norm upper|lower at N=4096|lower at N=65536|
+|--:|--:|--:|--:|
+|3|0.490200|1.630266|4.102601|
+|9|3.171587|-1.051121|1.421214|
+|13|4.260842|-2.140376|0.331959|
+At N=256 lower bounds are -0.853262,-3.534649,-4.623904 respectively. This improves practical direction compared with v0.5, but N=65536 still impractical for a dense interval matrix and positivity on the complement is not positivity or isolation of the full operator. No cross-block bounds or arithmetic residual computed. The proof uses elementary inequalities plus exact arithmetic, not a formal kernel certificate or independently reviewed theorem. Files weil_structured.mjs and weil-structured-result.json.
+
+## MPR-05c/08 — GHZ phase fibers
+Four phase states (|0000>+z|1111>)/sqrt2, z in {1,-1,i,-i}, H=I-P_z, rho=(I+15P_z)/31. Compute all 255 nonidentity Pauli expectations by exact Gaussian-integer amplitude sums, verify reality. All 174 proper-support expectations identical, hence all proper reductions identical by Pauli basis expansion. Sixteen full-support Pauli strings informative; each produces at most three values across four candidates, so one exact Pauli expectation cannot identify the label. XXXX and YXXX give pure-state values (1,-1,0,0) and (0,0,1,-1); thermal values scaled by alpha=15/31. Two queries optimal within this Pauli query class, not all POVMs or arbitrary joint measurements. Labels and axes fixed; not claiming local-unitary inequivalence (these GHZ phases are locally unitarily related).
+
+Finite-shot design: independently prepare state for each +/-1 Pauli shot; calibrate axes and alpha, assume iid and no model mismatch. Nearest signature succeeds if each estimated coordinate error is <alpha/2. Hoeffding and union bound give failure <=4 exp(-N alpha^2/8). Set N=206, with N alpha^2/8>=6; exact positive exponential partial sum proves exp(6)>400. Thus <1% failure using 412 total ideal shots; no device data. This is a conservative sufficient budget, not minimal. Prior art: Walck–Lyons 2008, Phys Rev Lett 100,050501, DOI 10.1103/PhysRevLett.100.050501. Treat as an exact adversarial regression. Files ghz_phase_fibers.mjs and ghz-phase-result.json.
+
+## Change in research direction
+Connes–Kastoris (2026-12-07, arXiv:2612.11934) already derive an asymptotic one-sided upper bound for the lowest Weil eigenvalue from smoothed corrected prolate trial states. Kastoris (2026-08-12, DOI 10.5281/zenodo.21906620) reports interval-certified fixed-scale positivity using multiscale Feshbach–Schur, at x=14,17,19. Andrews–Connes–La Gatta (arXiv:2611.13129, 2026-11-09) report much larger spectral computations and conditional complement bounds. Do not duplicate their generic tasks. Audit licenses, reproduce their interval package at published scales, compare operator conventions and parity, then identify a gap before extending. No import or replay of their code occurred here.
+
+A potentially cheaper eigenvector route: if A>=0 (under RH/Weil criterion, recorded as external-theorem dependence), normalized trial v has form energy <=epsilon, and an independently certified second eigenvalue >=g>0, then spectral expansion gives ||(I-P0)v||^2<=epsilon/g for a simple ground state, provided epsilon<g. More generally with a certified lower bound l on lambda0 and lambda1>=g>l, ||(I-P0)v||^2<=(epsilon-l)/(g-l). Proof: <Av,v> >= l||P0v||^2+g||(I-P0)v||^2. If lambda0<=epsilon<g, simplicity follows from the second eigenvalue bound. Unlike residual route this requires only form-domain trial and a certified spectral count, not graph-norm closeness. One-sided asymptotic bound with unspecified constants is not an explicit finite epsilon; need actual certified trial energy and second eigenvalue. No claimed new inequality; standard variational reasoning. This is now the preferred bridge gate if independent source audits support it.
+
+Replay: both new committed functions executed at pinned commit 56406a8dd62d835e63a4e6ed5192763e221c1e0e and JSON matched, see replay-v0.6.json. Standalone Node/full Atlas suite not run. All new results are model-level, no physical promotion.
