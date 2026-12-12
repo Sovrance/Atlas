@@ -17,6 +17,10 @@ flowchart TD
  V --> R["Supported, rejected, or unresolved"]
 ```
 
+## Knowledge base
+
+**[Start here — Atlas research knowledge base](docs/knowledge/README.md).** Eight indexed pages preserve the mission, research chronology, candidate ledger, physical test, prior art, evidence, work orders and agent handoff protocol. Other agents should read these pages before choosing a parallel work order; chat history is not required.
+
 ## Current research
 
 [Arithmetic-to-physical bridge specification v0.1](docs/arithmetic-physical-bridge-v0.1.md) is the controlling active roadmap.
@@ -24,7 +28,8 @@ flowchart TD
 | Work order | Objective | Status |
 |---|---|---|
 | BRIDGE-01 | Test initial arithmetic-to-Coulomb map and its identifiability | Executed; NONIDENTIFIABLE_NO_PREDICTION |
-| BRIDGE-02 | Independently constrain map, composition and representation | Primary active research |
+| BRIDGE-02a | Test arithmetic shell multiplicity and diagonal Spin(4) composition | Executed; direct equivariant tensor map excluded |
+| BRIDGE-02b | Independently constrain map, composition and representation | Primary active research |
 | BRIDGE-03 | Derive a dimensionless prediction and certify uncertainty | Gated on BRIDGE-02 |
 | BRIDGE-04 | Test a precommitted new prediction with independent evidence | Gated on BRIDGE-03 |
 | ADOPT | Audit and reuse external results for specific blockers | Active dependency discipline |
@@ -38,6 +43,12 @@ The [exact map verifier](math/physical_bridge/map_identifiability.mjs) and [exec
 ```bash
 node math/physical_bridge/map_identifiability.mjs
 ```
+
+### Second result: matching dimensions is not matching composition
+
+[BRIDGE-02a specification v0.2](docs/arithmetic-physical-bridge-v0.2.md): CRT shells of rank r have dimensions n^r and multiply by tensor product at coprime labels. Rank two matches ideal hydrogen shell dimensions but is not independently selected. Standard diagonal Spin(4) tensor composition cannot identify the product with a single shell at nm: the highest-weight difference is (n−1)(m−1)>0. Exact character and CRT checks passed for 34 coprime pairs, including 1,647 coordinate checks. [Code](math/physical_bridge/composition_gate.mjs) · [receipt](math/physical_bridge/composition-gate-result.json) · [pinned replay](math/physical_bridge/replay-v0.2.json). This excludes the specified composition, not every bridge. No measured target input or novel physical prediction.
+
+Next: independently audit oscillator/Howe and theta representations, alternative composition laws and identifiability in parallel; see [work orders](docs/knowledge/07-work-orders.md).
 
 ### Physical test: hydrogen spectroscopy
 
