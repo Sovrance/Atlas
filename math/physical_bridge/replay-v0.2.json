@@ -1,0 +1,16 @@
+{
+  "source_commit": "6432a992d1de74f17bb7abf8fb66da29e8a0014b",
+  "environment": "JavaScript isolate; core functions from pinned committed source; not standalone Node or independent implementation",
+  "checks": [
+    {
+      "file": "map_identifiability.mjs",
+      "result": "map-identifiability-result.json",
+      "status": "EXACT_JSON_REPLAY_MATCH"
+    },
+    {
+      "file": "composition_gate.mjs",
+      "result": "composition-gate-result.json",
+      "status": "EXACT_JSON_REPLAY_MATCH"
+    }
+  ]
+}
