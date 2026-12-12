@@ -1,0 +1,21 @@
+{
+  "source_commit": "87f23e30a2fc45142c8717fb4721fd5d8b0575cd",
+  "method": "pinned committed function replay in JavaScript isolate; not standalone Node or independent proof",
+  "checks": [
+    {
+      "file": "weil_complement.mjs",
+      "result": "weil-complement-result.json",
+      "status": "EXACT_JSON_REPLAY_MATCH"
+    },
+    {
+      "file": "weil_trial_bounds.mjs",
+      "result": "weil-trial-result.json",
+      "status": "EXACT_JSON_REPLAY_MATCH"
+    },
+    {
+      "file": "relational_fibers.mjs",
+      "result": "relational-fibers-result.json",
+      "status": "EXACT_JSON_REPLAY_MATCH"
+    }
+  ]
+}
