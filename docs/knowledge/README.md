@@ -13,6 +13,6 @@ Start here. This is the durable handoff for the active arithmetic-to-physical mi
 | [08 — Agent collaboration protocol](08-agent-protocol.md) | Coordination, handoffs and safe repository updates |
 | [09 — Frontier gap ledger](09-frontier-gaps.md) | Source-backed open problems, scoped results and handoffs |
 
-Canonical mathematical specifications: [v0.1](../arithmetic-physical-bridge-v0.1.md) (initial nonidentifiability), [v0.2](../arithmetic-physical-bridge-v0.2.md) (composition obstruction), [v0.3](../arithmetic-physical-bridge-v0.3.md) (Fock representation, arithmetic convolution and rotation obstruction). [Historical archive](../legacy-research.md). Pages are a synthesized record of the research discussion, not a verbatim transcript.
+Canonical mathematical specifications: [v0.1](../arithmetic-physical-bridge-v0.1.md) (initial nonidentifiability), [v0.2](../arithmetic-physical-bridge-v0.2.md) (composition obstruction), [v0.3](../arithmetic-physical-bridge-v0.3.md) (Fock representation, arithmetic convolution and rotation obstruction), [v0.4](../arithmetic-physical-bridge-v0.4.md) (clock covariance and cross-shell identifiability). [Historical archive](../legacy-research.md). Pages are a synthesized record of the research discussion, not a verbatim transcript.
 
 Current scientific verdict: **NONIDENTIFIABLE_NO_PREDICTION**. BRIDGE-02a excludes a specific direct tensor map; BRIDGE-02b is the active map-construction problem. No physical restraint promotion.
