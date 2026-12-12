@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "scientific_verdict": "NONIDENTIFIABLE_NO_PREDICTION",
+  "scope": "candidate family F_s(H_ar)=-exp(-s H_ar), s>0; exact rational integer-exponent witnesses only; no measured spectroscopy data read or fitted",
+  "rows": [
+    {
+      "exponent": "1",
+      "composition_checks": 1024,
+      "calibrated_1S_2S": "1/1",
+      "normalized_transitions": [
+        "3/4",
+        "7/9",
+        "4/5"
+      ],
+      "contrast": "28/58329"
+    },
+    {
+      "exponent": "2",
+      "composition_checks": 1024,
+      "calibrated_1S_2S": "1/1",
+      "normalized_transitions": [
+        "5/16",
+        "77/243",
+        "8/25"
+      ],
+      "contrast": "0/1"
+    },
+    {
+      "exponent": "3",
+      "composition_checks": 1024,
+      "calibrated_1S_2S": "1/1",
+      "normalized_transitions": [
+        "9/64",
+        "103/729",
+        "124/875"
+      ],
+      "contrast": "0/1"
+    },
+    {
+      "exponent": "4",
+      "composition_checks": 1024,
+      "calibrated_1S_2S": "1/1",
+      "normalized_transitions": [
+        "17/256",
+        "1309/19683",
+        "208/3125"
+      ],
+      "contrast": "203/39372075"
+    },
+    {
+      "exponent": "5",
+      "composition_checks": 1024,
+      "calibrated_1S_2S": "1/1",
+      "normalized_transitions": [
+        "33/1024",
+        "59017/1830519",
+        "3124/96875"
+      ],
+      "contrast": "58583/14646411900"
+    },
+    {
+      "exponent": "6",
+      "composition_checks": 1024,
+      "calibrated_1S_2S": "1/1",
+      "normalized_transitions": [
+        "65/4096",
+        "75911/4782969",
+        "248/15625"
+      ],
+      "contrast": "1746509/765393138000"
+    }
+  ],
+  "multiplicities": [
+    {
+      "n": 1,
+      "arithmetic": 1,
+      "coulomb_spinless": 1
+    },
+    {
+      "n": 2,
+      "arithmetic": 1,
+      "coulomb_spinless": 4
+    },
+    {
+      "n": 3,
+      "arithmetic": 1,
+      "coulomb_spinless": 9
+    },
+    {
+      "n": 4,
+      "arithmetic": 1,
+      "coulomb_spinless": 16
+    },
+    {
+      "n": 5,
+      "arithmetic": 1,
+      "coulomb_spinless": 25
+    },
+    {
+      "n": 6,
+      "arithmetic": 1,
+      "coulomb_spinless": 36
+    },
+    {
+      "n": 7,
+      "arithmetic": 1,
+      "coulomb_spinless": 49
+    },
+    {
+      "n": 8,
+      "arithmetic": 1,
+      "coulomb_spinless": 64
+    },
+    {
+      "n": 9,
+      "arithmetic": 1,
+      "coulomb_spinless": 81
+    },
+    {
+      "n": 10,
+      "arithmetic": 1,
+      "coulomb_spinless": 100
+    }
+  ],
+  "composition_checks_total": 6144,
+  "note": "All maps preserve positive normalized binding magnitude multiplication and the same single transition calibration. Distinct contrast values prove those premises do not force a target. s=2 is a known Coulomb match, not an arithmetic prediction."
+}
