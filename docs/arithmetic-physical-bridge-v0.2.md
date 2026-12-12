@@ -1,0 +1,30 @@
+# BRIDGE-02a — arithmetic multiplicities and the composition obstruction
+2026-12-12. Status: exact fixture passed; direct equivariant tensor-map class excluded. No physical prediction, no new physics claim. Independent arithmetic candidates are compared to an established *ideal spinless bound Coulomb* model; this does not concern full QED or all possible arithmetic-to-physical maps.
+
+## Arithmetic construction
+For each positive integer n and fixed nonnegative integer rank r, define A_(n,r)=ell^2((Z/nZ)^r), with the counting inner product. Its dimension is n^r. For coprime n,m, the Chinese remainder theorem yields a canonical group isomorphism (Z/nmZ)^r ≅ (Z/nZ)^r × (Z/mZ)^r and hence a unitary permutation identification A_(nm,r) ≅ A_(n,r) tensor A_(m,r). It is equivariant for the corresponding regular translation actions. This is established arithmetic and finite representation theory, not an Atlas invention. For noncoprime n,m this CRT identification is not asserted.
+
+On direct sum A_r of all shells let H_A act as log(n) on shell n. For s>0 the binding operator B_s=exp(-s H_A) is compact; trace(B_s)=zeta(s-r) if s>r+1, and diverges otherwise. B_s is Hilbert–Schmidt iff 2s>r+1. Likewise partition trace at beta is zeta(beta-r) if beta>r+1. These follow by p-series comparison, not an empirical thermal law. r=2 reproduces the n² multiplicity of ideal hydrogen, but CRT works for every r, so it does not select rank two. Neither compactness nor these summability inequalities selects s=2. r=2,s=2 is Hilbert–Schmidt but not trace class. Choosing rank two because of hydrogen is target-model input.
+
+## Physical structure and candidate test
+The spinless bound Coulomb shell P_n is the irreducible Spin(4)=SU(2)×SU(2) representation V_n boxtimes V_n, where V_n has dimension n, highest weight n-1, and spin (n-1)/2; it descends to SO(4). See https://doi.org/10.3390/sym12081323 (2020 review), https://doi.org/10.1093/acprof:oso/9780199662920.003.0004 (SU(2) representations), and https://www.math.ucdavis.edu/~bxn/introduction_to_qss-lecture4-su2.pdf (Clebsch–Gordan).
+
+Test the precise hypothesis that an arithmetic CRT tensor identification maps to ordinary diagonal physical Spin(4) tensor composition: U_(nm) must identify A_(nm,2) with P_(nm), and the transported CRT map must intertwine P_(nm) with P_n tensor P_m under the same fixed Spin(4) action. Dimensions agree, but representation types do not.
+
+For coprime n,m>1, the highest weight of V_(nm) is nm-1, whereas the maximum in V_n tensor V_m is n+m-2. Difference (n-1)(m-1)>0, so the characters differ. Thus no Spin(4)-equivariant unitary exists for the specified composition. In fact the two representations have no common irreducible summand, so even a nonzero intertwiner in either direction is excluded. This proof uses classical highest-weight theory. Novelty of the elementary cross-domain application is not established.
+
+By the Clebsch–Gordan rule let I(n,m)={|n-m|+1, |n-m|+3,...,n+m-1}. Then
+P_n tensor P_m ≅ direct sum_(a,b in I(n,m)) V_a boxtimes V_b.
+The product contains off-diagonal irreps a!=b, with unequal two quadratic Casimirs, not ideal hydrogen shells. The diagonal summands have total dimension sum_(a in I) a²; off-diagonal dimension is (nm)² minus that sum. The equal-Casimir shell constraint is not closed under ordinary tensor product. This rules out treating arithmetic multiplication as physical single-shell tensor multiplication without an alternative operation or enlarged category. It does not assert that a tensor product of two atoms should form one atom.
+
+Example n=2,m=3: arithmetic dimension 36 and P_6 dimension 36. Physical product decomposes as (2,2)⊕(2,4)⊕(4,2)⊕(4,4), dimensions 4+8+8+16. Here pairs denote dimensions, not spins. The two off-diagonal sectors total 16 dimensions. P_6=(6,6) is absent. A Cartan highest-weight product would instead yield P_(n+m-1); this corresponds to shifted addition, not multiplication. It is a known projection and not an invertible tensor identification.
+
+## Executed check
+[composition_gate.mjs](../math/physical_bridge/composition_gate.mjs) and composition-gate-result.json. The program checks all 34 unordered coprime pairs 2<=n<=m<=12: 1,647 CRT coordinate bijection/translation checks and 34 exact SU(2) torus character comparisons (integer weight histograms), Spin(4) dimension and off-diagonal counts, and non-equivalence to V_(nm). CRT verification is coordinatewise; rank-two result follows by product, not separate exhaustive 2D enumeration. No floating-point eigenvalues. Analytic proof above covers arbitrary coprime n,m>1.
+
+## Implication and next gates
+Do not use n² or n^-2 as evidence of a common origin when the matching exponents were chosen after knowing hydrogen. Preserve BRIDGE-01 verdict NONIDENTIFIABLE_NO_PREDICTION. Add scoped exclusion DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED. An arbitrary shellwise unitary exists by equal dimensions at r=2; pulling back all physical generators via such a unitary is tautological and imports the target model. It is not independent reconstruction.
+
+BRIDGE-02b: audit established oscillator/Howe dual-pair and theta-lift representations, explicitly state domains, real vs adelic factors, group actions, and candidate composition. Search for a source-side invariant forcing the rank, symmetry and map function, not just matching a dimension. Compare ordinary tensor product, direct sum/fusion, Cartan product, and arithmetic induction as distinct operations; any new proposal must specify what is observable and why it is fixed independently. An enlarged representation category can accommodate the off-diagonal terms, but it must justify a physical projection and predict an independently testable consequence. Do not call a freely chosen projection a prediction.
+
+BRIDGE-03/04 remain gated. No spectroscopy frequency data were accessed. No numeric error budgets needed for the exact checks; external theoretical prerequisites are literature-based, not locally formally verified. No legacy matrix or gates changed.
