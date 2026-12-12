@@ -19,7 +19,7 @@ flowchart TD
 
 ## Knowledge base
 
-**[Start here — Atlas research knowledge base](docs/knowledge/README.md).** Eight indexed pages preserve the mission, research chronology, candidate ledger, physical test, prior art, evidence, work orders and agent handoff protocol. Other agents should read these pages before choosing a parallel work order; chat history is not required.
+**[Start here — Atlas research knowledge base](docs/knowledge/README.md).** Nine indexed pages preserve the mission, research chronology, candidate ledger, physical test, prior art, evidence, work orders and agent handoff protocol. Other agents should read these pages before choosing a parallel work order; chat history is not required.
 
 ## Current research
 
@@ -48,7 +48,11 @@ node math/physical_bridge/map_identifiability.mjs
 
 [BRIDGE-02a specification v0.2](docs/arithmetic-physical-bridge-v0.2.md): CRT shells of rank r have dimensions n^r and multiply by tensor product at coprime labels. Rank two matches ideal hydrogen shell dimensions but is not independently selected. Standard diagonal Spin(4) tensor composition cannot identify the product with a single shell at nm: the highest-weight difference is (n−1)(m−1)>0. Exact character and CRT checks passed for 34 coprime pairs, including 1,647 coordinate checks. [Code](math/physical_bridge/composition_gate.mjs) · [receipt](math/physical_bridge/composition-gate-result.json) · [pinned replay](math/physical_bridge/replay-v0.2.json). This excludes the specified composition, not every bridge. No measured target input or novel physical prediction.
 
-Next: independently audit oscillator/Howe and theta representations, alternative composition laws and identifiability in parallel; see [work orders](docs/knowledge/07-work-orders.md).
+### Third result: shared representation does not select physical dynamics
+
+[BRIDGE-02b-R checkpoint v0.3](docs/arithmetic-physical-bridge-v0.3.md) adopts Fock's published unitary bound-shell map to S³ ≅ SU(2) and established quaternionic harmonic analysis. Normalized rational quaternions give an arithmetic group action, but finite-support left convolutions commute with all physical rotations on the full bound sector only if supported on the center ±1. Canonical conjugation averaging restores rotational symmetry but generally loses multiplicative operator composition; centered scalar harmonic theta channels also erase all odd-degree shells. These are scoped analytic consequences of established theory, not new physical predictions. The unresolved task is independent selection of a physical time generator, observable and coupling. No target frequencies accessed.
+
+Next: global automorphic transfer and symmetry compatibility, independently selected dynamics and alternative composition; see [work orders](docs/knowledge/07-work-orders.md).
 
 ### Physical test: hydrogen spectroscopy
 
