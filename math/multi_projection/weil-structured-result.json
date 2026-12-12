@@ -1,0 +1,309 @@
+{
+  "scope": "structured Fourier complement form lower bound; not a full spectral gap",
+  "rows": [
+    {
+      "x": 3,
+      "prime_upper_units_1e6": "490200",
+      "witness": [
+        1,
+        1
+      ],
+      "weights": [
+        {
+          "p": 2,
+          "n": 2,
+          "w": "490200"
+        }
+      ],
+      "bounds": [
+        {
+          "N": "256",
+          "k": 8,
+          "T": "32",
+          "lower_units_1e6": "-853262",
+          "pole_upper_units_1e6": "20834",
+          "ratio_exponent": 3
+        },
+        {
+          "N": "4096",
+          "k": 12,
+          "T": "512",
+          "lower_units_1e6": "1630266",
+          "pole_upper_units_1e6": "1303",
+          "ratio_exponent": 3
+        },
+        {
+          "N": "65536",
+          "k": 16,
+          "T": "4096",
+          "lower_units_1e6": "4102601",
+          "pole_upper_units_1e6": "82",
+          "ratio_exponent": 4
+        },
+        {
+          "N": "1048576",
+          "k": 20,
+          "T": "65536",
+          "lower_units_1e6": "6720676",
+          "pole_upper_units_1e6": "6",
+          "ratio_exponent": 4
+        },
+        {
+          "N": "16777216",
+          "k": 24,
+          "T": "1048576",
+          "lower_units_1e6": "9338680",
+          "pole_upper_units_1e6": "1",
+          "ratio_exponent": 4
+        },
+        {
+          "N": "4294967296",
+          "k": 32,
+          "T": "268435456",
+          "lower_units_1e6": "14574677",
+          "pole_upper_units_1e6": "1",
+          "ratio_exponent": 4
+        },
+        {
+          "N": "281474976710656",
+          "k": 48,
+          "T": "8796093022208",
+          "lower_units_1e6": "25300486",
+          "pole_upper_units_1e6": "1",
+          "ratio_exponent": 5
+        },
+        {
+          "N": "18446744073709551616",
+          "k": 64,
+          "T": "576460752303423488",
+          "lower_units_1e6": "36080483",
+          "pole_upper_units_1e6": "1",
+          "ratio_exponent": 5
+        }
+      ]
+    },
+    {
+      "x": 9,
+      "prime_upper_units_1e6": "3171587",
+      "witness": [
+        1,
+        1
+      ],
+      "weights": [
+        {
+          "p": 2,
+          "n": 2,
+          "w": "490200"
+        },
+        {
+          "p": 2,
+          "n": 4,
+          "w": "346623"
+        },
+        {
+          "p": 2,
+          "n": 8,
+          "w": "245100"
+        },
+        {
+          "p": 3,
+          "n": 3,
+          "w": "634340"
+        },
+        {
+          "p": 5,
+          "n": 5,
+          "w": "719805"
+        },
+        {
+          "p": 7,
+          "n": 7,
+          "w": "735519"
+        }
+      ],
+      "bounds": [
+        {
+          "N": "256",
+          "k": 8,
+          "T": "32",
+          "lower_units_1e6": "-3534649",
+          "pole_upper_units_1e6": "20834",
+          "ratio_exponent": 3
+        },
+        {
+          "N": "4096",
+          "k": 12,
+          "T": "512",
+          "lower_units_1e6": "-1051121",
+          "pole_upper_units_1e6": "1303",
+          "ratio_exponent": 3
+        },
+        {
+          "N": "65536",
+          "k": 16,
+          "T": "4096",
+          "lower_units_1e6": "1421214",
+          "pole_upper_units_1e6": "82",
+          "ratio_exponent": 4
+        },
+        {
+          "N": "1048576",
+          "k": 20,
+          "T": "65536",
+          "lower_units_1e6": "4039289",
+          "pole_upper_units_1e6": "6",
+          "ratio_exponent": 4
+        },
+        {
+          "N": "16777216",
+          "k": 24,
+          "T": "1048576",
+          "lower_units_1e6": "6657293",
+          "pole_upper_units_1e6": "1",
+          "ratio_exponent": 4
+        },
+        {
+          "N": "4294967296",
+          "k": 32,
+          "T": "268435456",
+          "lower_units_1e6": "11893290",
+          "pole_upper_units_1e6": "1",
+          "ratio_exponent": 4
+        },
+        {
+          "N": "281474976710656",
+          "k": 48,
+          "T": "8796093022208",
+          "lower_units_1e6": "22619099",
+          "pole_upper_units_1e6": "1",
+          "ratio_exponent": 5
+        },
+        {
+          "N": "18446744073709551616",
+          "k": 64,
+          "T": "576460752303423488",
+          "lower_units_1e6": "33399096",
+          "pole_upper_units_1e6": "1",
+          "ratio_exponent": 5
+        }
+      ]
+    },
+    {
+      "x": 13,
+      "prime_upper_units_1e6": "4260842",
+      "witness": [
+        1,
+        1
+      ],
+      "weights": [
+        {
+          "p": 2,
+          "n": 2,
+          "w": "490200"
+        },
+        {
+          "p": 2,
+          "n": 4,
+          "w": "346623"
+        },
+        {
+          "p": 2,
+          "n": 8,
+          "w": "245100"
+        },
+        {
+          "p": 3,
+          "n": 3,
+          "w": "634340"
+        },
+        {
+          "p": 3,
+          "n": 9,
+          "w": "366236"
+        },
+        {
+          "p": 5,
+          "n": 5,
+          "w": "719805"
+        },
+        {
+          "p": 7,
+          "n": 7,
+          "w": "735519"
+        },
+        {
+          "p": 11,
+          "n": 11,
+          "w": "723019"
+        }
+      ],
+      "bounds": [
+        {
+          "N": "256",
+          "k": 8,
+          "T": "32",
+          "lower_units_1e6": "-4623904",
+          "pole_upper_units_1e6": "20834",
+          "ratio_exponent": 3
+        },
+        {
+          "N": "4096",
+          "k": 12,
+          "T": "512",
+          "lower_units_1e6": "-2140376",
+          "pole_upper_units_1e6": "1303",
+          "ratio_exponent": 3
+        },
+        {
+          "N": "65536",
+          "k": 16,
+          "T": "4096",
+          "lower_units_1e6": "331959",
+          "pole_upper_units_1e6": "82",
+          "ratio_exponent": 4
+        },
+        {
+          "N": "1048576",
+          "k": 20,
+          "T": "65536",
+          "lower_units_1e6": "2950034",
+          "pole_upper_units_1e6": "6",
+          "ratio_exponent": 4
+        },
+        {
+          "N": "16777216",
+          "k": 24,
+          "T": "1048576",
+          "lower_units_1e6": "5568038",
+          "pole_upper_units_1e6": "1",
+          "ratio_exponent": 4
+        },
+        {
+          "N": "4294967296",
+          "k": 32,
+          "T": "268435456",
+          "lower_units_1e6": "10804035",
+          "pole_upper_units_1e6": "1",
+          "ratio_exponent": 4
+        },
+        {
+          "N": "281474976710656",
+          "k": 48,
+          "T": "8796093022208",
+          "lower_units_1e6": "21529844",
+          "pole_upper_units_1e6": "1",
+          "ratio_exponent": 5
+        },
+        {
+          "N": "18446744073709551616",
+          "k": 64,
+          "T": "576460752303423488",
+          "lower_units_1e6": "32309841",
+          "pole_upper_units_1e6": "1",
+          "ratio_exponent": 5
+        }
+      ]
+    }
+  ],
+  "status": "PASS"
+}
