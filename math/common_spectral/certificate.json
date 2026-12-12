@@ -1,0 +1,12 @@
+{
+  "scope": "finite exact formal arithmetic benchmark; known identities",
+  "evidence": "E0 finite integer checks only",
+  "N": 256,
+  "occupation_states": 256,
+  "composition_and_character_pairs": 4096,
+  "twisted_coefficients": 256,
+  "negative_controls_rejected": 2,
+  "physical_bridge": "UNTESTED",
+  "rh_proof_claim": false,
+  "common_object_identified": false
+}
