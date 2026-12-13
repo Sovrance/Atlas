@@ -73,3 +73,16 @@ NIS-02 stays parallel-owned; all previous pause gates remain in force.
 | CP-02,05,07–08 | Other conjectures | Brainstormed only; require architecture-specific prediction before execution |
 
 NIS-02 feasibility audit closed and physical construction paused; preserve CG-02 gate. Existing paused branches not reopened merely because a computational interpretation is proposed.
+
+## Computational-substrate v0.2 — coordinated dependency gates
+[Prior-art pruning and architecture puzzle](../computational-substrate-frontier-v0.2.md) supersedes generic exploratory order CP-01a/03a/04a; prior entries retained as history. No agent reassignment.
+
+| ID | Deliverable / gate |
+|---|---|
+| CP-06b | Parallel-owned, unchanged: independently calibrated phase witness or stop |
+| CP-LINK-01 | Main: independently specified joint lag/phase observation; audit conventional accumulator and shared-clock artifacts; choose a natural same-witness dataset or stop |
+| CP-LINK-02 | Gated: independent history/carry response and held-out prime covariance; require actual observation and reset model |
+| CP-LINK-03 | Gated: independently justified common coupling, joint cross-channel spectral/rank test; conventional common fields and electronics as rivals |
+| CP-LINK-04/07 | Gated: common source-derived prime selection and cross-domain scale/amplitude map; no generic CMB or coaction repetitions |
+
+CP-05/08 reference only; CG-02 independently gated; NIS-02 paused. Broad conjectures tagged EXPLORED do not mean experimentally disproven. Read v0.2 before new work and recheck parallel commits.
