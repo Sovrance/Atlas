@@ -6,7 +6,11 @@ Atlas investigates whether arithmetic and natural physical systems can be unders
 
 ## New exploratory direction — computational substrate
 
-[Computational substrate frontier v0.1](docs/computational-substrate-frontier-v0.1.md) is the controlling exploratory roadmap following the 2026-12-13 user-directed pivot. Provisionally assume arithmetic and physical reality are outputs of an unknown computational/compositional process; this is a hypothesis, not established evidence of simulation. Generate bold architecture-specific conjectures, derive reproducible observables and compare ordinary physical alternatives. An observationally equivalent implementation cannot be distinguished from within. Adopt five reference constructions (absolute arithmetic geometry, p-adic holography, spectral geometry, categorical reconstruction and motivic coaction) by source reference with explicit scope. CP-01 gives an exact toy prime-support covariance identity; CP-02–08 are speculative, not empirical findings. Existing validation gates and prior negative results remain binding. CG-02 and parallel NIS-02 retain their gates.
+[Computational substrate frontier v0.2](docs/computational-substrate-frontier-v0.2.md) is the controlling exploratory roadmap following the 2026-12-13 user-directed pivot. Provisionally assume arithmetic and physical reality are outputs of an unknown computational/compositional process; this is a hypothesis, not established evidence of simulation. Generate bold architecture-specific conjectures, derive reproducible observables and compare ordinary physical alternatives. An observationally equivalent implementation cannot be distinguished from within. Adopt five reference constructions (absolute arithmetic geometry, p-adic holography, spectral geometry, categorical reconstruction and motivic coaction) by source reference with explicit scope. CP-01 gives an exact toy prime-support covariance identity; CP-02–08 are speculative, not empirical findings. Existing validation gates and prior negative results remain binding. CG-02 and parallel NIS-02 retain their gates.
+
+### Conjecture dependency puzzle
+
+The [v0.2 prior-art and dependency audit](docs/computational-substrate-frontier-v0.2.md) tags all eight broad ideas with existing research. Conditional main chain: finite coarse phase register + exact reversible increments → hidden carry state → rational prime cycles → prime-support covariance → shared-readout cross-covariance, with each extra assumption explicit. Ordinary digital accumulators realize the toy; no physical discovery. Standalone CP-04 prime-radix scale searches overlap published work and a 2026 independently posted report; no null-result certification claimed. CP-06b remains parallel-owned. CP-LINK work orders prioritize a common independently calibrated physical witness rather than independent speculative fits.
 
 ## The primary research objective
 
@@ -27,7 +31,7 @@ flowchart TD
 
 ## Current research
 
-[Computational substrate frontier v0.1](docs/computational-substrate-frontier-v0.1.md) controls new conjecture exploration. The [arithmetic-to-physical bridge specification v0.1](docs/arithmetic-physical-bridge-v0.1.md) remains the conditional validation roadmap for a selected bridge; previous scoped results are preserved.
+[Computational substrate frontier v0.2](docs/computational-substrate-frontier-v0.2.md) controls new conjecture exploration. The [arithmetic-to-physical bridge specification v0.1](docs/arithmetic-physical-bridge-v0.1.md) remains the conditional validation roadmap for a selected bridge; previous scoped results are preserved.
 
 | Work order | Objective | Status |
 |---|---|---|
