@@ -34,3 +34,11 @@ All work orders below are proposed/open unless marked executed. No agent has bee
 | FRONTIER-10c | Physical relative-overlap constraint | Audit ratio/connected probes, replica correlations and twist-defect diagnostics; require named physical witness or independently discriminating observable, no generic expansion | F10a/b |
 
 Prioritize R/C/I in parallel, Q separately as data curator. ADOPT is dependency work only, not a revived generic Weil project. Use unique file names per stream (e.g. docs/bridge-notes/<work-id>-<revision>.md); one integrator updates central ledger and README after review. No stream can promote physical claims unilaterally.
+
+## Quasiperiodic reconnaissance
+| ID | Stream | Deliverable / exit condition | Dependencies |
+|---|---|---|---|
+| FRONTIER-QC-01 | Gap-label prior-art and finite-resolution audit | Executed; [note](../frontier-notes/FRONTIER-QC-01-gap-label-audit.md); no eligible novel target | Prior-art and parallel preflight |
+| FRONTIER-QC-02 | Independent discriminating witness | Gated: only a named physical system and previously unmeasured consequence with independent arithmetic constraint; no generic gap-opening calculation | QC-01 |
+
+F10c remains parallel-owned. HALL-04/F09h remain paused. At each continuation inspect latest parallel work per [protocol](08-agent-protocol.md).
