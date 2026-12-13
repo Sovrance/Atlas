@@ -25,3 +25,5 @@ E-FH02: [analytic finite-correlation certificate and counterexample](../frontier
 E-FH03: [analytic weighted tail transfer](../frontier-notes/FRONTIER-HALL-03-mixing-tail.md), conditional on quantitative pair mixing and moments p>2; second-moment-only counterexample is pairwise, not a microscopic ground state. No numerical, experimental or independent proof replay.
 
 E-FQC01: [analytic finite-window and precision controls](../frontier-notes/FRONTIER-QC-01-gap-label-audit.md); two scalar tolerance calculations checked in JavaScript using published interval; no spectral simulation, independent proof verification, or measurements. Known response only; no prediction release.
+
+E-FQC02: [analytic conditional observation test](../frontier-notes/FRONTIER-QC-02-miniband-coherence.md); exact algebra and abstract two-band example, not a physically realized Chern matrix. No numerical simulation, measured data, independent proof review or certified approximation residual. Prior published displacement is not a holdout.
