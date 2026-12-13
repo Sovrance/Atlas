@@ -84,6 +84,8 @@ The development observable uses the 2S–8S, 2S–9S and 2S–10S transition fre
 
 A subsequent [QC-02](docs/frontier-notes/FRONTIER-QC-02-miniband-coherence.md) audit identifies a published photonic-quasicrystal conjecture: approximate equal miniband populations alone cannot justify the coherent Chern-matrix expectation. The conditional error budget amplifies aggregate population error by q². No claim of an experimental discrepancy; QC-03 gated on the original supplement, newer geometric-drift theory, and independent data.
 
+[QC-03](docs/frontier-notes/FRONTIER-QC-03-geometric-drift-alias.md) adopts Xu–Yao's published geometric-drift mechanism rather than repeating it. Momentum-equivalent scattering paths in rational approximants may have distinct temporal phases; an exact kernel criterion and conditional finite-order/tail bound delimit the reduction. No new physical prediction; QC-04 paused pending an independent discriminating witness. Parallel PR #42 reviewed and preserved.
+
 ## Research discipline
 
 - Mandatory at each continuation: inspect current main, recent commits, open PRs and parallel-agent work orders; conduct source-based prior-art audit; record overlap and distinct delta. See [agent protocol](docs/knowledge/08-agent-protocol.md).
