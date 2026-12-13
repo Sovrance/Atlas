@@ -24,3 +24,5 @@ Latest checkpoint: [v0.6 — conformal multiplicativity](../arithmetic-physical-
 Latest checkpoint: [v0.7 — spectral-triple closure and bounded Hall lift](../arithmetic-physical-bridge-v0.7.md).
 
 Latest Hall checkpoint: [HALL-02 — witness audit and correlation certificate](../frontier-notes/FRONTIER-HALL-02-correlation-certificate.md).
+
+Latest Hall checkpoint: [HALL-03 — mixing-tail transfer](../frontier-notes/FRONTIER-HALL-03-mixing-tail.md).
