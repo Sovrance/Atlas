@@ -50,3 +50,11 @@ F10c remains parallel-owned. HALL-04/F09h remain paused. At each continuation in
 |---|---|---|---|
 | FRONTIER-NIS-01 | Phase-reference audit | [Executed](../frontier-notes/FRONTIER-NIS-01-phase-reference.md); scoped sign nonidentifiability and calibrated winding certificate; no new physical law | Prior-art and parallel preflight |
 | FRONTIER-NIS-02 | Negative-indicator junction extension | Gated: audit full Fanning supplement and existing MPO/defect constructions; require independently justified microscopic phase reference and a genuinely discriminating unknown consequence; stop otherwise | NIS-01 |
+
+## Cosmic-Galois reconnaissance
+| ID | Stream | Deliverable / exit condition | Dependencies |
+|---|---|---|---|
+| FRONTIER-CG-01 | Published QED coaction conjecture | Executed: [note](../frontier-notes/FRONTIER-CG-01-qed-coaction.md); scoped test and coefficient ambiguity; no prediction | Prior-art and parallel preflight |
+| FRONTIER-CG-02 | Independently computed symbolic test | Gated: locate untested higher-loop analytic mixed-Tate contribution with validated renormalized scope and compatible basis; adopt existing tooling; stop if unavailable or already checked | CG-01 |
+
+NIS-02 stays parallel-owned; all previous pause gates remain in force.
