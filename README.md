@@ -12,6 +12,10 @@ Atlas investigates whether arithmetic and natural physical systems can be unders
 
 The [v0.2 prior-art and dependency audit](docs/computational-substrate-frontier-v0.2.md) tags all eight broad ideas with existing research. Conditional main chain: finite coarse phase register + exact reversible increments → hidden carry state → rational prime cycles → prime-support covariance → shared-readout cross-covariance, with each extra assumption explicit. Ordinary digital accumulators realize the toy; no physical discovery. Standalone CP-04 prime-radix scale searches overlap published work and a 2026 independently posted report; no null-result certification claimed. CP-06b remains parallel-owned. CP-LINK work orders prioritize a common independently calibrated physical witness rather than independent speculative fits.
 
+### Constructed candidate: recurrence-maximizing arithmetic clock
+
+[CP-LINK-01](docs/frontier-notes/CP-LINK-01-landau-clock.md) adds a speculative recurrence-maximization principle to the dependency puzzle. Established Landau optimization selects prime powers at fixed additive register cost; the same carry signal determines covariance, higher moments and ideal phase revival. A local scalar modulation of alpha could couple to independently known differential optical-clock sensitivities. This is a toy architecture, not measured physics. Next: independently justify the cost, update scale and coupling; ordinary scalar fields and digital electronics remain competitors. CP-06b stays parallel-owned.
+
 ## The primary research objective
 
 Derive an explicit arithmetic-to-physical map. It must connect independently justified mathematical objects to physical observables, preserve specified structure, and make a falsifiable prediction beyond an engineered or fitted correspondence.
