@@ -62,6 +62,10 @@ Next: global automorphic transfer and symmetry compatibility, independently sele
 
 [BRIDGE-02b-I3 v0.5](docs/arithmetic-physical-bridge-v0.5.md): fixed graded operators leave H=f(N) free. A source-derived binding ratio b(2) would select the multiplicative family, but none has been established. Stop generic ladder calculations; seek independent dynamical identities.
 
+### Sixth result: conditional selection of a geometric operator
+
+[BRIDGE-02b-I4 v0.6](docs/arithmetic-physical-bridge-v0.6.md) adopts published conformal fractional spectral formulas. Exact arithmetic multiplicativity selects the order-one primitive on round S³ and, within the stipulated family and shell labeling, the auxiliary sphere dimension three. An independently imposed inverse second-order locality condition would select the known inverse-square spectrum. However, physical locality does not establish that auxiliary condition, and the physical power/coupling remains free. No new physical prediction; do not expand this family without independently justified energy-map input.
+
 ### Physical test: hydrogen spectroscopy
 
 The development observable uses the 2S–8S, 2S–9S and 2S–10S transition frequencies, with the 1S–2S frequency as the reference. The exact contrast cancels the leading inverse-square and inverse-cube model contributions; it does not cancel full QED. See [protocol](docs/atlas-adoption-physical-prediction-v0.1.md) and [exact contrast](math/multi_projection/spectroscopy-contrast-result.json). Published measurements are development data, not prospective blind confirmation. A genuinely new prediction requires a sealed or future independent test with calibrated uncertainty.
