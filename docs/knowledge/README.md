@@ -36,3 +36,5 @@ Latest QC checkpoint: [QC-03 — geometric drift and scattering-path aliases](..
 Latest cosmic-Galois checkpoint: [CG-01 — QED coaction conjecture](../frontier-notes/FRONTIER-CG-01-qed-coaction.md).
 
 **New exploratory direction (2026-12-13): [Computational substrate frontier v0.1](../computational-substrate-frontier-v0.1.md).** Five-construction adoption crosswalk, eight conjectures and CP-01 toy calculation. Conjecture generation is separate from empirical validation.
+
+**Latest exploratory roadmap:** [Computational substrate frontier v0.2 — prior-art pruning and dependency puzzle](../computational-substrate-frontier-v0.2.md). See CP-LINK gates in [work orders](07-work-orders.md); CP-06b stays parallel-owned.
