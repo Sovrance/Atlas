@@ -27,3 +27,5 @@ E-FH03: [analytic weighted tail transfer](../frontier-notes/FRONTIER-HALL-03-mix
 E-FQC01: [analytic finite-window and precision controls](../frontier-notes/FRONTIER-QC-01-gap-label-audit.md); two scalar tolerance calculations checked in JavaScript using published interval; no spectral simulation, independent proof verification, or measurements. Known response only; no prediction release.
 
 E-FQC02: [analytic conditional observation test](../frontier-notes/FRONTIER-QC-02-miniband-coherence.md); exact algebra and abstract two-band example, not a physically realized Chern matrix. No numerical simulation, measured data, independent proof review or certified approximation residual. Prior published displacement is not a holdout.
+
+E-FQC03: [analytic kernel and perturbation conditions](../frontier-notes/FRONTIER-QC-03-geometric-drift-alias.md); exact integer-count argument and conditional Neumann estimate, no certified norm ratio or physical dynamical error. No simulation or independent proof replay; no new target prediction.
