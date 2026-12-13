@@ -1,8 +1,12 @@
 # ATLAS — Arithmetic to Physical Reality
 
-**An independent mathematical route to a new physical prediction.**
+**Computational substrate conjectures: an independent route to new physical predictions.**
 
 Atlas investigates whether arithmetic and natural physical systems can be understood as representations of a shared mathematical structure. The common structure is a hypothesis, not an established fact. Our scientific goal is to derive a previously unknown property of physical reality without using the target measurement to construct or calibrate the prediction.
+
+## New exploratory direction — computational substrate
+
+[Computational substrate frontier v0.1](docs/computational-substrate-frontier-v0.1.md) is the controlling exploratory roadmap following the 2026-12-13 user-directed pivot. Provisionally assume arithmetic and physical reality are outputs of an unknown computational/compositional process; this is a hypothesis, not established evidence of simulation. Generate bold architecture-specific conjectures, derive reproducible observables and compare ordinary physical alternatives. An observationally equivalent implementation cannot be distinguished from within. Adopt five reference constructions (absolute arithmetic geometry, p-adic holography, spectral geometry, categorical reconstruction and motivic coaction) by source reference with explicit scope. CP-01 gives an exact toy prime-support covariance identity; CP-02–08 are speculative, not empirical findings. Existing validation gates and prior negative results remain binding. CG-02 and parallel NIS-02 retain their gates.
 
 ## The primary research objective
 
@@ -23,7 +27,7 @@ flowchart TD
 
 ## Current research
 
-[Arithmetic-to-physical bridge specification v0.1](docs/arithmetic-physical-bridge-v0.1.md) is the controlling active roadmap.
+[Computational substrate frontier v0.1](docs/computational-substrate-frontier-v0.1.md) controls new conjecture exploration. The [arithmetic-to-physical bridge specification v0.1](docs/arithmetic-physical-bridge-v0.1.md) remains the conditional validation roadmap for a selected bridge; previous scoped results are preserved.
 
 | Work order | Objective | Status |
 |---|---|---|
