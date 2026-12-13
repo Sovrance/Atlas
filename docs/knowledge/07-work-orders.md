@@ -24,7 +24,9 @@ All work orders below are proposed/open unless marked executed. No agent has bee
 | BRIDGE-04 | Empirical prediction verification | Precommitted genuinely unmeasured target and independent validation | 03 |
 
 | FRONTIER-09 | Infinite-dimensional modular response | Scoped fixed-region bounds refined; growing-cut counterexample even for fixed local gapped parent; [note](../frontier-notes/FRONTIER-09-local-gap.md), independent review required | FRONTIER v0.1, Yang §5.2 |
-| FRONTIER-09e | Geometry-dependent modular bounds | Seek region-growth estimates compatible with approximate-Markov decay; no uniform absolute moment assumption | F09b/c/d, Yang Appendix F, smooth spread bounds |
+| FRONTIER-09e | Geometry-dependent modular bounds | Conditional occupation-tail and cutoff transfer derived; [note](../frontier-notes/FRONTIER-09e-bosonic-cutoff.md), independent review required | F09b/c/d, Yang Theorem 2.1 and Appendix F |
+| FRONTIER-09f | Physical state-family selection | Find independently justified occupation and geometry-uniform CMI bounds in a specific interacting bosonic family; no generic simulations | F09e |
+| FRONTIER-09g | Unbounded charge response | Audit higher charge moments, exact symmetry-preserving cutoff and estimator domains | F09e/f |
 | FRONTIER-10 | Finite-replica phase robustness | Adopt Gass–Levin, Sheffer et al.; investigate relative-error control and approximate-Markov deformation, not generic tomography | FRONTIER-09 review and source audit |
 
 Prioritize R/C/I in parallel, Q separately as data curator. ADOPT is dependency work only, not a revived generic Weil project. Use unique file names per stream (e.g. docs/bridge-notes/<work-id>-<revision>.md); one integrator updates central ledger and README after review. No stream can promote physical claims unilaterally.
