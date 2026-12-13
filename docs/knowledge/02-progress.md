@@ -35,6 +35,8 @@
 
 - 2026-12-13: [computational substrate frontier v0.1](../computational-substrate-frontier-v0.1.md), source commit 0b38630f0514223b89eb7f0468099de15288a820. User-directed conjecture-first pivot; five reference constructions adopted by citation. Eight architecture hypotheses recorded. CP-01 toy covariance proven positive semidefinite and factorization identity checked for 10,000 ordered integer pairs, zero failures. No physical dataset, independent clock scale, or physical prediction. Parallel PR #43 inspected; no overlap identified in committed work.
 
+- 2026-12-13: [Computational substrate frontier v0.2](../computational-substrate-frontier-v0.2.md), source checkpoint f7936f41c383a90db53ab43984002478d7e1f734. Broad computational-universe prior-art map and scoped CP-01–08 pruning. Parallel PR #44 reviewed; CP-06b remains parallel-owned. Explicit finite carry model links CP-06 and restricted CP-03 to CP-01 covariance under added rational-step/prime assumptions, with conditional CP-02 common-readout rank test. Exact integer toy checks: 38 covariance checks, 35 distinguishable phase pairs, 210 distinct CRT tuples. All ordinary accumulator controls; no natural physical witness or prediction. CP-LINK joint gates supersede generic searches.
+
 ## Current state
 BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active; Fock common carrier adopted, no independently constrained time generator or coupling established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
 
