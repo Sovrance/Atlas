@@ -50,3 +50,6 @@ Future updates append dated events, identify source commits and evidence; do not
 
 ### Frontier normalized replica visibility (2026-12-12)
 [FRONTIER-10c](../frontier-notes/FRONTIER-10c-normalization.md): reuse F10a family to rule out a particular purity normalizer as uniform phase guarantee; derive restricted direct-replica test lower bound; audit published twist probes and finite arithmetic aliasing. No eligible witness or new physical prediction; generic replica work paused. Integration on QC-02 main preserves parallel research. Independent review pending; no simulation or formal replay.
+
+### Frontier noninvertible symmetry (2026-12-12)
+[FRONTIER-NIS-01](../frontier-notes/FRONTIER-NIS-01-phase-reference.md): December 2026 junction-circuit open direction adopted; scoped phase-insensitive recoupling and relative-spin ambiguities; conditional calibrated winding sign and leakage/error certificate from established spin-selection rule. No new SU(2)_2 junction construction or empirical prediction. Integration on QC-03 main preserves parallel work; independent review and NIS-02 physical witness remain gated.
