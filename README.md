@@ -72,7 +72,7 @@ Next: global automorphic transfer and symmetry compatibility, independently sele
 
 ### Current frontier: independent Hall-response witness
 
-[FRONTIER-HALL-02](docs/frontier-notes/FRONTIER-HALL-02-correlation-certificate.md) audits 2023–2026 cold-atom fractional Hall research. No eligible prospective witness identified. Reuse the published quantum-weight bound and obtain a conditional finite density-correlation certificate with explicit tail and finite-size error requirements. Finite momentum-grid samples alone do not certify the long-wavelength coefficient. HALL-03 seeks a bulk state family and independently justified correlation tails; no new physical prediction or BRIDGE-03/04 release.
+[FRONTIER-HALL-02](docs/frontier-notes/FRONTIER-HALL-02-correlation-certificate.md) audits 2023–2026 cold-atom fractional Hall research. No eligible prospective witness identified. Reuse the published quantum-weight bound and obtain a conditional finite density-correlation certificate with explicit tail and finite-size error requirements. Finite momentum-grid samples alone do not certify the long-wavelength coefficient. [HALL-03](docs/frontier-notes/FRONTIER-HALL-03-mixing-tail.md) adopts Rio's inequality to transfer bounded-projection clustering and occupation moments into a certified weighted tail. No eligible same-witness state identified; pause generic Hall certification pending a named independent witness. No new physical prediction or BRIDGE-03/04 release.
 
 ### Physical test: hydrogen spectroscopy
 
