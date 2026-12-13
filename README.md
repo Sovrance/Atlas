@@ -82,6 +82,8 @@ The development observable uses the 2S–8S, 2S–9S and 2S–10S transition fre
 
 [FRONTIER-QC-01](docs/frontier-notes/FRONTIER-QC-01-gap-label-audit.md) adopts established gap labeling, reported October 2026 dry almost-Mathieu gap opening, and published interval certificates. Finite-window observations cannot certify irrationality; finite-precision gap labels require independent complexity bounds. No eligible novel physical target; no duplicate gap-opening calculation. Parallel PR #41 reviewed; F10c stays with the parallel stream. QC-02 gated on an independent discriminating target.
 
+A subsequent [QC-02](docs/frontier-notes/FRONTIER-QC-02-miniband-coherence.md) audit identifies a published photonic-quasicrystal conjecture: approximate equal miniband populations alone cannot justify the coherent Chern-matrix expectation. The conditional error budget amplifies aggregate population error by q². No claim of an experimental discrepancy; QC-03 gated on the original supplement, newer geometric-drift theory, and independent data.
+
 ## Research discipline
 
 - Mandatory at each continuation: inspect current main, recent commits, open PRs and parallel-agent work orders; conduct source-based prior-art audit; record overlap and distinct delta. See [agent protocol](docs/knowledge/08-agent-protocol.md).
