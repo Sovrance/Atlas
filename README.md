@@ -70,6 +70,10 @@ Next: global automorphic transfer and symmetry compatibility, independently sele
 
 [BRIDGE-02b-I5 / FRONTIER-HALL-01 v0.7](docs/arithmetic-physical-bridge-v0.7.md) adopts existing arithmetic spectral triples and the spectral action. Neither independently selects the physical energy power; hydrogen is now a development control, reopened only for an independent dynamical principle. The parallel topological-response residue can be intersected with a published longitudinal optical-weight bound to test conditional unique Hall-response identification without a Hall measurement. No real sample or new physical law established; BRIDGE-03/04 remain gated.
 
+### Current frontier: independent Hall-response witness
+
+[FRONTIER-HALL-02](docs/frontier-notes/FRONTIER-HALL-02-correlation-certificate.md) audits 2023–2026 cold-atom fractional Hall research. No eligible prospective witness identified. Reuse the published quantum-weight bound and obtain a conditional finite density-correlation certificate with explicit tail and finite-size error requirements. Finite momentum-grid samples alone do not certify the long-wavelength coefficient. HALL-03 seeks a bulk state family and independently justified correlation tails; no new physical prediction or BRIDGE-03/04 release.
+
 ### Physical test: hydrogen spectroscopy
 
 The development observable uses the 2S–8S, 2S–9S and 2S–10S transition frequencies, with the 1S–2S frequency as the reference. The exact contrast cancels the leading inverse-square and inverse-cube model contributions; it does not cancel full QED. See [protocol](docs/atlas-adoption-physical-prediction-v0.1.md) and [exact contrast](math/multi_projection/spectroscopy-contrast-result.json). Published measurements are development data, not prospective blind confirmation. A genuinely new prediction requires a sealed or future independent test with calibrated uncertainty.
