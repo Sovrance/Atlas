@@ -64,3 +64,6 @@ Future updates append dated events, identify source commits and evidence; do not
 
 ### Parallel transition to computational substrate (2026-12-13)
 [NIS-02 closure](../frontier-notes/FRONTIER-NIS-02-closure.md) adopts known category twist and pauses unresolved microscopic extension. [CP-06a](../frontier-notes/CP-06a-phase-register.md) independently investigates fixed cyclic phase-register architecture, composition, averaging concealment and coherent repeated-winding contrast. Scalar development arithmetic only; no real measurements or new law, no independent review. CP-06b gated; other agent's CP-01/03/04 work preserved.
+
+### CP-06b/c witness and RAC compatibility (2026-12-13)
+[CP-06b/c](../frontier-notes/CP-06b-witness-rac-compatibility.md): audited public single-electron and multiply-orbiting-ion interferometry observation maps; no qualifying calibrated coherent-power dataset. Derived finite-order moment concealment and exact conditional RAC static-grid incompatibility while retaining full-cycle weighted-unitary recurrence. Main CP-LINK-01/CP-09/10 work preserved. No measurement fit, independent review, novelty clearance or physical prediction.
