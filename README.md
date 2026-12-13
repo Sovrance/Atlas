@@ -86,6 +86,10 @@ A subsequent [QC-02](docs/frontier-notes/FRONTIER-QC-02-miniband-coherence.md) a
 
 [QC-03](docs/frontier-notes/FRONTIER-QC-03-geometric-drift-alias.md) adopts Xu–Yao's published geometric-drift mechanism rather than repeating it. Momentum-equivalent scattering paths in rational approximants may have distinct temporal phases; an exact kernel criterion and conditional finite-order/tail bound delimit the reduction. No new physical prediction; QC-04 paused pending an independent discriminating witness. Parallel PR #42 reviewed and preserved.
 
+### Cosmic-Galois reconnaissance
+
+[CG-01](docs/frontier-notes/FRONTIER-CG-01-qed-coaction.md) adopts the published conjecture restricting low-weight motivic conjugates in the electron magnetic anomaly. A precise symbolic test and remaining coefficient ambiguity are recorded. The former five-loop numerical discrepancy was resolved in 2025; no new prediction or independent analytic expression has been obtained. CG-02 is gated on an untested, independently computed expression with valid scope. Parallel NIS-02 remains separate.
+
 ## Research discipline
 
 - Mandatory at each continuation: inspect current main, recent commits, open PRs and parallel-agent work orders; conduct source-based prior-art audit; record overlap and distinct delta. See [agent protocol](docs/knowledge/08-agent-protocol.md).
