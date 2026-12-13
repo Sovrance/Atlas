@@ -25,6 +25,8 @@
 
 - 2026-12-12, FRONTIER-HALL-03: [mixing and occupation-moment transfer](../frontier-notes/FRONTIER-HALL-03-mixing-tail.md), commit a612ea0ace4f1ae7ae56e6c4869bb5344cc3bae2. Adopt Rio's covariance inequality and established clustering; derive explicit weighted density-correlation tail and hard-core improvement. Audit recent Laughlin-gap work without importing fermionic or different-geometry bounds. No eligible same-witness state found; pause generic Hall certification pending a named independent witness. NO_PREDICTION.
 
+- 2026-12-12, FRONTIER-QC-01: [quasiperiodic gap labels and finite-resolution audit](../frontier-notes/FRONTIER-QC-01-gap-label-audit.md), source checkpoint 083fe6e0137e6e11ade90b0b6ee2c90de99bffc6, scalar tolerance correction 3a6a8b14d97d291d19a83c632b70b33182279771. Reviewed parallel PR #41 and latest main 3df35e6 before selection. Adopt reported October 2026 dry AMO gap theorem, existing finite-frequency gap certificates and physical gap-label observations. Derive scoped finite-window indistinguishability and bounded label/error-budget controls. No eligible novel physical target; QC-02 gated. NO_PREDICTION.
+
 ## Current state
 BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active; Fock common carrier adopted, no independently constrained time generator or coupling established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
 
