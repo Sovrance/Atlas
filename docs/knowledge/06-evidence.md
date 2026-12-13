@@ -15,3 +15,5 @@ Run from repository root: node math/physical_bridge/map_identifiability.mjs and 
 Required claim fields: ID, precise statement and quantifiers, assumptions, source/consumer, candidate witness, map and calibration provenance, units, proof or certificate, falsifier, rival model, data split, error budget, scope and verdict. Separate statement fidelity, proof validity, model fidelity, empirical validity. Historical E-ladder/FORMAL, Groundstate and CDL constraints remain binding. Never change NO_PREDICTION based on a fit or a code PASS. No empirical or novel physics claim at present.
 
 E-B05: [v0.5](../arithmetic-physical-bridge-v0.5.md), analytic graded-operator counterexample and conditional selection criterion; no code or empirical test.
+
+E-B06: [v0.6](../arithmetic-physical-bridge-v0.6.md), exact polynomial and analytic asymptotic compatibility proofs; conditional on specified geometry, labeling and operator class, no independent formal check or simulation.
