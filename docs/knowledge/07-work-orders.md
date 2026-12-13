@@ -40,6 +40,7 @@ Prioritize R/C/I in parallel, Q separately as data curator. ADOPT is dependency 
 |---|---|---|---|
 | FRONTIER-QC-01 | Gap-label prior-art and finite-resolution audit | Executed; [note](../frontier-notes/FRONTIER-QC-01-gap-label-audit.md); no eligible novel target | Prior-art and parallel preflight |
 | FRONTIER-QC-02 | Published miniband conjecture | Executed conditional audit: [note](../frontier-notes/FRONTIER-QC-02-miniband-coherence.md); named optical model, known displacement, population/coherence sufficiency gap | QC-01 |
-| FRONTIER-QC-03 | Independent dynamic rate or phase-sensitive witness | Gated: audit original supplement and Xu–Yao 2026 full theory, establish physical residual and accessible independent data or source-derived rate; require unmeasured discriminating consequence. Stop otherwise | QC-02 |
+| FRONTIER-QC-03 | Geometric-drift source audit and alias criterion | Executed: [note](../frontier-notes/FRONTIER-QC-03-geometric-drift-alias.md); published mechanism adopted, SI inaccessible, conditional alias scope only | QC-02 |
+| FRONTIER-QC-04 | Independent discriminating scattering witness | Paused: require named model, certified competing-path contribution, independently unmeasured observable and comparison to published drift theory; no generic simulation | QC-03 |
 
 F10c remains parallel-owned. HALL-04/F09h remain paused. At each continuation inspect latest parallel work per [protocol](08-agent-protocol.md).
