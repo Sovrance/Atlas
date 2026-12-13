@@ -33,3 +33,6 @@ Future updates append dated events, identify source commits and evidence; do not
 
 ### Frontier conditional bosonic transfer (2026-12-12)
 [FRONTIER-09e](../frontier-notes/FRONTIER-09e-bosonic-cutoff.md): polynomial occupation-dependent modular-log tail, explicit tensor-product cutoff transfer of Yang's finite-dimensional defect theorem, and conditional exponential deformation stability with polynomial geometric budgets. Analytic derivation pending review; no physical state family verified, no empirical prediction, no numerical/formal replay. See [gap ledger](09-frontier-gaps.md).
+
+### Frontier physical state-family and charge audit (2026-12-12)
+[FRONTIER-09f/g](../frontier-notes/FRONTIER-09fg-state-charge.md): adopted published high-temperature interacting occupation and covariance bounds; CMI remains open for this application. Derived scoped quadratic thermal control and weighted unbounded charge-form stability under fourth/sixth moment premises. No new physical prediction, no experimental targets, no external code or independent proof replay; coordinate HALL-03 on ground-state witnesses. See [gap ledger](09-frontier-gaps.md).
