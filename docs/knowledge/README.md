@@ -18,3 +18,5 @@ Canonical mathematical specifications: [v0.1](../arithmetic-physical-bridge-v0.1
 Current scientific verdict: **NONIDENTIFIABLE_NO_PREDICTION**. BRIDGE-02a excludes a specific direct tensor map; BRIDGE-02b is the active map-construction problem. No physical restraint promotion.
 
 Latest checkpoint: [v0.5 — graded morphisms](../arithmetic-physical-bridge-v0.5.md).
+
+Latest checkpoint: [v0.6 — conformal multiplicativity](../arithmetic-physical-bridge-v0.6.md).
