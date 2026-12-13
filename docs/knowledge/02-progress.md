@@ -26,3 +26,6 @@ Future updates append dated events, identify source commits and evidence; do not
 
 ### Frontier follow-on (2026-12-12)
 [FRONTIER-09b/c/d](../frontier-notes/FRONTIER-09-local-gap.md): recorded previous uncommitted oscillator counting argument, derived fixed local gapped ladder counterexample to absolute size-independent modular variance control, adopted Yang's singular-value method for a stronger fixed-region bound. Independent review pending; no nonzero J counterexample, no physical prediction. See [gap ledger](09-frontier-gaps.md).
+
+### Frontier conditional bosonic transfer (2026-12-12)
+[FRONTIER-09e](../frontier-notes/FRONTIER-09e-bosonic-cutoff.md): polynomial occupation-dependent modular-log tail, explicit tensor-product cutoff transfer of Yang's finite-dimensional defect theorem, and conditional exponential deformation stability with polynomial geometric budgets. Analytic derivation pending review; no physical state family verified, no empirical prediction, no numerical/formal replay. See [gap ledger](09-frontier-gaps.md).
