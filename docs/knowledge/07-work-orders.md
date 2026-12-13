@@ -14,7 +14,8 @@ All work orders below are proposed/open unless marked executed. No agent has bee
 | BRIDGE-02b-I5 | Independent physical energy map | Executed: [v0.7](../arithmetic-physical-bridge-v0.7.md); energy map underdetermined, hydrogen development control frozen | I4 |
 | FRONTIER-HALL-01 | Bounded Hall-response lift | Executed: conditional interval criterion; no real sample or novel physical prediction | FRONTIER v0.1, I5 |
 | FRONTIER-HALL-02 | Independent witness and optical bound | Initial audit executed: [note](../frontier-notes/FRONTIER-HALL-02-correlation-certificate.md); no eligible witness found, conditional finite-correlation certificate derived | HALL-01 |
-| FRONTIER-HALL-03 | Certified bulk correlation tails | Seek explicit state-family charge covariance tails, independent residue/background, and simultaneous finite-size/measurement bounds. Coordinate with F09f/g; stop if no discriminating unknown or feasible independent data | HALL-02 |
+| FRONTIER-HALL-03 | Certified bulk correlation tails | Executed conditional transfer; [note](../frontier-notes/FRONTIER-HALL-03-mixing-tail.md); no eligible same-witness state | HALL-02 |
+| FRONTIER-HALL-04 | Named independent witness | Paused pending specific state with quantitative tail, independent residue and unknown target. Coordinate F09h; no generic certification expansion | HALL-03 |
 | BRIDGE-02b-C2 | Alternative composition | Central/two-sided or enlarged composition, address variance obstruction and physical symmetry without importing target | R |
 | BRIDGE-02b-C | Composition alternatives | Formalize CRT, induction, fusion/direct sum, Cartan product as distinct operations. Exhibit consistent independently defined map or scoped exclusion. No posthoc physical projection | 02a |
 | BRIDGE-02b-I | Identifiability | Find independent arithmetic invariant fixing rank/function or prove ambiguity in a specified richer class; test shared witness, not independent fits | 01,02a |
