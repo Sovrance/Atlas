@@ -58,3 +58,16 @@ F10c remains parallel-owned. HALL-04/F09h remain paused. At each continuation in
 | FRONTIER-CG-02 | Independently computed symbolic test | Gated: locate untested higher-loop analytic mixed-Tate contribution with validated renormalized scope and compatible basis; adopt existing tooling; stop if unavailable or already checked | CG-01 |
 
 NIS-02 stays parallel-owned; all previous pause gates remain in force.
+
+## Computational-substrate frontier (user-directed 2026-12-13)
+[Controlling exploratory roadmap and conjecture portfolio](../computational-substrate-frontier-v0.1.md). CP-01 toy analysis executed by main research stream; all proposed tasks need a fresh overlap and prior-art check. No agents launched or reassigned.
+
+| ID | Stream | Deliverable / exit condition |
+|---|---|---|
+| AD-CS1–5 | Reference adoption | Initial five-source crosswalk executed; full theorem scope and license review only for actual dependent work |
+| CP-01a | Prime-support residual correlations | Identify calibrated public dataset, physical lag scale, conventional spectral baseline, locked test and held-out lags; stop if unavailable |
+| CP-03a | History-dependent memory | Audit complexity and process-tensor prior art; define physical cost and matched control, no generic memory tests |
+| CP-04a | Multiprime scale hierarchy | Audit log-periodic prior art and choose independent physical channel, scale and sensitivity; no posthoc spectral fitting |
+| CP-02,05–08 | Other conjectures | Brainstormed only; require architecture-specific prediction before execution |
+
+Preserve NIS-02 (parallel-owned) and CG-02 gates. Existing paused branches not reopened merely because a computational interpretation is proposed.
