@@ -22,3 +22,5 @@ A-04 has trace zeta(beta−r), convergent beta>r+1. Compactness or Hilbert–Sch
 Next: independently constrain physical dynamics and coupling, audit actual global transfer and correct composition. No numerical Hecke tables as a discovery objective.
 
 - A-14: BRIDGE-02b-I3 [v0.5](../arithmetic-physical-bridge-v0.5.md): fixed graded ladder algebra does not select H=f(N); additive/multiplicative label compatibility leaves exponent free. Independent b(2) would conditionally fix the multiplicative family, but no source-derived value exists. NO_PREDICTION.
+
+- A-15: BRIDGE-02b-I4 [v0.6](../arithmetic-physical-bridge-v0.6.md): exact compatibility of normalized conformal fractional inverse eigenvalues with arithmetic multiplication selects auxiliary round S^3 and order-one primitive within the fixed labeling/family; inverse second-order locality conditionally selects n^-2. Physical power/coupling not independently fixed; NO_PREDICTION.
