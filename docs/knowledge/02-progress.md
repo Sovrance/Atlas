@@ -21,3 +21,6 @@
 BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active; Fock common carrier adopted, no independently constrained time generator or coupling established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
 
 Future updates append dated events, identify source commits and evidence; do not erase failed candidates. Keep index and root README concise.
+
+### Frontier follow-on (2026-12-12)
+[FRONTIER-09b/c/d](../frontier-notes/FRONTIER-09-local-gap.md): recorded previous uncommitted oscillator counting argument, derived fixed local gapped ladder counterexample to absolute size-independent modular variance control, adopted Yang's singular-value method for a stronger fixed-region bound. Independent review pending; no nonzero J counterexample, no physical prediction. See [gap ledger](09-frontier-gaps.md).
