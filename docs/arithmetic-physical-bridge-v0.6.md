@@ -1,0 +1,42 @@
+# BRIDGE-02b-I4 — conformal multiplicativity selects a primitive, not physical dynamics
+2026-12-12. Base 055389b7ad0c5d9f2cf063d181d5f07334c86793.
+Verdict CONDITIONAL_OPERATOR_SELECTION / NONIDENTIFIABLE_NO_PREDICTION. No measured target data, no new physics or priority claim.
+
+## 1. Adoption and targeted source audit
+- Branson–Ørsted, "Spontaneous generation of eigenvalues", https://arxiv.org/abs/math/0506047 (2006 journal version): established conformal spectrum-generating/intertwiner methodology. Do not recreate spectra.
+- Chang–González, https://arxiv.org/abs/1003.0398 (Adv Math 2011): established conformal fractional operators and extension correspondence.
+- Chang-Lara et al., "Fractional Q-curvature on the sphere and optimal partitions", https://doi.org/10.1112/jlms.70366 (2025), HTML §2.1 eq. (2.7): exact gamma-ratio spectral formula, Lemma 2.6 identifies eigenfunctions. Formula adopted, not rederived. See also https://web.ma.utexas.edu/mediawiki/index.php/Conformally_invariant_operators for general range 0<sigma<d/2.
+- "Semiclassical Measures of Eigenfunctions of the Attractive Coulomb Operator", https://doi.org/10.1007/s00023-025-01596-6 (2025), §1.3.2 Theorem 1.14: Fock map and Riesz kernel |u-y|^-2 on S^3, existing Coulomb bound-state correspondence. This is baseline target model, not independent arithmetic derivation.
+- Girouard et al. survey https://doi.org/10.1007/s13163-023-00480-3 (Steklov boundary operator); ordinary round sphere and ball eigenvalues are classical, not new.
+- Additional search found recent work on S^3 operator powers and boundary maps (https://research.jtapps.co.uk/papers/the-round-three-sphere-in-flat-four-space-one-operator-fixes-its-jacobi). Not relied on as peer-reviewed authority; establishes reason not to claim novelty for B=sqrt(1-Delta) or its powers.
+Searches combined conformal fractional spectrum, Fock Coulomb, multiplicative gamma-ratio spectra, and sphere dimension. No exact match for the compatibility test below was identified among reviewed results; this is not proof of novelty or an exhaustive search. Full external proofs not replayed. Reuse published formulas directly, no generic numerical implementation.
+
+## 2. Candidate selection on the round S^3
+Let P_sigma be the established positive conformally covariant scalar fractional operator on the round S^3, 0<sigma<3/2, of order 2sigma. Shell n means harmonic degree n-1. Its eigenvalue is p_sigma(n)=Gamma(n+1/2+sigma)/Gamma(n+1/2-sigma). Define normalized inverse eigenvalues a_sigma(n)=p_sigma(1)/p_sigma(n). They are positive, strictly decreasing, and a(1)=1. The arithmetic condition under test is a(mn)=a(m)a(n), inherited as a hypothesis from BRIDGE-01, NOT an established physical law. We do not claim a Spin(4)-equivariant tensor composition; v0.2 excluded that separate stronger condition.
+
+Gamma recurrence gives a(n+1)/a(n)=(n+1/2-sigma)/(n+1/2+sigma). Set x=2sigma, so 0<x<3. Already the necessary condition a(4)=a(2)^2 is equivalent to
+(5-x)(7-x)(3+x)=(5+x)(7+x)(3-x).
+Subtracting RHS from LHS gives exactly 2x(x^2-1). Positivity of denominators permits the cancellation. In the specified interval this forces x=1, sigma=1/2. Conversely at sigma=1/2 the gamma ratio is p(n)=n, a(n)=1/n, so the full multiplication rule follows. This is an exact if-and-only-if within the declared one-parameter family, with a single finite witness and no data fit. At sigma=0 (excluded) the constant operator also works.
+
+The same argument works if a fixed positive power k of a is required to be completely multiplicative: positive kth root recovers the condition for a. Therefore the order-one primitive is selected but the exponent k of the physical binding map is not. P_(1/2)=sqrt(1-Delta_S3), Delta nonpositive, already known. Its normalized inverse is 1/n. This is not a new discovery of this operator; the contribution is the scoped intersection test.
+
+## 3. Does the arithmetic condition also distinguish dimension?
+Conditional extension: round S^d, integer d>=2, harmonic degree l=n-1, 0<sigma<d/2. The same published gamma formula yields
+p(n)=Gamma(n+(d-2)/2+sigma)/Gamma(n+(d-2)/2-sigma),
+a(n)=p(1)/p(n).
+Write c=(d-2)/2. By gamma recurrence a(n+1)/a(n)=(n+c-sigma)/(n+c+sigma). Strict decrease plus complete multiplicativity implies a(n)=n^-s by v0.1; Stirling asymptotic then s=2sigma. Compare the logarithmic recurrence as n->infinity:
+log((n+c-sigma)/(n+c+sigma))=-2sigma/n+2sigma*c/n²+O(n^-3).
+log((n/(n+1))^(2sigma))=-2sigma/n+sigma/n²+O(n^-3).
+Since sigma>0, c=1/2, hence d=3. Section 2 then forces sigma=1/2. Converse holds. Even ordinary coprime multiplicativity suffices: for each fixed m, take n=jm+1 tending to infinity; gamma asymptotic a(mn)/a(n)->m^-2sigma, and coprime multiplicativity forces a(m)=m^-2sigma. This also resolves the n=2,4 condition objection under the weaker arithmetic assumption. All asymptotics analytic, no truncation inference.
+
+Critical restriction: d denotes dimension of an auxiliary round sphere, not necessarily physical spacetime or configuration dimension. Label n=l+1 fixed in advance by the Fock reference and generalization; relabeling changes the conclusion. Round spheres and this fractional conformal family are imposed, not reconstructed independently from arithmetic. Thus not a derivation of three spatial dimensions. No assertion outside this class.
+
+## 4. Independent check with a local inverse operator
+If one assumes normalized binding is the inverse of a strictly positive SO(4)-invariant scalar second-order differential operator on the unit S^3, its form is L=a(-Delta)+b I with a>0, b>0 (invariance fixes principal symbol and excludes invariant first-order term). Shell eigenvalues a n²+c, c=b-a. Normalized inverse r(n)=(a+c)/(a n²+c). r(4)=r(2)^2 is equivalent to (4a+c)^2=(a+c)(16a+c), whose difference is -9ac. Thus c=0 and r(n)=1/n²; conversely multiplicativity holds. Under coprime-only multiplicativity, gamma not needed: asymptotic ratio r(mn)/r(n)->m^-2 implies same. This is a second conditional selection result. The unique normalized inverse is P_(1/2)^-2. Conventional conformal Laplacian P_1 on S^3 has eigenvalues n²-1/4, NOT n²; P_(1/2)^2 is not generally P_1 as a conformally covariant operator. Locality assumed here is locality of the inverse binding operator on auxiliary momentum sphere, not locality of physical Hamiltonian in position space. It is not implied by standard physical locality.
+
+## 5. Physical audit and stopping decision
+With b_k(n)=a_(1/2)(n)^k=n^-k, the candidate physical binding map is H=-E_* P_(1/2)^-k, k>0. Fixed k=2 would yield the known Coulomb spectrum and b(2)=1/4; k=1 gives 1/2, and every k>0 preserves arithmetic scalar multiplication. The published Fock integral equation already supplies the squared relation for the conventional Coulomb model. Importing it, or choosing an inverse second-order local operator to obtain it, reproduces the target, not an independently forced dynamical law. A norm-square interpretation would itself require a physical identification of amplitude with binding energy; Born probability rules do not imply it. No nonzero correction or independently determined coupling follows. The ideal PHYS-01 contrast is zero for k=2, known baseline, not new physics.
+
+New constraint: a correction preserving BOTH exact multiplicative scalar binding and this conformal primitive family with fixed k=2 cannot yield a nonzero deviation after the reference scale is calibrated. To produce a novel effect, specify independently motivated deformation of the geometry/operator family, scalar multiplication, or energy map; do not add arbitrary terms to fit PHYS-01. General operator covariance and physical-state maps remain open. See v0.2 for the tensor obstruction.
+
+Stop expanding this family unless a source-side principle justifies the auxiliary sphere and the physical quadratic energy map independently of Fock/Coulomb. Next I5: audit arithmetic spectral triples/Dirac operators and physically operational energy mapping, with a strict stop rule: if squared binding is imported or freely chosen, freeze hydrogen as a development control and prioritize FRONTIER's independent response constraints rather than repeating the same kinematic ambiguity. This is an active research decision, not a claim to have exhausted arithmetic-to-physical maps. No code generated or run; closed-form identities, no formal proof checker or independent review. No physical matrix promotion. Preserve parallel work.
