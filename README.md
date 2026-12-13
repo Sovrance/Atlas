@@ -78,7 +78,13 @@ Next: global automorphic transfer and symmetry compatibility, independently sele
 
 The development observable uses the 2S–8S, 2S–9S and 2S–10S transition frequencies, with the 1S–2S frequency as the reference. The exact contrast cancels the leading inverse-square and inverse-cube model contributions; it does not cancel full QED. See [protocol](docs/atlas-adoption-physical-prediction-v0.1.md) and [exact contrast](math/multi_projection/spectroscopy-contrast-result.json). Published measurements are development data, not prospective blind confirmation. A genuinely new prediction requires a sealed or future independent test with calibrated uncertainty.
 
+### Quasiperiodic reconnaissance
+
+[FRONTIER-QC-01](docs/frontier-notes/FRONTIER-QC-01-gap-label-audit.md) adopts established gap labeling, reported October 2026 dry almost-Mathieu gap opening, and published interval certificates. Finite-window observations cannot certify irrationality; finite-precision gap labels require independent complexity bounds. No eligible novel physical target; no duplicate gap-opening calculation. Parallel PR #41 reviewed; F10c stays with the parallel stream. QC-02 gated on an independent discriminating target.
+
 ## Research discipline
+
+- Mandatory at each continuation: inspect current main, recent commits, open PRs and parallel-agent work orders; conduct source-based prior-art audit; record overlap and distinct delta. See [agent protocol](docs/knowledge/08-agent-protocol.md).
 
 - Adopt established mathematics and licensed external implementations instead of duplicating them.
 - Require a common witness, fixed observation maps, independent calibration, explicit assumptions and rigorous error bounds.
