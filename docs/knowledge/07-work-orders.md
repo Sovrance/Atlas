@@ -49,7 +49,7 @@ F10c remains parallel-owned. HALL-04/F09h remain paused. At each continuation in
 | ID | Stream | Deliverable / exit condition | Dependencies |
 |---|---|---|---|
 | FRONTIER-NIS-01 | Phase-reference audit | [Executed](../frontier-notes/FRONTIER-NIS-01-phase-reference.md); scoped sign nonidentifiability and calibrated winding certificate; no new physical law | Prior-art and parallel preflight |
-| FRONTIER-NIS-02 | Negative-indicator junction extension | Gated: audit full Fanning supplement and existing MPO/defect constructions; require independently justified microscopic phase reference and a genuinely discriminating unknown consequence; stop otherwise | NIS-01 |
+| FRONTIER-NIS-02 | Negative-indicator junction extension | [Feasibility audit closed](../frontier-notes/FRONTIER-NIS-02-closure.md); known categorical twist adopted, microscopic construction not established; paused | NIS-01 |
 
 ## Cosmic-Galois reconnaissance
 | ID | Stream | Deliverable / exit condition | Dependencies |
@@ -68,6 +68,8 @@ NIS-02 stays parallel-owned; all previous pause gates remain in force.
 | CP-01a | Prime-support residual correlations | Identify calibrated public dataset, physical lag scale, conventional spectral baseline, locked test and held-out lags; stop if unavailable |
 | CP-03a | History-dependent memory | Audit complexity and process-tensor prior art; define physical cost and matched control, no generic memory tests |
 | CP-04a | Multiprime scale hierarchy | Audit log-periodic prior art and choose independent physical channel, scale and sensitivity; no posthoc spectral fitting |
-| CP-02,05–08 | Other conjectures | Brainstormed only; require architecture-specific prediction before execution |
+| CP-06a | Fixed cyclic phase-register architecture (parallel stream) | [Analytic checkpoint](../frontier-notes/CP-06a-phase-register.md): exact composition obstruction, visibility and repeated-winding contrasts; no empirical result |
+| CP-06b | Calibrated phase witness | Gated on named closed-loop data, independently fixed M or range, coherent powers and calibrated competing error intervals; stop otherwise |
+| CP-02,05,07–08 | Other conjectures | Brainstormed only; require architecture-specific prediction before execution |
 
-Preserve NIS-02 (parallel-owned) and CG-02 gates. Existing paused branches not reopened merely because a computational interpretation is proposed.
+NIS-02 feasibility audit closed and physical construction paused; preserve CG-02 gate. Existing paused branches not reopened merely because a computational interpretation is proposed.
