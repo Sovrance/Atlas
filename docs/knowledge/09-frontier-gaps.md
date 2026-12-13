@@ -33,3 +33,7 @@ No experimental target accessed for FRONTIER-09; no numerical or proof-kernel re
 
 ## FRONTIER-HALL-01/02 — Independent magnitude bound for discrete response lifts
 [Checkpoint v0.7](../arithmetic-physical-bridge-v0.7.md) combines the existing residue-class constraints from FRONTIER v0.1 with published Onishi–Fu optical-weight bounds. Exact conditional singleton test; no new topological bound claimed. HALL-02 must independently certify the complete witness, optical bound (including spectral tails), and whether any discriminating consequence remains unknown. No sample selected, no target measurement accessed. Separate from ongoing FRONTIER-09e/10.
+
+## FRONTIER-HALL-02/03 — Finite-correlation upper-bound certificate
+FRONTIER-HALL-02: [independent witness audit and finite-correlation certificate](../frontier-notes/FRONTIER-HALL-02-correlation-certificate.md), commit 976d13918ddfff5cc63bec23c7f9d252131b54f4. No eligible prospective witness identified among reviewed experiments. Adopt Onishi–Fu's trace quantum-weight bound; derive certified finite spatial-correlation and finite-momentum upper bounds with explicit tails, plus an exact grid-invisibility counterexample. Public target results visible during literature audit; no numerical target used as an input. NO_PREDICTION.
+HALL-03 seeks a specific bulk family with independently justified weighted covariance tail and finite-size transfer, with F09f/g coordination. No generic simulations or response fit. Existing HALL-01 criteria and scientific novelty gate remain binding.
