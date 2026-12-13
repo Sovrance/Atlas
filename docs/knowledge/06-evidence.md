@@ -21,3 +21,5 @@ E-B06: [v0.6](../arithmetic-physical-bridge-v0.6.md), exact polynomial and analy
 E-B07 / E-FH01: [v0.7](../arithmetic-physical-bridge-v0.7.md), analytic interval intersection and scoped commutator comparison; examples hypothetical, no numeric simulation or actual target data. Independent review and physical provenance outstanding.
 
 E-FH02: [analytic finite-correlation certificate and counterexample](../frontier-notes/FRONTIER-HALL-02-correlation-certificate.md); no eligible bulk witness, numerical simulation, or experimental data analysis. Conditional on simultaneous covariance error bounds and certified weighted tails. Independent proof review outstanding.
+
+E-FH03: [analytic weighted tail transfer](../frontier-notes/FRONTIER-HALL-03-mixing-tail.md), conditional on quantitative pair mixing and moments p>2; second-moment-only counterexample is pairwise, not a microscopic ground state. No numerical, experimental or independent proof replay.
