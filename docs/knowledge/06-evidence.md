@@ -19,3 +19,5 @@ E-B05: [v0.5](../arithmetic-physical-bridge-v0.5.md), analytic graded-operator c
 E-B06: [v0.6](../arithmetic-physical-bridge-v0.6.md), exact polynomial and analytic asymptotic compatibility proofs; conditional on specified geometry, labeling and operator class, no independent formal check or simulation.
 
 E-B07 / E-FH01: [v0.7](../arithmetic-physical-bridge-v0.7.md), analytic interval intersection and scoped commutator comparison; examples hypothetical, no numeric simulation or actual target data. Independent review and physical provenance outstanding.
+
+E-FH02: [analytic finite-correlation certificate and counterexample](../frontier-notes/FRONTIER-HALL-02-correlation-certificate.md); no eligible bulk witness, numerical simulation, or experimental data analysis. Conditional on simultaneous covariance error bounds and certified weighted tails. Independent proof review outstanding.
