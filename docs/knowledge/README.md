@@ -20,3 +20,5 @@ Current scientific verdict: **NONIDENTIFIABLE_NO_PREDICTION**. BRIDGE-02a exclud
 Latest checkpoint: [v0.5 — graded morphisms](../arithmetic-physical-bridge-v0.5.md).
 
 Latest checkpoint: [v0.6 — conformal multiplicativity](../arithmetic-physical-bridge-v0.6.md).
+
+Latest checkpoint: [v0.7 — spectral-triple closure and bounded Hall lift](../arithmetic-physical-bridge-v0.7.md).
