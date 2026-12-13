@@ -44,3 +44,9 @@ Prioritize R/C/I in parallel, Q separately as data curator. ADOPT is dependency 
 | FRONTIER-QC-04 | Independent discriminating scattering witness | Paused: require named model, certified competing-path contribution, independently unmeasured observable and comparison to published drift theory; no generic simulation | QC-03 |
 
 F10c remains parallel-owned. HALL-04/F09h remain paused. At each continuation inspect latest parallel work per [protocol](08-agent-protocol.md).
+
+## Noninvertible symmetry reconnaissance
+| ID | Stream | Deliverable / exit condition | Dependencies |
+|---|---|---|---|
+| FRONTIER-NIS-01 | Phase-reference audit | [Executed](../frontier-notes/FRONTIER-NIS-01-phase-reference.md); scoped sign nonidentifiability and calibrated winding certificate; no new physical law | Prior-art and parallel preflight |
+| FRONTIER-NIS-02 | Negative-indicator junction extension | Gated: audit full Fanning supplement and existing MPO/defect constructions; require independently justified microscopic phase reference and a genuinely discriminating unknown consequence; stop otherwise | NIS-01 |
