@@ -38,3 +38,6 @@ Future updates append dated events, identify source commits and evidence; do not
 
 ### Frontier physical state-family and charge audit (2026-12-12)
 [FRONTIER-09f/g](../frontier-notes/FRONTIER-09fg-state-charge.md): adopted published high-temperature interacting occupation and covariance bounds; CMI remains open for this application. Derived scoped quadratic thermal control and weighted unbounded charge-form stability under fourth/sixth moment premises. No new physical prediction, no experimental targets, no external code or independent proof replay; coordinate HALL-03 on ground-state witnesses. See [gap ledger](09-frontier-gaps.md).
+
+### Frontier finite-replica phase obstruction (2026-12-12)
+[FRONTIER-10a/b](../frontier-notes/FRONTIER-10a-relative-phase.md): targeted F09h audit found no eligible ground-state witness; preserve HALL-03 pause. Adopted existing replica-probe and spurious-phase literature; derived flagged mixed-state obstruction to uniform normalized phase continuity despite exponentially small CMI and actual trace distance to exact Markov states. Standard relative-overlap certificate records amplitude and branch-control requirements. Analytical derivation pending independent review; no physical geometry/ground-state claim, no numerical or empirical prediction, no formal replay or originality clearance.
