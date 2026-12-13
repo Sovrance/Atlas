@@ -57,3 +57,6 @@ Future updates append dated events, identify source commits and evidence; do not
 
 ### Frontier noninvertible symmetry (2026-12-12)
 [FRONTIER-NIS-01](../frontier-notes/FRONTIER-NIS-01-phase-reference.md): December 2026 junction-circuit open direction adopted; scoped phase-insensitive recoupling and relative-spin ambiguities; conditional calibrated winding sign and leakage/error certificate from established spin-selection rule. No new SU(2)_2 junction construction or empirical prediction. Integration on QC-03 main preserves parallel work; independent review and NIS-02 physical witness remain gated.
+
+### Parallel transition to computational substrate (2026-12-13)
+[NIS-02 closure](../frontier-notes/FRONTIER-NIS-02-closure.md) adopts known category twist and pauses unresolved microscopic extension. [CP-06a](../frontier-notes/CP-06a-phase-register.md) independently investigates fixed cyclic phase-register architecture, composition, averaging concealment and coherent repeated-winding contrast. Scalar development arithmetic only; no real measurements or new law, no independent review. CP-06b gated; other agent's CP-01/03/04 work preserved.
