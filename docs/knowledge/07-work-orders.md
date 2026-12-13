@@ -86,3 +86,9 @@ NIS-02 feasibility audit closed and physical construction paused; preserve CG-02
 | CP-LINK-04/07 | Gated: common source-derived prime selection and cross-domain scale/amplitude map; no generic CMB or coaction repetitions |
 
 CP-05/08 reference only; CG-02 independently gated; NIS-02 paused. Broad conjectures tagged EXPLORED do not mean experimentally disproven. Read v0.2 before new work and recheck parallel commits.
+
+## Constructed architecture extension (CP-LINK-01)
+- [RAC checkpoint](../frontier-notes/CP-LINK-01-landau-clock.md): toy construction executed; independent physical witness gate remains open. Do not treat toy B=12 as natural budget.
+- CP-09: investigate independently justified additive register cost and local update scale for recurrence variational principle; no posthoc integer fit. Proposed only.
+- CP-10: gated local mediator and physical transfer, with established scalar-dark-matter comparator and conservation/causality checks. Proposed only.
+- CP-LINK-02/03: remain gated on independent same-witness observations; CP-06b parallel-owned. No new agents assigned.
