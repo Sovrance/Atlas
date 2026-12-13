@@ -17,6 +17,8 @@
 
 10. BRIDGE-02b-I3 [v0.5](../arithmetic-physical-bridge-v0.5.md): fixed graded ladder algebra does not select H=f(N); additive/multiplicative label compatibility leaves exponent free. Independent b(2) would conditionally fix the multiplicative family, but no source-derived value exists. NO_PREDICTION.
 
+11. BRIDGE-02b-I4 [v0.6](../arithmetic-physical-bridge-v0.6.md): exact compatibility of normalized conformal fractional inverse eigenvalues with arithmetic multiplication selects auxiliary round S^3 and order-one primitive within the fixed labeling/family; inverse second-order locality conditionally selects n^-2. Physical power/coupling not independently fixed; NO_PREDICTION. Source checkpoint 168ad4f0ef7a8aadf76bc90fbb2994417be85805.
+
 ## Current state
 BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active; Fock common carrier adopted, no independently constrained time generator or coupling established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
 
