@@ -45,3 +45,6 @@ Future updates append dated events, identify source commits and evidence; do not
 
 ### Frontier finite-replica phase obstruction (2026-12-12)
 [FRONTIER-10a/b](../frontier-notes/FRONTIER-10a-relative-phase.md): targeted F09h audit found no eligible ground-state witness; preserve HALL-03 pause. Adopted existing replica-probe and spurious-phase literature; derived flagged mixed-state obstruction to uniform normalized phase continuity despite exponentially small CMI and actual trace distance to exact Markov states. Standard relative-overlap certificate records amplitude and branch-control requirements. Analytical derivation pending independent review; no physical geometry/ground-state claim, no numerical or empirical prediction, no formal replay or originality clearance.
+
+### Frontier normalized replica visibility (2026-12-12)
+[FRONTIER-10c](../frontier-notes/FRONTIER-10c-normalization.md): reuse F10a family to rule out a particular purity normalizer as uniform phase guarantee; derive restricted direct-replica test lower bound; audit published twist probes and finite arithmetic aliasing. No eligible witness or new physical prediction; generic replica work paused. Integration on QC-02 main preserves parallel research. Independent review pending; no simulation or formal replay.
