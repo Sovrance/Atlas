@@ -29,6 +29,8 @@
 
 - 2026-12-12, FRONTIER-QC-02: [published miniband conjecture and coherence audit](../frontier-notes/FRONTIER-QC-02-miniband-coherence.md), checkpoint deba0dc54d3b67375e29a5c82669ad124c793740. Parallel PR #41/branch rechecked; F10c untouched. Adopt Yang et al. PNAS 2024 approximate Chern-matrix observable; derive exact diagonal class-imbalance/coherence decomposition, q² error amplification, and equal-population phase counterexample. Distinguish 2025/2026 follow-up theory. No new physical prediction; QC-03 gated on supplement/full newer-theory audit and independent phase-sensitive data.
 
+- 2026-12-12, FRONTIER-QC-03: [geometric drift adoption and phase-alias scope](../frontier-notes/FRONTIER-QC-03-geometric-drift-alias.md), checkpoint 67daaab9bf6ff55b619c7eaadf5a46a0ea2470c5. Parallel PR #42 and actual F10c note reviewed; no duplication. Xu–Yao 2026 explicitly explains averaged-Chern drift in its regime via effective moving potential, so adopt rather than reproduce. Derive exact integer-kernel phase criterion, finite-order alias exclusion, and conditional Neumann tail; no verified parameters or new physical prediction. Original 2024 SI inaccessible. QC-04 paused pending independent discriminating witness.
+
 ## Current state
 BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active; Fock common carrier adopted, no independently constrained time generator or coupling established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
 
