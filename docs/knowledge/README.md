@@ -26,3 +26,5 @@ Latest checkpoint: [v0.7 — spectral-triple closure and bounded Hall lift](../a
 Latest Hall checkpoint: [HALL-02 — witness audit and correlation certificate](../frontier-notes/FRONTIER-HALL-02-correlation-certificate.md).
 
 Latest Hall checkpoint: [HALL-03 — mixing-tail transfer](../frontier-notes/FRONTIER-HALL-03-mixing-tail.md).
+
+Latest reconnaissance: [QC-01 — gap labels and finite resolution](../frontier-notes/FRONTIER-QC-01-gap-label-audit.md). Mandatory prior-art and parallel-agent preflight: [collaboration protocol](08-agent-protocol.md).
