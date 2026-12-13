@@ -11,7 +11,9 @@ All work orders below are proposed/open unless marked executed. No agent has bee
 | BRIDGE-02b-I2 | Physical time generator and coupling | Initial analytic checkpoint executed: [v0.4](../arithmetic-physical-bridge-v0.4.md); direct clock excluded, central ambiguity remains | R |
 | BRIDGE-02b-I3 | Cross-shell arithmetic morphisms | Initial checkpoint executed; [v0.5](../arithmetic-physical-bridge-v0.5.md), kinematic ambiguity persists | I2 |
 | BRIDGE-02b-I4 | Independent dynamical identity | Initial checkpoint executed; [v0.6](../arithmetic-physical-bridge-v0.6.md), conditional conformal selection, physical power free | I3 |
-| BRIDGE-02b-I5 | Independent physical energy map | Audit arithmetic spectral triples/Dirac generators and operational power selection. If no independent constraint, freeze hydrogen as development control and prioritize frontier response constraints; no generic operator tables | I4 |
+| BRIDGE-02b-I5 | Independent physical energy map | Executed: [v0.7](../arithmetic-physical-bridge-v0.7.md); energy map underdetermined, hydrogen development control frozen | I4 |
+| FRONTIER-HALL-01 | Bounded Hall-response lift | Executed: conditional interval criterion; no real sample or novel physical prediction | FRONTIER v0.1, I5 |
+| FRONTIER-HALL-02 | Independent witness and optical bound | Audit bosonic U(1) gapped lattice phase or validated analogue, independently certified residue/background and longitudinal bound; stop if no discriminating unknown. Do not access target Hall data in candidate construction | HALL-01 |
 | BRIDGE-02b-C2 | Alternative composition | Central/two-sided or enlarged composition, address variance obstruction and physical symmetry without importing target | R |
 | BRIDGE-02b-C | Composition alternatives | Formalize CRT, induction, fusion/direct sum, Cartan product as distinct operations. Exhibit consistent independently defined map or scoped exclusion. No posthoc physical projection | 02a |
 | BRIDGE-02b-I | Identifiability | Find independent arithmetic invariant fixing rank/function or prove ambiguity in a specified richer class; test shared witness, not independent fits | 01,02a |
