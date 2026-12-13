@@ -21,6 +21,8 @@
 
 12. BRIDGE-02b-I5 / FRONTIER-HALL-01 [v0.7](../arithmetic-physical-bridge-v0.7.md): published arithmetic spectral triples and spectral action do not independently select physical binding power; hydrogen branch frozen as a development control. Adopt published longitudinal optical-weight bound to intersect prior frontier Hall-response residue with a certified magnitude interval. Exact conditional lift-identifiability criterion derived; no actual sample or independently reconstructed physical map. NO_PREDICTION. Source checkpoint 5bb4da36f6ec5fcb0899722893c5d6818faf017c.
 
+- 2026-12-12, FRONTIER-HALL-02: [independent witness audit and finite-correlation certificate](../frontier-notes/FRONTIER-HALL-02-correlation-certificate.md), commit 976d13918ddfff5cc63bec23c7f9d252131b54f4. No eligible prospective witness identified among reviewed experiments. Adopt Onishi–Fu's trace quantum-weight bound; derive certified finite spatial-correlation and finite-momentum upper bounds with explicit tails, plus an exact grid-invisibility counterexample. Public target results visible during literature audit; no numerical target used as an input. NO_PREDICTION.
+
 ## Current state
 BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active; Fock common carrier adopted, no independently constrained time generator or coupling established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
 
