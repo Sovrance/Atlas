@@ -33,6 +33,8 @@
 
 - 2026-12-12, FRONTIER-CG-01: [QED cosmic-Galois conjecture and analytic test](../frontier-notes/FRONTIER-CG-01-qed-coaction.md), checkpoint cbd7dac24fd7df09763b6408bf326ac90b009c41. Parallel PR #43 and NIS-01 actual note reviewed; NIS-02 left parallel-owned. Adopt Schnetz's published low-weight mixed-Tate coaction conjecture; identify exact quotient-space test on independent five-loop analytic expressions. Weight-five primitive ambiguity survives the tested projections. 2025 numerical discrepancy resolved in published work; no complete analytic candidate acquired. Measurement sensitivity checked with scalar arithmetic, not a physical fit. CG-02 gated on independent untested symbolic contribution and applicable conjecture scope. NO_PREDICTION.
 
+- 2026-12-13: [computational substrate frontier v0.1](../computational-substrate-frontier-v0.1.md), source commit 0b38630f0514223b89eb7f0468099de15288a820. User-directed conjecture-first pivot; five reference constructions adopted by citation. Eight architecture hypotheses recorded. CP-01 toy covariance proven positive semidefinite and factorization identity checked for 10,000 ordered integer pairs, zero failures. No physical dataset, independent clock scale, or physical prediction. Parallel PR #43 inspected; no overlap identified in committed work.
+
 ## Current state
 BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active; Fock common carrier adopted, no independently constrained time generator or coupling established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
 
