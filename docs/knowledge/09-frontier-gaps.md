@@ -24,3 +24,6 @@ Open; no calculation or numerical certificate claimed. Audit [Gass and Levin's s
 
 ## Handoff discipline
 No experimental target accessed for FRONTIER-09; no numerical or proof-kernel replay performed; no external code imported. Use the agent protocol, pin source versions, and treat mathematical and empirical validation separately. Global verdict remains NONIDENTIFIABLE_NO_PREDICTION.
+
+## FRONTIER-HALL-01/02 — Independent magnitude bound for discrete response lifts
+[Checkpoint v0.7](../arithmetic-physical-bridge-v0.7.md) combines the existing residue-class constraints from FRONTIER v0.1 with published Onishi–Fu optical-weight bounds. Exact conditional singleton test; no new topological bound claimed. HALL-02 must independently certify the complete witness, optical bound (including spectral tails), and whether any discriminating consequence remains unknown. No sample selected, no target measurement accessed. Separate from ongoing FRONTIER-09e/10.
