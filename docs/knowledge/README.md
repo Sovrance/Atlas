@@ -32,3 +32,5 @@ Latest reconnaissance: [QC-01 — gap labels and finite resolution](../frontier-
 Latest QC checkpoint: [QC-02 — miniband population and coherence](../frontier-notes/FRONTIER-QC-02-miniband-coherence.md).
 
 Latest QC checkpoint: [QC-03 — geometric drift and scattering-path aliases](../frontier-notes/FRONTIER-QC-03-geometric-drift-alias.md).
+
+Latest cosmic-Galois checkpoint: [CG-01 — QED coaction conjecture](../frontier-notes/FRONTIER-CG-01-qed-coaction.md).
