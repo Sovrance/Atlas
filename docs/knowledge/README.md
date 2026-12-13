@@ -30,3 +30,5 @@ Latest Hall checkpoint: [HALL-03 — mixing-tail transfer](../frontier-notes/FRO
 Latest reconnaissance: [QC-01 — gap labels and finite resolution](../frontier-notes/FRONTIER-QC-01-gap-label-audit.md). Mandatory prior-art and parallel-agent preflight: [collaboration protocol](08-agent-protocol.md).
 
 Latest QC checkpoint: [QC-02 — miniband population and coherence](../frontier-notes/FRONTIER-QC-02-miniband-coherence.md).
+
+Latest QC checkpoint: [QC-03 — geometric drift and scattering-path aliases](../frontier-notes/FRONTIER-QC-03-geometric-drift-alias.md).
