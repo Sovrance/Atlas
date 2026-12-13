@@ -27,3 +27,5 @@ Next source audit: oscillator/metaplectic representation and Howe duality, real 
 I3 source audit: Maclay DOI 10.3390/sym12081323 §§2.2,4.2,6 and D'Hoker–Kaidi DOI 10.1017/9781009457521.013. See [v0.5](../arithmetic-physical-bridge-v0.5.md). Targeted search only.
 
 I4 adopts Branson–Ørsted arXiv:math/0506047, Chang–González arXiv:1003.0398, conformal fractional spectral formula DOI 10.1112/jlms.70366 Eq. (2.7), Fock map DOI 10.1007/s00023-025-01596-6, and Steklov survey DOI 10.1007/s13163-023-00480-3. [v0.6 source audit and compatibility proof](../arithmetic-physical-bridge-v0.6.md). Targeted search only; no novelty claim.
+
+I5/HALL-01 adopts Greenfield–Marcolli–Teh arXiv:1305.5492, Chamseddine–Connes arXiv:hep-th/9606001, Onishi–Fu DOI 10.1103/PhysRevX.14.011052 and 10.1103/PhysRevLett.133.206602, and existing Lu–Ran–Oshikawa constraints. [v0.7 audit and conditional criterion](../arithmetic-physical-bridge-v0.7.md). No external code or proof reproduction, no priority claim.
