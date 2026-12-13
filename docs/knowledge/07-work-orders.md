@@ -79,7 +79,7 @@ NIS-02 feasibility audit closed and physical construction paused; preserve CG-02
 
 | ID | Deliverable / gate |
 |---|---|
-| CP-06b | Parallel-owned, unchanged: independently calibrated phase witness or stop |
+| CP-06b | [Witness audit executed](../frontier-notes/CP-06b-witness-rac-compatibility.md); open dataset identified but no qualifying observation map or independent calibration; empirical branch paused |
 | CP-LINK-01 | Main: independently specified joint lag/phase observation; audit conventional accumulator and shared-clock artifacts; choose a natural same-witness dataset or stop |
 | CP-LINK-02 | Gated: independent history/carry response and held-out prime covariance; require actual observation and reset model |
 | CP-LINK-03 | Gated: independently justified common coupling, joint cross-channel spectral/rank test; conventional common fields and electronics as rivals |
@@ -91,4 +91,4 @@ CP-05/08 reference only; CG-02 independently gated; NIS-02 paused. Broad conject
 - [RAC checkpoint](../frontier-notes/CP-LINK-01-landau-clock.md): toy construction executed; independent physical witness gate remains open. Do not treat toy B=12 as natural budget.
 - CP-09: investigate independently justified additive register cost and local update scale for recurrence variational principle; no posthoc integer fit. Proposed only.
 - CP-10: gated local mediator and physical transfer, with established scalar-dark-matter comparator and conservation/causality checks. Proposed only.
-- CP-LINK-02/03: remain gated on independent same-witness observations; CP-06b parallel-owned. No new agents assigned.
+- CP-LINK-02/03: remain gated on independent same-witness observations. CP-06b audit complete; CP-06c [RAC phase compatibility](../frontier-notes/CP-06b-witness-rac-compatibility.md) derived; CP-06d gated on independently justified phase coupling coordinated with CP-09/10. No new agents assigned.
