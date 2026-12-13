@@ -27,6 +27,8 @@
 
 - 2026-12-12, FRONTIER-QC-01: [quasiperiodic gap labels and finite-resolution audit](../frontier-notes/FRONTIER-QC-01-gap-label-audit.md), source checkpoint 083fe6e0137e6e11ade90b0b6ee2c90de99bffc6, scalar tolerance correction 3a6a8b14d97d291d19a83c632b70b33182279771. Reviewed parallel PR #41 and latest main 3df35e6 before selection. Adopt reported October 2026 dry AMO gap theorem, existing finite-frequency gap certificates and physical gap-label observations. Derive scoped finite-window indistinguishability and bounded label/error-budget controls. No eligible novel physical target; QC-02 gated. NO_PREDICTION.
 
+- 2026-12-12, FRONTIER-QC-02: [published miniband conjecture and coherence audit](../frontier-notes/FRONTIER-QC-02-miniband-coherence.md), checkpoint deba0dc54d3b67375e29a5c82669ad124c793740. Parallel PR #41/branch rechecked; F10c untouched. Adopt Yang et al. PNAS 2024 approximate Chern-matrix observable; derive exact diagonal class-imbalance/coherence decomposition, q² error amplification, and equal-population phase counterexample. Distinguish 2025/2026 follow-up theory. No new physical prediction; QC-03 gated on supplement/full newer-theory audit and independent phase-sensitive data.
+
 ## Current state
 BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active; Fock common carrier adopted, no independently constrained time generator or coupling established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
 
