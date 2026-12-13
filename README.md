@@ -66,6 +66,10 @@ Next: global automorphic transfer and symmetry compatibility, independently sele
 
 [BRIDGE-02b-I4 v0.6](docs/arithmetic-physical-bridge-v0.6.md) adopts published conformal fractional spectral formulas. Exact arithmetic multiplicativity selects the order-one primitive on round S³ and, within the stipulated family and shell labeling, the auxiliary sphere dimension three. An independently imposed inverse second-order locality condition would select the known inverse-square spectrum. However, physical locality does not establish that auxiliary condition, and the physical power/coupling remains free. No new physical prediction; do not expand this family without independently justified energy-map input.
 
+### Seventh result: freeze hydrogen, test discrete response identification
+
+[BRIDGE-02b-I5 / FRONTIER-HALL-01 v0.7](docs/arithmetic-physical-bridge-v0.7.md) adopts existing arithmetic spectral triples and the spectral action. Neither independently selects the physical energy power; hydrogen is now a development control, reopened only for an independent dynamical principle. The parallel topological-response residue can be intersected with a published longitudinal optical-weight bound to test conditional unique Hall-response identification without a Hall measurement. No real sample or new physical law established; BRIDGE-03/04 remain gated.
+
 ### Physical test: hydrogen spectroscopy
 
 The development observable uses the 2S–8S, 2S–9S and 2S–10S transition frequencies, with the 1S–2S frequency as the reference. The exact contrast cancels the leading inverse-square and inverse-cube model contributions; it does not cancel full QED. See [protocol](docs/atlas-adoption-physical-prediction-v0.1.md) and [exact contrast](math/multi_projection/spectroscopy-contrast-result.json). Published measurements are development data, not prospective blind confirmation. A genuinely new prediction requires a sealed or future independent test with calibrated uncertainty.
