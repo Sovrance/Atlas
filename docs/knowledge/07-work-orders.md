@@ -31,7 +31,7 @@ All work orders below are proposed/open unless marked executed. No agent has bee
 | FRONTIER-09g | Unbounded charge response | [Weighted charge form and continuity bounds](../frontier-notes/FRONTIER-09fg-state-charge.md) derived under explicit moment/symmetry premises; review required | F09e/f |
 | FRONTIER-09h | Ground-state witness selection | Targeted re-audit: no eligible same-witness state; paused with HALL-04 pending specific candidate | F09f/g, HALL-03 |
 | FRONTIER-10a/b | Finite-replica phase robustness | [Rare-sector obstruction and relative-error certificate](../frontier-notes/FRONTIER-10a-relative-phase.md) derived, pending independent review; arbitrary mixed states, not physical local-ground-state theorem | Yang §5.2.1, Gass–Levin, Sheffer |
-| FRONTIER-10c | Physical relative-overlap constraint | Audit ratio/connected probes, replica correlations and twist-defect diagnostics; require named physical witness or independently discriminating observable, no generic expansion | F10a/b |
+| FRONTIER-10c | Physical relative-overlap constraint | [Audit executed](../frontier-notes/FRONTIER-10c-normalization.md); normalized visibility obstruction and restricted measurement cost; no eligible physical witness, paused pending named target | F10a/b |
 
 Prioritize R/C/I in parallel, Q separately as data curator. ADOPT is dependency work only, not a revived generic Weil project. Use unique file names per stream (e.g. docs/bridge-notes/<work-id>-<revision>.md); one integrator updates central ledger and README after review. No stream can promote physical claims unilaterally.
 
