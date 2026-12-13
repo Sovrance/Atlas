@@ -39,6 +39,7 @@ Prioritize R/C/I in parallel, Q separately as data curator. ADOPT is dependency 
 | ID | Stream | Deliverable / exit condition | Dependencies |
 |---|---|---|---|
 | FRONTIER-QC-01 | Gap-label prior-art and finite-resolution audit | Executed; [note](../frontier-notes/FRONTIER-QC-01-gap-label-audit.md); no eligible novel target | Prior-art and parallel preflight |
-| FRONTIER-QC-02 | Independent discriminating witness | Gated: only a named physical system and previously unmeasured consequence with independent arithmetic constraint; no generic gap-opening calculation | QC-01 |
+| FRONTIER-QC-02 | Published miniband conjecture | Executed conditional audit: [note](../frontier-notes/FRONTIER-QC-02-miniband-coherence.md); named optical model, known displacement, population/coherence sufficiency gap | QC-01 |
+| FRONTIER-QC-03 | Independent dynamic rate or phase-sensitive witness | Gated: audit original supplement and Xu–Yao 2026 full theory, establish physical residual and accessible independent data or source-derived rate; require unmeasured discriminating consequence. Stop otherwise | QC-02 |
 
 F10c remains parallel-owned. HALL-04/F09h remain paused. At each continuation inspect latest parallel work per [protocol](08-agent-protocol.md).
