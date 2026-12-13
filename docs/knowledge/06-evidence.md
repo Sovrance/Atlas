@@ -31,3 +31,5 @@ E-FQC02: [analytic conditional observation test](../frontier-notes/FRONTIER-QC-0
 E-FQC03: [analytic kernel and perturbation conditions](../frontier-notes/FRONTIER-QC-03-geometric-drift-alias.md); exact integer-count argument and conditional Neumann estimate, no certified norm ratio or physical dynamical error. No simulation or independent proof replay; no new target prediction.
 
 E-FCG01: [symbolic test and sensitivity audit](../frontier-notes/FRONTIER-CG-01-qed-coaction.md); exact conditional projection criterion and weight-five ambiguity, scalar approximate arithmetic only. No analytic five-loop expression, integral execution, independent proof review or new empirical result.
+
+E-CP01: [prime-support covariance toy](../computational-substrate-frontier-v0.1.md), analytic positive-definiteness and gcd/product identity; exact integer JavaScript regression 10,000 ordered pairs, zero failures, P={2,3,5} equal weights. This is not a physical measurement or independent validation of a computational universe. CP-02–08 unexecuted conjectures.
