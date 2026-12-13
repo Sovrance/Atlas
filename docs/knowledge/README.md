@@ -34,3 +34,5 @@ Latest QC checkpoint: [QC-02 — miniband population and coherence](../frontier-
 Latest QC checkpoint: [QC-03 — geometric drift and scattering-path aliases](../frontier-notes/FRONTIER-QC-03-geometric-drift-alias.md).
 
 Latest cosmic-Galois checkpoint: [CG-01 — QED coaction conjecture](../frontier-notes/FRONTIER-CG-01-qed-coaction.md).
+
+**New exploratory direction (2026-12-13): [Computational substrate frontier v0.1](../computational-substrate-frontier-v0.1.md).** Five-construction adoption crosswalk, eight conjectures and CP-01 toy calculation. Conjecture generation is separate from empirical validation.
