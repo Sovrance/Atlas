@@ -17,3 +17,5 @@ Required claim fields: ID, precise statement and quantifiers, assumptions, sourc
 E-B05: [v0.5](../arithmetic-physical-bridge-v0.5.md), analytic graded-operator counterexample and conditional selection criterion; no code or empirical test.
 
 E-B06: [v0.6](../arithmetic-physical-bridge-v0.6.md), exact polynomial and analytic asymptotic compatibility proofs; conditional on specified geometry, labeling and operator class, no independent formal check or simulation.
+
+E-B07 / E-FH01: [v0.7](../arithmetic-physical-bridge-v0.7.md), analytic interval intersection and scoped commutator comparison; examples hypothetical, no numeric simulation or actual target data. Independent review and physical provenance outstanding.
