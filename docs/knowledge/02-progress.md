@@ -31,6 +31,8 @@
 
 - 2026-12-12, FRONTIER-QC-03: [geometric drift adoption and phase-alias scope](../frontier-notes/FRONTIER-QC-03-geometric-drift-alias.md), checkpoint 67daaab9bf6ff55b619c7eaadf5a46a0ea2470c5. Parallel PR #42 and actual F10c note reviewed; no duplication. Xu–Yao 2026 explicitly explains averaged-Chern drift in its regime via effective moving potential, so adopt rather than reproduce. Derive exact integer-kernel phase criterion, finite-order alias exclusion, and conditional Neumann tail; no verified parameters or new physical prediction. Original 2024 SI inaccessible. QC-04 paused pending independent discriminating witness.
 
+- 2026-12-12, FRONTIER-CG-01: [QED cosmic-Galois conjecture and analytic test](../frontier-notes/FRONTIER-CG-01-qed-coaction.md), checkpoint cbd7dac24fd7df09763b6408bf326ac90b009c41. Parallel PR #43 and NIS-01 actual note reviewed; NIS-02 left parallel-owned. Adopt Schnetz's published low-weight mixed-Tate coaction conjecture; identify exact quotient-space test on independent five-loop analytic expressions. Weight-five primitive ambiguity survives the tested projections. 2025 numerical discrepancy resolved in published work; no complete analytic candidate acquired. Measurement sensitivity checked with scalar arithmetic, not a physical fit. CG-02 gated on independent untested symbolic contribution and applicable conjecture scope. NO_PREDICTION.
+
 ## Current state
 BRIDGE-01 executed, NO_PREDICTION. BRIDGE-02a executed, DIRECT_EQUIVARIANT_TENSOR_MAP_EXCLUDED (only the stated class). BRIDGE-02b active; Fock common carrier adopted, no independently constrained time generator or coupling established. BRIDGE-03/04 gated. No target frequencies read in bridge checks. Historical progress claims do not imply novel physical laws.
 
