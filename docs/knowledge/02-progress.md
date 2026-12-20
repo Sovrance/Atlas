@@ -67,3 +67,6 @@ Future updates append dated events, identify source commits and evidence; do not
 
 ### CP-06b/c witness and RAC compatibility (2026-12-13)
 [CP-06b/c](../frontier-notes/CP-06b-witness-rac-compatibility.md): audited public single-electron and multiply-orbiting-ion interferometry observation maps; no qualifying calibrated coherent-power dataset. Derived finite-order moment concealment and exact conditional RAC static-grid incompatibility while retaining full-cycle weighted-unitary recurrence. Main CP-LINK-01/CP-09/10 work preserved. No measurement fit, independent review, novelty clearance or physical prediction.
+
+### ATLAS-3B (2026-12-19)
+[Charter](../three-body/README.md) and [3B-01](../three-body/3B-01-encounter-compression.md): exact reciprocal encounter reduction, edge-histogram sufficiency, repeated-block shortcut and diagonal-shift obstruction. No physical prediction or general solver; independent review pending.

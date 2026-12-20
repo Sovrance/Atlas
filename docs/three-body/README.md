@@ -25,3 +25,6 @@ Discover and independently certify arithmetic or ordered-operator representation
 
 ## Coordination
 Main HEAD, eight recent commits, relevant branches, open PRs (none), knowledge index/work orders/protocol inspected. Latest AAE validation commit 8f9f21565c3387a91fdabb846e920acaea8af6e0 and parallel PR #45 merge eafa3686f3fad9e176dbb94688996f2b14f02bdf inspected. No observed 3B overlap. CP-06d, CP-09/10 and AAE work not reassigned. Private or uncommitted work inaccessible. Branch research/3b-01-encounter-grammar claims 3B-01. No agents launched. No empirical target data used.
+
+## First executed checkpoint
+[3B-01 exact encounter compression and shift obstruction](3B-01-encounter-compression.md). Toy identities and rational checks completed; formal source replay outstanding. 3B-02 is the next gated research priority.
