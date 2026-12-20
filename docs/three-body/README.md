@@ -28,3 +28,6 @@ Main HEAD, eight recent commits, relevant branches, open PRs (none), knowledge i
 
 ## First executed checkpoint
 [3B-01 exact encounter compression and shift obstruction](3B-01-encounter-compression.md). Toy identities and rational checks completed; formal source replay outstanding. 3B-02 is the next gated research priority.
+
+## 3B-02 checkpoint
+[Shifted blocks](3B-02-shifted-blocks.md): exact digamma conjugacy, certified grouped reciprocal sum and finite linear-observable obstruction. Physical transfer gated on an independently specified encounter grid. No new physical prediction.

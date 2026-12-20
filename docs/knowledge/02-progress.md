@@ -70,3 +70,6 @@ Future updates append dated events, identify source commits and evidence; do not
 
 ### ATLAS-3B (2026-12-19)
 [Charter](../three-body/README.md) and [3B-01](../three-body/3B-01-encounter-compression.md): exact reciprocal encounter reduction, edge-histogram sufficiency, repeated-block shortcut and diagonal-shift obstruction. No physical prediction or general solver; independent review pending.
+
+### ATLAS-3B — shifted blocks (2026-12-19)
+[3B-02](../three-body/3B-02-shifted-blocks.md): exact restricted shifted-block form, rational grouping certificate and scoped finite Koopman obstruction. 216 rational test cases, no failures; no physical transfer or independent review.

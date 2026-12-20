@@ -1,0 +1,23 @@
+{
+  "cases": 216,
+  "failures": 0,
+  "relative_width": "1/10 for block-count examples",
+  "counts": [
+    {
+      "n": "100",
+      "blocks": 28
+    },
+    {
+      "n": "1000",
+      "blocks": 52
+    },
+    {
+      "n": "10000",
+      "blocks": 76
+    },
+    {
+      "n": "1000000",
+      "blocks": 124
+    }
+  ]
+}
