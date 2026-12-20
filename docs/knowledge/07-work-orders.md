@@ -92,3 +92,6 @@ CP-05/08 reference only; CG-02 independently gated; NIS-02 paused. Broad conject
 - CP-09: investigate independently justified additive register cost and local update scale for recurrence variational principle; no posthoc integer fit. Proposed only.
 - CP-10: gated local mediator and physical transfer, with established scalar-dark-matter comparator and conservation/causality checks. Proposed only.
 - CP-LINK-02/03: remain gated on independent same-witness observations. CP-06b audit complete; CP-06c [RAC phase compatibility](../frontier-notes/CP-06b-witness-rac-compatibility.md) derived; CP-06d gated on independently justified phase coupling coordinated with CP-09/10. No new agents assigned.
+
+## ATLAS-3B (2026-12-19)
+[Charter and work orders 3B-01–08](../three-body/README.md). 3B-01 claimed on research/3b-01-encounter-grammar; other tasks unassigned. No other stream reassigned.
