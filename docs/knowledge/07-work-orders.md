@@ -95,3 +95,5 @@ CP-05/08 reference only; CG-02 independently gated; NIS-02 paused. Broad conject
 
 ## ATLAS-3B (2026-12-19)
 [Charter and work orders 3B-01–08](../three-body/README.md). 3B-01 claimed on research/3b-01-encounter-grammar; other tasks unassigned. No other stream reassigned.
+
+- 3B-03A/03B claimed on research/3b-03-bounded-speed: [candidate separation and tractability result](../three-body/3B-03-bounded-speed.md). Fixed duration and speed promise with lower/upper mass interval gives candidate polynomial-time precision evaluation via adopted PIVP theory. Full fixed-state binary-time complexity remains open outside coarse bounded-all-time regime. Independent proof review and named certified physical benchmark next. PR #47 separately pending; no shared chronology/charter edit until integration.
