@@ -31,3 +31,6 @@ Main HEAD, eight recent commits, relevant branches, open PRs (none), knowledge i
 
 ## 3B-02 checkpoint
 [Shifted blocks](3B-02-shifted-blocks.md): exact digamma conjugacy, certified grouped reciprocal sum and finite linear-observable obstruction. Physical transfer gated on an independently specified encounter grid. No new physical prediction.
+
+## 3B-02b / 3B-04a source gate
+[Source and grammar gate](3B-02b-source-and-grammar-gate.md): published alternating-block error analysis adopted; long same-direction toy transfer closed for this construction. Conditional polynomial-time SLP compiler obstruction from published matrix-word bound; no general physical solver. 3B-03 and independently specified physical witness next.
