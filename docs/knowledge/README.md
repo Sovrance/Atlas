@@ -40,3 +40,5 @@ Latest cosmic-Galois checkpoint: [CG-01 — QED coaction conjecture](../frontier
 **Latest exploratory roadmap:** [Computational substrate frontier v0.2 — prior-art pruning and dependency puzzle](../computational-substrate-frontier-v0.2.md). See CP-LINK gates in [work orders](07-work-orders.md); CP-06b stays parallel-owned.
 
 Latest constructed candidate: [CP-LINK-01 — recurrence-maximizing arithmetic clock](../frontier-notes/CP-LINK-01-landau-clock.md). Conditional toy, no physical witness; see CP-09/10 in work orders.
+
+**ATLAS-3B:** [Three-body computational dynamics charter](../three-body/README.md). Separate exploratory workstream; no physical claim promotion.

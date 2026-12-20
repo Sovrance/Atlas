@@ -121,3 +121,6 @@ Earlier Constant Atlas, RH/Weil, CSO, MPR, Groundstate and benchmark programs ar
 ## Scientific status
 
 No common arithmetic-physical object has been established. No new physical constant or property has been predicted or empirically confirmed. Atlas succeeds when an independently reconstructed structure yields a novel, quantitative and independently verified physical consequence.
+
+## ATLAS-3B — Three-body computational dynamics
+[Research charter](docs/three-body/README.md). User-directed parallel stream: adopt the reported 2026 PSPACE-hardness result, investigate restricted arithmetic/operator compression and fixed-parameter complexity, and benchmark against established integrators. No new physical prediction; existing frontier gates remain binding.
