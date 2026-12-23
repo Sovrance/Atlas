@@ -1,0 +1,252 @@
+{
+  "fixtures": {
+    "blind": {
+      "intervention_tv": "0",
+      "nominal_one": "3/5",
+      "nominal_one_worst": "7/20",
+      "passive_only": "1/2",
+      "passive_tv": "0",
+      "robust_one": "1/2",
+      "robust_two": {
+        "generated": 24,
+        "policy": [
+          "act",
+          "set_x",
+          [
+            [
+              "0",
+              [
+                "impossible"
+              ]
+            ],
+            [
+              "1",
+              [
+                "impossible"
+              ]
+            ],
+            [
+              "none",
+              [
+                "act",
+                "set_z",
+                [
+                  [
+                    "0",
+                    [
+                      "impossible"
+                    ]
+                  ],
+                  [
+                    "1",
+                    [
+                      "impossible"
+                    ]
+                  ],
+                  [
+                    "none",
+                    [
+                      "stop"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "score": "7/10",
+        "values": [
+          "7/10",
+          "7/10"
+        ]
+      }
+    },
+    "causal_alias": {
+      "intervention_tv": "1/2",
+      "nominal_one": "3/5",
+      "nominal_one_worst": "7/20",
+      "passive_only": "1/2",
+      "passive_tv": "0",
+      "robust_one": "1/2",
+      "robust_two": {
+        "generated": 30,
+        "policy": [
+          "act",
+          "set_x",
+          [
+            [
+              "0",
+              [
+                "act",
+                "set_z",
+                [
+                  [
+                    "0",
+                    [
+                      "impossible"
+                    ]
+                  ],
+                  [
+                    "1",
+                    [
+                      "stop"
+                    ]
+                  ],
+                  [
+                    "none",
+                    [
+                      "impossible"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "1",
+              [
+                "stop"
+              ]
+            ],
+            [
+              "none",
+              [
+                "impossible"
+              ]
+            ]
+          ]
+        ],
+        "score": "31/40",
+        "values": [
+          "17/20",
+          "31/40"
+        ]
+      }
+    },
+    "costly": {
+      "intervention_tv": "1/2",
+      "nominal_one": "1/2",
+      "nominal_one_worst": "1/2",
+      "passive_only": "1/2",
+      "passive_tv": "0",
+      "robust_one": "1/2",
+      "robust_two": {
+        "generated": 30,
+        "policy": [
+          "stop"
+        ],
+        "score": "1/2",
+        "values": [
+          "1/2",
+          "1/2"
+        ]
+      }
+    },
+    "same_model": {
+      "intervention_tv": "0",
+      "nominal_one": "17/20",
+      "nominal_one_worst": "17/20",
+      "passive_only": "1/2",
+      "passive_tv": "0",
+      "robust_one": "17/20",
+      "robust_two": {
+        "generated": 24,
+        "policy": [
+          "act",
+          "inspect",
+          [
+            [
+              "0",
+              [
+                "act",
+                "set_x",
+                [
+                  [
+                    "0",
+                    [
+                      "impossible"
+                    ]
+                  ],
+                  [
+                    "1",
+                    [
+                      "stop"
+                    ]
+                  ],
+                  [
+                    "none",
+                    [
+                      "impossible"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "1",
+              [
+                "stop"
+              ]
+            ],
+            [
+              "none",
+              [
+                "impossible"
+              ]
+            ]
+          ]
+        ],
+        "score": "9/10",
+        "values": [
+          "9/10",
+          "9/10"
+        ]
+      }
+    }
+  },
+  "noise_cases": {
+    "count": 32,
+    "mean_gain": "35/256",
+    "oracle_matches": 32,
+    "strict_two_over_one": 20
+  },
+  "scope": "exact development; externally defined Tiger model, local scalar oracle; no empirical calibration",
+  "seed": 2203,
+  "tiger": [
+    {
+      "first_action": "listen",
+      "horizon": 1,
+      "oracle_match": true,
+      "value": "-1"
+    },
+    {
+      "first_action": "listen",
+      "horizon": 2,
+      "oracle_match": true,
+      "value": "-39/20"
+    },
+    {
+      "first_action": "listen",
+      "horizon": 3,
+      "oracle_match": true,
+      "value": "11549/5000"
+    },
+    {
+      "first_action": "listen",
+      "horizon": 4,
+      "oracle_match": true,
+      "value": "11491483/6400000"
+    },
+    {
+      "first_action": "listen",
+      "horizon": 5,
+      "oracle_match": true,
+      "value": "4420953909/1600000000"
+    },
+    {
+      "first_action": "listen",
+      "horizon": 6,
+      "oracle_match": true,
+      "value": "2267408033289/512000000000"
+    }
+  ]
+}
