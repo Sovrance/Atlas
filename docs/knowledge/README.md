@@ -42,3 +42,5 @@ Latest cosmic-Galois checkpoint: [CG-01 — QED coaction conjecture](../frontier
 Latest constructed candidate: [CP-LINK-01 — recurrence-maximizing arithmetic clock](../frontier-notes/CP-LINK-01-landau-clock.md). Conditional toy, no physical witness; see CP-09/10 in work orders.
 
 **ATLAS-3B:** [Three-body computational dynamics charter](../three-body/README.md). Separate exploratory workstream; no physical claim promotion.
+
+**3B-03 candidate checkpoint (2026-12-20):** [Bounded-speed separation and fixed-system complexity gate](../three-body/3B-03-bounded-speed.md). Candidate proof, exact synthetic checks; no physical prediction or independent review.

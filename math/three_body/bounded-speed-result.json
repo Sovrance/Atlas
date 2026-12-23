@@ -1,0 +1,9 @@
+{
+  "seed": 32415,
+  "geometry_fixtures": 12000,
+  "singleton_left": 6063,
+  "singleton_right": 5937,
+  "coarse_distance_fixtures": 64960,
+  "failures": 0,
+  "scope": "synthetic exact integer geometry and arithmetic; no integrated trajectories or source PIVP execution"
+}
