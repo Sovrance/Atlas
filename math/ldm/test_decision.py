@@ -45,4 +45,14 @@ class Tests(unittest.TestCase):
         q=s.queries[1]
         t=replace(s,queries=(s.queries[0],Query(q.name,tuple(1-v for v in q.likelihood),q.cost)))
         self.assertEqual(min(values(t,p)),F(-9,10))
+    def test_ranker_empty_and_wrong_width(self):
+        from dataclasses import replace
+        s=self.fixture()
+        self.assertEqual(learned(replace(s,queries=()),[],True)[:2],solve(s,allowed=set())[:2])
+        with self.assertRaises(ValueError): learned(s,[],True)
+        with self.assertRaises(ValueError): train([replace(s,queries=())],True)
+    def test_invalid_observation(self):
+        s=self.fixture()
+        with self.assertRaises(ValueError): posterior(s,s.queries[0],2)
+        with self.assertRaises(ValueError): posterior(s,Query("bad",(F(1),),F(0)),1)
 if __name__=="__main__": unittest.main()
