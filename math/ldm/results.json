@@ -1,0 +1,184 @@
+{
+  "cost_scope": "candidate evaluations only; feature and training costs excluded",
+  "python": "3.12.16",
+  "results": {
+    "iid": {
+      "cases": 200,
+      "exact_permutation_matches": 200,
+      "learned_structural_permutation_matches": 200,
+      "methods": {
+        "covariance_top1": {
+          "candidate_evaluations": 12.0,
+          "max_prior_regret": 0.136625,
+          "mean_utility": 0.53575,
+          "query_rate": 0.965,
+          "robust_gap": 0.0,
+          "worst_utility": 0.53425
+        },
+        "entropy_top1": {
+          "candidate_evaluations": 12.0,
+          "max_prior_regret": 0.459625,
+          "mean_utility": 0.21775,
+          "query_rate": 0.405,
+          "robust_gap": 0.32775,
+          "worst_utility": 0.2065
+        },
+        "exact_minimax_regret": {
+          "candidate_evaluations": 39.0,
+          "max_prior_regret": 0.120875,
+          "mean_utility": 0.5392,
+          "query_rate": 0.93,
+          "robust_gap": 0.02335,
+          "worst_utility": 0.5109
+        },
+        "exact_nominal": {
+          "candidate_evaluations": 39.0,
+          "max_prior_regret": 0.12635,
+          "mean_utility": 0.543725,
+          "query_rate": 0.9,
+          "robust_gap": 0.024825,
+          "worst_utility": 0.509425
+        },
+        "exact_robust": {
+          "candidate_evaluations": 39.0,
+          "max_prior_regret": 0.136625,
+          "mean_utility": 0.53575,
+          "query_rate": 0.965,
+          "robust_gap": 0.0,
+          "worst_utility": 0.53425
+        },
+        "learned_raw_top1": {
+          "candidate_evaluations": 12.0,
+          "max_prior_regret": 0.136875,
+          "mean_utility": 0.5355,
+          "query_rate": 0.965,
+          "robust_gap": 0.00025,
+          "worst_utility": 0.534
+        },
+        "learned_structural_top1": {
+          "candidate_evaluations": 12.0,
+          "max_prior_regret": 0.136875,
+          "mean_utility": 0.5355,
+          "query_rate": 0.965,
+          "robust_gap": 0.00025,
+          "worst_utility": 0.534
+        },
+        "no_query": {
+          "candidate_evaluations": 3.0,
+          "max_prior_regret": 0.622125,
+          "mean_utility": 0.07075,
+          "query_rate": 0.0,
+          "robust_gap": 0.50475,
+          "worst_utility": 0.0295
+        },
+        "random_top1": {
+          "candidate_evaluations": 12.0,
+          "max_prior_regret": 0.440375,
+          "mean_utility": 0.241125,
+          "query_rate": 0.49,
+          "robust_gap": 0.30925,
+          "worst_utility": 0.225
+        }
+      }
+    },
+    "permuted": {
+      "cases": 200,
+      "exact_permutation_matches": 200,
+      "learned_structural_permutation_matches": 200,
+      "methods": {
+        "covariance_top1": {
+          "candidate_evaluations": 12.0,
+          "max_prior_regret": 0.136625,
+          "mean_utility": 0.53575,
+          "query_rate": 0.965,
+          "robust_gap": 0.0,
+          "worst_utility": 0.53425
+        },
+        "entropy_top1": {
+          "candidate_evaluations": 12.0,
+          "max_prior_regret": 0.459625,
+          "mean_utility": 0.21775,
+          "query_rate": 0.405,
+          "robust_gap": 0.32775,
+          "worst_utility": 0.2065
+        },
+        "exact_minimax_regret": {
+          "candidate_evaluations": 39.0,
+          "max_prior_regret": 0.120875,
+          "mean_utility": 0.5392,
+          "query_rate": 0.93,
+          "robust_gap": 0.02335,
+          "worst_utility": 0.5109
+        },
+        "exact_nominal": {
+          "candidate_evaluations": 39.0,
+          "max_prior_regret": 0.12635,
+          "mean_utility": 0.543725,
+          "query_rate": 0.9,
+          "robust_gap": 0.024825,
+          "worst_utility": 0.509425
+        },
+        "exact_robust": {
+          "candidate_evaluations": 39.0,
+          "max_prior_regret": 0.136625,
+          "mean_utility": 0.53575,
+          "query_rate": 0.965,
+          "robust_gap": 0.0,
+          "worst_utility": 0.53425
+        },
+        "learned_raw_top1": {
+          "candidate_evaluations": 12.0,
+          "max_prior_regret": 0.399125,
+          "mean_utility": 0.278625,
+          "query_rate": 0.54,
+          "robust_gap": 0.26575,
+          "worst_utility": 0.2685
+        },
+        "learned_structural_top1": {
+          "candidate_evaluations": 12.0,
+          "max_prior_regret": 0.136875,
+          "mean_utility": 0.5355,
+          "query_rate": 0.965,
+          "robust_gap": 0.00025,
+          "worst_utility": 0.534
+        },
+        "no_query": {
+          "candidate_evaluations": 3.0,
+          "max_prior_regret": 0.622125,
+          "mean_utility": 0.07075,
+          "query_rate": 0.0,
+          "robust_gap": 0.50475,
+          "worst_utility": 0.0295
+        },
+        "random_top1": {
+          "candidate_evaluations": 12.0,
+          "max_prior_regret": 0.440375,
+          "mean_utility": 0.241125,
+          "query_rate": 0.49,
+          "robust_gap": 0.30925,
+          "worst_utility": 0.225
+        }
+      }
+    }
+  },
+  "status": "DEVELOPMENT_ONLY",
+  "train_cases": 160,
+  "train_seed": 1801,
+  "weights": {
+    "raw": [
+      -0.00965332102816396,
+      -0.41885331361746037,
+      -0.42734837308577256,
+      0.41769505205760826,
+      0.4091999925892956,
+      -0.23118230857187147
+    ],
+    "structural": [
+      -0.0035293601255624927,
+      0.6371263265091942,
+      -0.23280194842228322,
+      0.2911907992021266,
+      0.015430126133386837
+    ]
+  }
+}
