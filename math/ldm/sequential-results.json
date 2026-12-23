@@ -1,0 +1,192 @@
+{
+  "families": {
+    "context_noisy": {
+      "cases": 24,
+      "generated_pruned": 2780,
+      "generated_unpruned": 36576,
+      "mean_gap_fixed": "59/240",
+      "mean_gap_myopic": "1/4",
+      "oracle_matches": 24,
+      "strict_adaptive_over_fixed": 22,
+      "strict_adaptive_over_one_step": 22
+    },
+    "parity_noisy": {
+      "cases": 24,
+      "generated_pruned": 1104,
+      "generated_unpruned": 8712,
+      "mean_gap_fixed": "0",
+      "mean_gap_myopic": "6229/30000",
+      "oracle_matches": 24,
+      "strict_adaptive_over_fixed": 0,
+      "strict_adaptive_over_one_step": 13
+    }
+  },
+  "fixtures": {
+    "adaptive_context": {
+      "exact": "9/10",
+      "fixed_schedule": "9/20",
+      "generated_pruned": 108,
+      "generated_unpruned": 1524,
+      "model_values": [
+        "9/10",
+        "9/10"
+      ],
+      "myopic_first": "9/20",
+      "no_query": "0",
+      "one_step": "9/20",
+      "policy": [
+        "query",
+        "context",
+        [
+          "query",
+          "0",
+          [
+            "stop",
+            "0"
+          ],
+          [
+            "stop",
+            "1"
+          ]
+        ],
+        [
+          "query",
+          "1",
+          [
+            "stop",
+            "0"
+          ],
+          [
+            "stop",
+            "1"
+          ]
+        ]
+      ]
+    },
+    "calibration": {
+      "exact": "9/10",
+      "fixed_schedule": "9/10",
+      "generated_pruned": 53,
+      "generated_unpruned": 363,
+      "model_values": [
+        "9/10",
+        "9/10"
+      ],
+      "myopic_first": "0",
+      "no_query": "0",
+      "one_step": "0",
+      "policy": [
+        "query",
+        "calibrate",
+        [
+          "query",
+          "measure",
+          [
+            "stop",
+            "0"
+          ],
+          [
+            "stop",
+            "1"
+          ]
+        ],
+        [
+          "query",
+          "measure",
+          [
+            "stop",
+            "1"
+          ],
+          [
+            "stop",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "fixed_model": {
+      "branchwise_rectangular_value": "-1/10",
+      "exact": "2/5",
+      "fixed_schedule": "2/5",
+      "generated_pruned": 10,
+      "generated_unpruned": 18,
+      "model_values": [
+        "2/5",
+        "2/5"
+      ],
+      "myopic_first": "2/5",
+      "no_query": "0",
+      "one_step": "2/5",
+      "policy": [
+        "query",
+        "context",
+        [
+          "stop",
+          "0"
+        ],
+        [
+          "stop",
+          "1"
+        ]
+      ]
+    },
+    "xor": {
+      "exact": "9/10",
+      "fixed_schedule": "9/10",
+      "generated_pruned": 45,
+      "generated_unpruned": 363,
+      "model_values": [
+        "9/10"
+      ],
+      "myopic_first": "0",
+      "no_query": "0",
+      "one_step": "0",
+      "policy": [
+        "query",
+        "0",
+        [
+          "query",
+          "1",
+          [
+            "stop",
+            "0"
+          ],
+          [
+            "stop",
+            "1"
+          ]
+        ],
+        [
+          "query",
+          "1",
+          [
+            "stop",
+            "1"
+          ],
+          [
+            "stop",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "xor_costly": {
+      "exact": "0",
+      "fixed_schedule": "0",
+      "generated_pruned": 45,
+      "generated_unpruned": 363,
+      "model_values": [
+        "0"
+      ],
+      "myopic_first": "0",
+      "no_query": "0",
+      "one_step": "0",
+      "policy": [
+        "stop",
+        "0"
+      ]
+    }
+  },
+  "scope": "development only, same author, no training or empirical calibration",
+  "seed": 2202
+}
