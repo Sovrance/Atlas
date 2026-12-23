@@ -1,0 +1,7 @@
+{
+  "cases": 100,
+  "nodes": 1013,
+  "failures": 0,
+  "seed": 42,
+  "scope": "small synthetic grammars; exact node norms used to choose precision; not source hard instances"
+}
