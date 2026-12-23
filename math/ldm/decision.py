@@ -91,6 +91,8 @@ def minimax_regret(s):
     return p,v,len(candidates)
 
 def posterior(s, q, y):
+    if y not in (0,1) or len(q.likelihood)!=len(s.worlds) or any(type(l) not in (int,F) or not 0<=l<=1 for l in q.likelihood):
+        raise ValueError("invalid observation kernel")
     weights = []
     for b in s.beliefs:
         z = tuple(w*(l if y else 1-l) for w,l in zip(b,q.likelihood))
@@ -110,13 +112,13 @@ def entropy(p):
     return -sum(float(x)*math.log2(float(x)) for x in p if x)
 
 def information(s,q):
-    b = tuple(sum(x)/len(s.beliefs) for x in zip(*s.beliefs))
+    b = tuple(F(sum(x))/len(s.beliefs) for x in zip(*s.beliefs))
     py = sum(w*l for w,l in zip(b,q.likelihood))
     return entropy((py,1-py))-sum(float(w)*entropy((l,1-l)) for w,l in zip(b,q.likelihood))
 
 def covariance(s,q):
     """Cheap invariant utility-contrast feature, not a sufficient abstraction."""
-    b = tuple(sum(x)/len(s.beliefs) for x in zip(*s.beliefs))
+    b = tuple(F(sum(x))/len(s.beliefs) for x in zip(*s.beliefs))
     lbar = sum(w*l for w,l in zip(b,q.likelihood))
     return max(abs(sum(w*(l-lbar)*(a-c) for w,l,a,c in zip(b,q.likelihood,u,v)))
                for u in s.utility for v in s.utility)
@@ -137,6 +139,8 @@ def train(states, structural):
             val=max(min(values(s,Policy(q.name,a,b))) for a,b in product(s.actions,repeat=2))
             base=min(solve(s,allowed=set())[1])
             rows.append((features(s,q,structural),float(val-base)))
+    if not rows or len({len(x) for x,_ in rows}) != 1:
+        raise ValueError("training requires nonempty fixed-width feature rows")
     w=[0.]*len(rows[0][0])
     for _ in range(400):
         grad=[0.]*len(w)
@@ -147,6 +151,10 @@ def train(states, structural):
     return w
 
 def learned(s,w,structural):
+    if not s.eligible():
+        return solve(s,allowed=set())
+    if any(len(w)!=len(features(s,q,structural)) for q in s.eligible()):
+        raise ValueError("ranker feature width mismatch")
     q=max(s.eligible(),key=lambda q:(sum(a*b for a,b in zip(w,features(s,q,structural))),q.name))
     return solve(s,allowed={q.name})
 
