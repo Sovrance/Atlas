@@ -1,0 +1,103 @@
+{
+  "architecture": {
+    "basis": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "fiber": 8,
+    "rank": 3,
+    "sectors": 8
+  },
+  "change": {
+    "invisible_to_current_observations": true,
+    "status": "EXACT_OPTIMUM",
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  "migration": {
+    "lost": [
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "residual": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "valid": true
+  },
+  "sensor_certificate_replay": true,
+  "sensor_plan": {
+    "chosen": [
+      2,
+      1
+    ],
+    "cost": 5,
+    "obstruction": []
+  },
+  "static_blind": [
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  ]
+}

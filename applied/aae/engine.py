@@ -2,10 +2,21 @@
 from itertools import product, combinations
 from math import isqrt
 
+def field(n,p):
+    if type(n) is not int or n<0: raise ValueError("nonnegative integer dimension required")
+    if type(p) is not int or p<2 or any(p%d==0 for d in range(2,isqrt(p)+1)): raise ValueError("prime required")
+
+def matrix(rows,n,p):
+    field(n,p)
+    a=[]
+    for r in rows:
+        r=tuple(r)
+        if len(r)!=n or any(type(x) is not int for x in r): raise ValueError("integer row of specified width required")
+        a.append(tuple(x%p for x in r))
+    return tuple(a)
+
 def rref(rows,n,p):
-    if p<2 or any(p%d==0 for d in range(2,isqrt(p)+1)): raise ValueError("prime required")
-    a=[[x%p for x in r] for r in rows]
-    if any(len(r)!=n for r in a): raise ValueError("width")
+    a=[list(r) for r in matrix(rows,n,p)]
     piv=[]
     for j in range(n):
         k=next((k for k in range(len(piv),len(a)) if a[k][j]),None)
@@ -33,6 +44,7 @@ def analyze(C,n,p):
     return dict(rank=n-len(k),basis=k,sectors=p**(n-len(k)),fiber=p**len(k))
 
 def architectures(n,p):
+    field(n,p)
     for m in range(n+1):
         for piv in combinations(range(n),m):
             slots=[(i,j) for i,k in enumerate(piv) for j in range(k+1,n) if j not in piv]
@@ -43,11 +55,13 @@ def architectures(n,p):
                 yield tuple(map(tuple,a))
 
 def vectors(b,n,p):
+    b=matrix(b,n,p)
     for c in product(range(p),repeat=len(b)):
         yield tuple(sum(t*v[j] for t,v in zip(c,b))%p for j in range(n))
 
 def compile_change(C,n,p,i,delta):
-    if not 0<=i<n or delta%p==0: raise ValueError("nonzero requested change required")
+    field(n,p)
+    if type(i) is not int or type(delta) is not int or not 0<=i<n or delta%p==0: raise ValueError("nonzero requested change required")
     return min((v for v in vectors(kernel(C,n,p),n,p) if v[i]==delta%p),
                key=lambda v:(sum(x!=0 for x in v),v),default=None)
 
@@ -57,7 +71,8 @@ def blind(C,P,n,p):
 def sensors(C,P,candidates,n,p):
     """Candidates are (nonnegative cost, scalar row); return indices or None."""
     b=blind(C,P,n,p); d=len(b); chosen=[]; rows=[]
-    if any(cost<0 or len(row)!=n for cost,row in candidates): raise ValueError("sensor")
+    candidates=tuple((cost,matrix([row],n,p)[0]) for cost,row in candidates)
+    if any(type(cost) is not int or cost<0 for cost,row in candidates): raise ValueError("nonnegative integer sensor cost required")
     for i in sorted(range(len(candidates)),key=lambda i:(candidates[i][0],i)):
         if len(rows)==d: break
         row=candidates[i][1]
