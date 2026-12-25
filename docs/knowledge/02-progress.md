@@ -76,3 +76,6 @@ Future updates append dated events, identify source commits and evidence; do not
 
 ### ATLAS-3B — source and grammar gate (2026-12-19)
 [3B-02b / 3B-04a](../three-body/3B-02b-source-and-grammar-gate.md): source-specific toy transfer stopped; derive conditional SLP compiler obstruction using existing Lemma A.3 and bounded precision evaluation. 100 synthetic grammar fixtures, not a physical simulation. No new physical prediction or novelty clearance.
+
+### ATLAS Architecture Explorer / CP-122 (2026-12-25)
+[AAE v0.2](../../applied/aae/README.md) extends the exact prime-field pilot with AAE-06–14, hardened validation, independent SymPy/HiGHS/exhaustive benchmark, reproducible CLI and synthetic configuration audit. 602 original plus 1,109 extended labeled checks pass; larger sparse instance demonstrates bounded AAE stops where MILP solves. No production data, independent review, or unique capability demonstrated. [CP-122](../frontier-notes/CP-122-recurrence-geometry.md) shows one fixed 60-state recurrence, equal information and degree can admit inequivalent geometry spectra; no physical witness. CP-09/10 remain gated. Open LDM #52 preserved, base 7320907422c55a45db7fa0d0727892a44d78d2fa, protocol fc60eedc5cf3bc87a147fb50509594e1e89fa734.

@@ -44,3 +44,5 @@ Latest constructed candidate: [CP-LINK-01 — recurrence-maximizing arithmetic c
 **ATLAS-3B:** [Three-body computational dynamics charter](../three-body/README.md). Separate exploratory workstream; no physical claim promotion.
 
 **3B-03 candidate checkpoint (2026-12-20):** [Bounded-speed separation and fixed-system complexity gate](../three-body/3B-03-bounded-speed.md). Candidate proof, exact synthetic checks; no physical prediction or independent review.
+
+**AAE v0.2 / CP-122 (2026-12-25):** [applied architecture explorer](../../applied/aae/README.md), [prior-art/validation protocol](../../applied/aae/EXTENDED_PROTOCOL.md), [recurrence/geometry identifiability](../frontier-notes/CP-122-recurrence-geometry.md). Exact scoped engineering pilot; no physical claim promotion.

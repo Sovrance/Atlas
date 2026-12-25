@@ -1,0 +1,161 @@
+{
+  "checks": {
+    "01_nullspace": 75,
+    "01_rank": 75,
+    "02_enumeration": 2,
+    "03_large_guard": 1,
+    "03_large_highs": 1,
+    "03_milp": 30,
+    "04_blind": 75,
+    "05_11_sensor_certificate": 75,
+    "06_distance": 75,
+    "07_lost": 75,
+    "07_migration": 75,
+    "07_valid_control": 1,
+    "08_dynamic": 75,
+    "08_invariant_control": 1,
+    "09_synthesis": 9,
+    "10_discriminate": 75,
+    "10_equivalent_control": 1,
+    "10_late_control": 1,
+    "10_witness": 71,
+    "11_impossible": 1,
+    "11_invalid_obstruction": 1,
+    "11_tamper": 74,
+    "12_reconstruction": 75,
+    "13_commuting_control": 1,
+    "13_stabilizer": 75,
+    "14_alias_control": 1,
+    "14_experiments": 75,
+    "input_and_budget": 10,
+    "integration": 1,
+    "physics_same_degree_different_spectrum": 1,
+    "physics_same_recurrence": 1
+  },
+  "integration": {
+    "blind_after": 0,
+    "blind_dimension": 2,
+    "change": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "migration": {
+      "lost": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "residual": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "valid": true
+    },
+    "sensor_certificate": {
+      "chosen": [
+        2,
+        1
+      ],
+      "cost": 5,
+      "obstruction": []
+    }
+  },
+  "physics": {
+    "N": 60,
+    "graphs": {
+      "crt_product": {
+        "closed_walks_per_vertex": {
+          "2": 6,
+          "3": 2,
+          "4": 92
+        },
+        "degree": 6
+      },
+      "cycle": {
+        "closed_walks_per_vertex": {
+          "2": 2,
+          "3": 0,
+          "4": 6
+        },
+        "degree": 2
+      },
+      "local_circulant": {
+        "closed_walks_per_vertex": {
+          "2": 6,
+          "3": 18,
+          "4": 122
+        },
+        "degree": 6
+      }
+    },
+    "period": 60,
+    "register_costs": [
+      60,
+      12
+    ],
+    "state_information_bits": 5.906890595608519
+  },
+  "seed": 20261225,
+  "timings_ms": {
+    "aae_change": {
+      "cases": 30,
+      "median": 0.3069,
+      "total": 25.028
+    },
+    "aae_rank": {
+      "cases": 75,
+      "median": 0.012,
+      "total": 1.21
+    },
+    "aae_sensor": {
+      "cases": 75,
+      "median": 0.0469,
+      "total": 4.945
+    },
+    "exhaustive_sensor_replay": {
+      "cases": 75,
+      "median": 0.3046,
+      "total": 32.467
+    },
+    "highs_change": {
+      "cases": 30,
+      "median": 3.4915,
+      "total": 121.162
+    },
+    "sympy_rank": {
+      "cases": 75,
+      "median": 0.0587,
+      "total": 8.017
+    }
+  },
+  "total": 1109,
+  "versions": {
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  }
+}

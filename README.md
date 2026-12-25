@@ -124,3 +124,6 @@ No common arithmetic-physical object has been established. No new physical const
 
 ## ATLAS-3B — Three-body computational dynamics
 [Research charter](docs/three-body/README.md). User-directed parallel stream: adopt the reported 2026 PSPACE-hardness result, investigate restricted arithmetic/operator compression and fixed-parameter complexity, and benchmark against established integrators. No new physical prediction; existing frontier gates remain binding.
+
+### Applied engineering: ATLAS Architecture Explorer
+[AAE v0.2](applied/aae/README.md): scoped exact finite-field architecture audit, AAE-01–14 reference modules, 602 original and 1,109 extended grouped checks including independent SymPy/HiGHS comparisons; synthetic CLI example. Integrated workflow demonstrated, general performance/novelty not established. [CP-122](docs/frontier-notes/CP-122-recurrence-geometry.md): fixed arithmetic recurrence does not uniquely select register cost or geometric spectra; no physical prediction.
