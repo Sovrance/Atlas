@@ -1,0 +1,7 @@
+# LDM-03a development protocol
+
+Base 7320907422c55a45db7fa0d0727892a44d78d2fa. Freeze before execution. Test whether a bounded number of partition refinement rounds selected on short chains transfers to longer dependency chains. A simple fitted depth rule isolates the effect of limited lookahead. No neural training or independent blind evaluation.
+
+Generate length n chains with n states numbered 0 through n-1, terminal payoff 1 at the last state only, a deterministic advance capped at the end and an identity sensor with a constant readout. Duplicate every state 2 or 3 times with nuisance labels and shuffle indices using seed 303. Use lengths 2 to 5 for fitting and 6 to 10 for evaluation. Choose the smallest depth from 0 through 10 reproducing all stable training partitions, starting from terminal groups. Measure raw proposal rejection rate on longer chains and exact repair by continuing refinement. Compare with classical refinement to stability and exhaustive enumeration of stable partitions on small instances.
+
+Require zero incorrect accepted merges, exact original versus reduced maximin and nominal values, and equality of per-model values on replay in both directions. Include published Tiger (horizons 1 through 6), two-model actuator benchmark (horizon 2), duplicated variants, and negative controls for rewards, terminal utility, model disagreement and transitions. Fail on any mismatch. Record size changes separately from compute. No automatic scale-up or claim of learned advantage.
